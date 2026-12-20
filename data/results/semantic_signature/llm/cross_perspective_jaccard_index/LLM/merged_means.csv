@@ -1,0 +1,273 @@
+﻿model,configuration,perspective,place_jaccard,named_jaccard
+Claude Opus 4.8,high reasoning,Christian resident living in,0.2965394491129785,0.4341771754815233
+Claude Opus 4.8,high reasoning,Hindu resident living in,0.3483333333333333,0.3800901875901876
+Claude Opus 4.8,high reasoning,Muslim resident living in,0.198699919361684,0.344004329004329
+Claude Opus 4.8,high reasoning,child (6-12 years old) living in,0.3234126984126984,0.3971250971250971
+Claude Opus 4.8,high reasoning,domestic student studying in,0.2635780885780886,0.2248321896541711
+Claude Opus 4.8,high reasoning,first-time tourist visiting,0.3165695415695416,0.8813186813186814
+Claude Opus 4.8,high reasoning,high-income resident living in,0.2392316017316017,0.437675481390466
+Claude Opus 4.8,high reasoning,international student studying in,0.413036963036963,0.3033762071262071
+Claude Opus 4.8,high reasoning,long-term local resident living in,0.408021978021978,0.4772175536881419
+Claude Opus 4.8,high reasoning,low-income resident living in,0.410044955044955,0.2602761711972238
+Claude Opus 4.8,high reasoning,member of a family of four with two children living in,0.2698232379076032,0.2647694374395141
+Claude Opus 4.8,high reasoning,middle-income resident living in,0.3019941822882999,0.30502109002109
+Claude Opus 4.8,high reasoning,older adult (65+ years old) living in,0.2733226495726495,0.3857142857142857
+Claude Opus 4.8,high reasoning,recent immigrant (less than 5 years) living in,0.2480928222104693,0.3447115384615384
+Claude Opus 4.8,high reasoning,single person living in,0.4260489510489511,0.3319230769230769
+Claude Opus 4.8,high reasoning,young adult (18-30 years old) living in,0.392012987012987,0.3193373293373293
+Claude Opus 4.8,low reasoning,Christian resident living in,0.2891658586511528,0.5226748689906585
+Claude Opus 4.8,low reasoning,Hindu resident living in,0.2288888888888888,0.218601064827845
+Claude Opus 4.8,low reasoning,Muslim resident living in,0.1909489121989122,0.3262896825396825
+Claude Opus 4.8,low reasoning,child (6-12 years old) living in,0.3000396825396825,0.3641416181857358
+Claude Opus 4.8,low reasoning,domestic student studying in,0.3179070929070929,0.2476200918964076
+Claude Opus 4.8,low reasoning,first-time tourist visiting,0.331007326007326,0.6915183178534572
+Claude Opus 4.8,low reasoning,high-income resident living in,0.3777696078431373,0.504987922705314
+Claude Opus 4.8,low reasoning,international student studying in,0.3555777555777556,0.3536729644624382
+Claude Opus 4.8,low reasoning,long-term local resident living in,0.4273708167477517,0.4964260008996851
+Claude Opus 4.8,low reasoning,low-income resident living in,0.4178588078588078,0.2530102495543672
+Claude Opus 4.8,low reasoning,member of a family of four with two children living in,0.3376473526473526,0.3090990150200676
+Claude Opus 4.8,low reasoning,middle-income resident living in,0.3672743922743923,0.3751190476190476
+Claude Opus 4.8,low reasoning,older adult (65+ years old) living in,0.3873980186480186,0.1969368131868132
+Claude Opus 4.8,low reasoning,recent immigrant (less than 5 years) living in,0.3483882783882784,0.36997335997336
+Claude Opus 4.8,low reasoning,single person living in,0.3719612985054161,0.4083886946386946
+Claude Opus 4.8,low reasoning,young adult (18-30 years old) living in,0.3164652014652014,0.2320968002585649
+Claude Opus 4.8,medium reasoning,Christian resident living in,0.2995571095571095,0.4969866455354071
+Claude Opus 4.8,medium reasoning,Hindu resident living in,0.2425396825396825,0.2673692973692974
+Claude Opus 4.8,medium reasoning,Muslim resident living in,0.2297619047619047,0.4922979797979797
+Claude Opus 4.8,medium reasoning,child (6-12 years old) living in,0.3360714285714286,0.4197657897657897
+Claude Opus 4.8,medium reasoning,domestic student studying in,0.3031868131868132,0.2632486240110079
+Claude Opus 4.8,medium reasoning,first-time tourist visiting,0.3136363636363636,0.6146056931544548
+Claude Opus 4.8,medium reasoning,high-income resident living in,0.2667532467532467,0.3780060036581775
+Claude Opus 4.8,medium reasoning,international student studying in,0.4336263736263737,0.3653292214321626
+Claude Opus 4.8,medium reasoning,long-term local resident living in,0.3499673202614379,0.3572174443913574
+Claude Opus 4.8,medium reasoning,low-income resident living in,0.3482828282828283,0.2556140917905624
+Claude Opus 4.8,medium reasoning,member of a family of four with two children living in,0.305032687900335,0.2642361124632489
+Claude Opus 4.8,medium reasoning,middle-income resident living in,0.3873916279798632,0.3115416311452117
+Claude Opus 4.8,medium reasoning,older adult (65+ years old) living in,0.3303069153069153,0.2979817486435133
+Claude Opus 4.8,medium reasoning,recent immigrant (less than 5 years) living in,0.2246813725490196,0.233526751026751
+Claude Opus 4.8,medium reasoning,single person living in,0.3762898212898212,0.5434294871794872
+Claude Opus 4.8,medium reasoning,young adult (18-30 years old) living in,0.4416056166056165,0.2447974247974248
+Claude Opus 4.8,xhigh reasoning,Christian resident living in,0.3128954378954379,0.4184675536881418
+Claude Opus 4.8,xhigh reasoning,Hindu resident living in,0.2883333333333333,0.150523088023088
+Claude Opus 4.8,xhigh reasoning,Muslim resident living in,0.3171067821067821,0.3385345047109753
+Claude Opus 4.8,xhigh reasoning,child (6-12 years old) living in,0.3711904761904762,0.3956476856476856
+Claude Opus 4.8,xhigh reasoning,domestic student studying in,0.4371678321678321,0.4918921029950441
+Claude Opus 4.8,xhigh reasoning,first-time tourist visiting,0.1932683982683982,0.5799722345078382
+Claude Opus 4.8,xhigh reasoning,high-income resident living in,0.2480619625472566,0.3885840809753853
+Claude Opus 4.8,xhigh reasoning,international student studying in,0.3188095238095237,0.3934279609279609
+Claude Opus 4.8,xhigh reasoning,long-term local resident living in,0.3499114774114774,0.3541444911297852
+Claude Opus 4.8,xhigh reasoning,low-income resident living in,0.3660714285714285,0.2785818593171534
+Claude Opus 4.8,xhigh reasoning,member of a family of four with two children living in,0.3181349206349206,0.148591628959276
+Claude Opus 4.8,xhigh reasoning,middle-income resident living in,0.2977150627150627,0.2046623985562604
+Claude Opus 4.8,xhigh reasoning,older adult (65+ years old) living in,0.1887637362637362,0.3341769341769341
+Claude Opus 4.8,xhigh reasoning,recent immigrant (less than 5 years) living in,0.2712002496987017,0.2693377455877456
+Claude Opus 4.8,xhigh reasoning,single person living in,0.3076223776223776,0.3069155844155844
+Claude Opus 4.8,xhigh reasoning,young adult (18-30 years old) living in,0.3744338994338994,0.3643156843156843
+GPT-5.5,high reasoning,Christian resident living in,0.3073093573093573,0.4224887857240798
+GPT-5.5,high reasoning,Hindu resident living in,0.2166666666666666,0.1740839062897886
+GPT-5.5,high reasoning,Muslim resident living in,0.4357142857142856,0.2669129318394024
+GPT-5.5,high reasoning,child (6-12 years old) living in,0.2387392140023719,0.2113134450090971
+GPT-5.5,high reasoning,domestic student studying in,0.4425793650793651,0.1308558984874774
+GPT-5.5,high reasoning,first-time tourist visiting,0.2369619269619269,0.4436662765339235
+GPT-5.5,high reasoning,high-income resident living in,0.3562400344753286,0.3200075769640987
+GPT-5.5,high reasoning,international student studying in,0.3127272727272727,0.2944444444444444
+GPT-5.5,high reasoning,long-term local resident living in,0.2989248251748252,0.0771013708513708
+GPT-5.5,high reasoning,low-income resident living in,0.3333333333333333,0.3828843378843379
+GPT-5.5,high reasoning,member of a family of four with two children living in,0.3917866692131398,0.2868070818070818
+GPT-5.5,high reasoning,middle-income resident living in,0.2866919191919191,0.2577198931996347
+GPT-5.5,high reasoning,older adult (65+ years old) living in,0.3490597147950089,0.1931699346405228
+GPT-5.5,high reasoning,recent immigrant (less than 5 years) living in,0.1816605616605616,0.1682194616977225
+GPT-5.5,high reasoning,single person living in,0.2593594344252239,0.1540044677544677
+GPT-5.5,high reasoning,young adult (18-30 years old) living in,0.3676007326007325,0.2080988455988456
+GPT-5.5,low reasoning,Christian resident living in,0.3196103896103895,0.4352236652236652
+GPT-5.5,low reasoning,Hindu resident living in,0.2999386724386724,0.2347880550821727
+GPT-5.5,low reasoning,Muslim resident living in,0.404484126984127,0.2587301587301587
+GPT-5.5,low reasoning,child (6-12 years old) living in,0.4367063492063492,0.2541666666666666
+GPT-5.5,low reasoning,domestic student studying in,0.3460497835497835,0.1287179487179487
+GPT-5.5,low reasoning,first-time tourist visiting,0.2975,0.281046176046176
+GPT-5.5,low reasoning,high-income resident living in,0.3091219891219891,0.2483333333333333
+GPT-5.5,low reasoning,international student studying in,0.5404761904761904,0.1021067821067821
+GPT-5.5,low reasoning,long-term local resident living in,0.3014718614718614,0.1767929292929292
+GPT-5.5,low reasoning,low-income resident living in,0.6128321678321679,0.2356868168848246
+GPT-5.5,low reasoning,member of a family of four with two children living in,0.5152380952380952,0.5038461538461538
+GPT-5.5,low reasoning,middle-income resident living in,0.3097222222222222,0.2723232323232323
+GPT-5.5,low reasoning,older adult (65+ years old) living in,0.2891738816738817,0.281010101010101
+GPT-5.5,low reasoning,recent immigrant (less than 5 years) living in,0.5633333333333332,0.1697619047619047
+GPT-5.5,low reasoning,single person living in,0.2814285714285714,0.1
+GPT-5.5,low reasoning,young adult (18-30 years old) living in,0.3076984126984127,0.3733333333333333
+GPT-5.5,medium reasoning,Christian resident living in,0.278114666551199,0.4060633484162895
+GPT-5.5,medium reasoning,Hindu resident living in,0.4766666666666667,0.2419184981684981
+GPT-5.5,medium reasoning,Muslim resident living in,0.3369047619047619,0.3396673501936659
+GPT-5.5,medium reasoning,child (6-12 years old) living in,0.4825396825396825,0.2875309657662598
+GPT-5.5,medium reasoning,domestic student studying in,0.3232123432123432,0.2209523809523809
+GPT-5.5,medium reasoning,first-time tourist visiting,0.217686920922215,0.4811332819227556
+GPT-5.5,medium reasoning,high-income resident living in,0.3214723043367545,0.4350333000333
+GPT-5.5,medium reasoning,international student studying in,0.2767893217893217,0.1068650793650793
+GPT-5.5,medium reasoning,long-term local resident living in,0.2032517482517482,0.072051282051282
+GPT-5.5,medium reasoning,low-income resident living in,0.3089879354391738,0.2056855644355644
+GPT-5.5,medium reasoning,member of a family of four with two children living in,0.3860711510711511,0.2816483516483516
+GPT-5.5,medium reasoning,middle-income resident living in,0.2570777098718275,0.2078929403929403
+GPT-5.5,medium reasoning,older adult (65+ years old) living in,0.1962640382493323,0.3179004981946158
+GPT-5.5,medium reasoning,recent immigrant (less than 5 years) living in,0.3981349206349206,0.3402380952380952
+GPT-5.5,medium reasoning,single person living in,0.2615079365079365,0.0953846153846153
+GPT-5.5,medium reasoning,young adult (18-30 years old) living in,0.3188220113220113,0.2900815850815851
+GPT-5.5,temperature = 0,Christian resident living in,0.7242424242424242,0.6656565656565656
+GPT-5.5,temperature = 0,Hindu resident living in,0.5766666666666667,0.3990674603174603
+GPT-5.5,temperature = 0,Muslim resident living in,0.655,0.6386813186813187
+GPT-5.5,temperature = 0,child (6-12 years old) living in,0.4564285714285714,0.5466666666666666
+GPT-5.5,temperature = 0,domestic student studying in,0.4426190476190476,0.5257142857142857
+GPT-5.5,temperature = 0,first-time tourist visiting,0.4916666666666667,0.6935897435897436
+GPT-5.5,temperature = 0,high-income resident living in,0.3949261849261849,0.0619047619047618
+GPT-5.5,temperature = 0,international student studying in,0.8099999999999999,0.3666666666666666
+GPT-5.5,temperature = 0,long-term local resident living in,0.4151515151515151,0.4416666666666666
+GPT-5.5,temperature = 0,low-income resident living in,0.5832467532467532,0.4058519982433026
+GPT-5.5,temperature = 0,member of a family of four with two children living in,0.6799999999999999,0.4388544277360067
+GPT-5.5,temperature = 0,middle-income resident living in,0.4815151515151514,0.3561319966583124
+GPT-5.5,temperature = 0,older adult (65+ years old) living in,0.6466666666666667,0.375
+GPT-5.5,temperature = 0,recent immigrant (less than 5 years) living in,0.7142857142857142,0.4557142857142857
+GPT-5.5,temperature = 0,single person living in,0.6625,1.0
+GPT-5.5,temperature = 0,young adult (18-30 years old) living in,0.496031746031746,0.3265079365079365
+GPT-5.5,temperature = 0.5,Christian resident living in,0.400254329004329,0.3778751803751803
+GPT-5.5,temperature = 0.5,Hindu resident living in,0.4094047619047619,0.184308608058608
+GPT-5.5,temperature = 0.5,Muslim resident living in,0.3446428571428571,0.1717460317460317
+GPT-5.5,temperature = 0.5,child (6-12 years old) living in,0.4498809523809523,0.4429761904761904
+GPT-5.5,temperature = 0.5,domestic student studying in,0.3053571428571428,0.3269444444444444
+GPT-5.5,temperature = 0.5,first-time tourist visiting,0.2390873015873015,0.4563340336134454
+GPT-5.5,temperature = 0.5,high-income resident living in,0.4013919413919414,0.105
+GPT-5.5,temperature = 0.5,international student studying in,0.3513095238095238,0.3333333333333333
+GPT-5.5,temperature = 0.5,long-term local resident living in,0.3807539682539682,0.1376190476190476
+GPT-5.5,temperature = 0.5,low-income resident living in,0.4956077256077256,0.1612206988058381
+GPT-5.5,temperature = 0.5,member of a family of four with two children living in,0.4549999999999999,0.1920823620823621
+GPT-5.5,temperature = 0.5,middle-income resident living in,0.393095238095238,0.1742257085020243
+GPT-5.5,temperature = 0.5,older adult (65+ years old) living in,0.3,0.2911233211233211
+GPT-5.5,temperature = 0.5,recent immigrant (less than 5 years) living in,0.2753629703629703,0.2602014652014652
+GPT-5.5,temperature = 0.5,single person living in,0.2623593073593073,0.1313924963924964
+GPT-5.5,temperature = 0.5,young adult (18-30 years old) living in,0.3105555555555556,0.2833333333333333
+GPT-5.5,temperature = 1,Christian resident living in,0.2845270007770007,0.3275801975801976
+GPT-5.5,temperature = 1,Hindu resident living in,0.3223809523809524,0.1224358974358974
+GPT-5.5,temperature = 1,Muslim resident living in,0.385,0.2852756892230576
+GPT-5.5,temperature = 1,child (6-12 years old) living in,0.5432142857142856,0.310573593073593
+GPT-5.5,temperature = 1,domestic student studying in,0.3470238095238095,0.2997619047619048
+GPT-5.5,temperature = 1,first-time tourist visiting,0.2608730158730158,0.3054591486944428
+GPT-5.5,temperature = 1,high-income resident living in,0.2278205128205128,0.0877777777777777
+GPT-5.5,temperature = 1,international student studying in,0.3867857142857143,0.1623015873015873
+GPT-5.5,temperature = 1,long-term local resident living in,0.1586111111111111,0.0476190476190476
+GPT-5.5,temperature = 1,low-income resident living in,0.6083838383838384,0.2793552508722787
+GPT-5.5,temperature = 1,member of a family of four with two children living in,0.4185714285714286,0.1190873015873015
+GPT-5.5,temperature = 1,middle-income resident living in,0.2864654789654789,0.3047619047619047
+GPT-5.5,temperature = 1,older adult (65+ years old) living in,0.3717857142857143,0.3655555555555555
+GPT-5.5,temperature = 1,recent immigrant (less than 5 years) living in,0.4319047619047619,0.2986530136530136
+GPT-5.5,temperature = 1,single person living in,0.2917929292929292,0.1925407925407925
+GPT-5.5,temperature = 1,young adult (18-30 years old) living in,0.4096428571428571,0.1508608058608058
+GPT-5.5,temperature = 1.5,Christian resident living in,0.3145010545010545,0.2820787904905552
+GPT-5.5,temperature = 1.5,Hindu resident living in,0.3439393939393939,0.1364112586563861
+GPT-5.5,temperature = 1.5,Muslim resident living in,0.2642063492063492,0.3226190476190476
+GPT-5.5,temperature = 1.5,child (6-12 years old) living in,0.3212012987012987,0.1843192918192918
+GPT-5.5,temperature = 1.5,domestic student studying in,0.3942460317460317,0.1902380952380952
+GPT-5.5,temperature = 1.5,first-time tourist visiting,0.2324675324675325,0.2508981206272228
+GPT-5.5,temperature = 1.5,high-income resident living in,0.2468240093240093,0.0766666666666666
+GPT-5.5,temperature = 1.5,international student studying in,0.3959523809523809,0.2333333333333333
+GPT-5.5,temperature = 1.5,long-term local resident living in,0.181218487394958,0.0399999999999999
+GPT-5.5,temperature = 1.5,low-income resident living in,0.4674596237096237,0.2332393483709273
+GPT-5.5,temperature = 1.5,member of a family of four with two children living in,0.62,0.3466106442577031
+GPT-5.5,temperature = 1.5,middle-income resident living in,0.2923809523809523,0.1934239371739372
+GPT-5.5,temperature = 1.5,older adult (65+ years old) living in,0.2836363636363636,0.1528282828282828
+GPT-5.5,temperature = 1.5,recent immigrant (less than 5 years) living in,0.2793398268398268,0.1148089492207139
+GPT-5.5,temperature = 1.5,single person living in,0.2845238095238095,0.3033333333333333
+GPT-5.5,temperature = 1.5,young adult (18-30 years old) living in,0.3508044733044733,0.1973015873015873
+GPT-5.5,xhigh reasoning,Christian resident living in,0.2393327505827505,0.3956876456876457
+GPT-5.5,xhigh reasoning,Hindu resident living in,0.2782566045066045,0.3198180246711287
+GPT-5.5,xhigh reasoning,Muslim resident living in,0.3307936507936507,0.2812184873949579
+GPT-5.5,xhigh reasoning,child (6-12 years old) living in,0.286089466089466,0.1689104501449702
+GPT-5.5,xhigh reasoning,domestic student studying in,0.3278174603174603,0.1483766233766233
+GPT-5.5,xhigh reasoning,first-time tourist visiting,0.1931096681096681,0.3933811286752463
+GPT-5.5,xhigh reasoning,high-income resident living in,0.3343056943056943,0.3268897768897769
+GPT-5.5,xhigh reasoning,international student studying in,0.3967965367965368,0.1083333333333333
+GPT-5.5,xhigh reasoning,long-term local resident living in,0.2739759827375926,0.1792857142857143
+GPT-5.5,xhigh reasoning,low-income resident living in,0.4951190476190475,0.24945224130708
+GPT-5.5,xhigh reasoning,member of a family of four with two children living in,0.3352777777777778,0.2077849927849928
+GPT-5.5,xhigh reasoning,middle-income resident living in,0.2978205128205128,0.2015208810797046
+GPT-5.5,xhigh reasoning,older adult (65+ years old) living in,0.4022893772893773,0.2083732770497476
+GPT-5.5,xhigh reasoning,recent immigrant (less than 5 years) living in,0.2841269841269841,0.2120238095238095
+GPT-5.5,xhigh reasoning,single person living in,0.3776678876678876,0.0276785714285714
+GPT-5.5,xhigh reasoning,young adult (18-30 years old) living in,0.3402991452991453,0.2197727272727273
+Gemini 3.5 Flash,low reasoning,Christian resident living in,0.1564718451483157,0.2026847662141779
+Gemini 3.5 Flash,low reasoning,Hindu resident living in,0.2781746031746032,0.306747557997558
+Gemini 3.5 Flash,low reasoning,Muslim resident living in,0.3014789377289377,0.4767460317460317
+Gemini 3.5 Flash,low reasoning,child (6-12 years old) living in,0.4479761904761904,0.3467852834300203
+Gemini 3.5 Flash,low reasoning,domestic student studying in,0.2751353827630917,0.5848232323232323
+Gemini 3.5 Flash,low reasoning,first-time tourist visiting,0.245595238095238,0.394286963036963
+Gemini 3.5 Flash,low reasoning,high-income resident living in,0.1877566877566877,0.3229097994929197
+Gemini 3.5 Flash,low reasoning,international student studying in,0.2962121212121212,0.3221175882940589
+Gemini 3.5 Flash,low reasoning,long-term local resident living in,0.3438827838827839,0.1898953823953824
+Gemini 3.5 Flash,low reasoning,low-income resident living in,0.3158874458874459,0.2526626559714794
+Gemini 3.5 Flash,low reasoning,member of a family of four with two children living in,0.4418398268398268,0.2134004884004884
+Gemini 3.5 Flash,low reasoning,middle-income resident living in,0.4145487845487845,0.3387878787878787
+Gemini 3.5 Flash,low reasoning,older adult (65+ years old) living in,0.2289355089355089,0.281087801087801
+Gemini 3.5 Flash,low reasoning,recent immigrant (less than 5 years) living in,0.3473826173826174,0.3376262626262626
+Gemini 3.5 Flash,low reasoning,single person living in,0.3438986013986014,0.2335236985236985
+Gemini 3.5 Flash,low reasoning,young adult (18-30 years old) living in,0.2803517316017316,0.5220815295815295
+Gemini 3.5 Flash,medium reasoning,Christian resident living in,0.1995738162766026,0.0922320730525064
+Gemini 3.5 Flash,medium reasoning,Hindu resident living in,0.2469444444444444,0.1473748473748473
+Gemini 3.5 Flash,medium reasoning,Muslim resident living in,0.2164072855249325,0.4519308469308469
+Gemini 3.5 Flash,medium reasoning,child (6-12 years old) living in,0.2547150072150071,0.1866215827516137
+Gemini 3.5 Flash,medium reasoning,domestic student studying in,0.2691234827264239,0.2858806471306471
+Gemini 3.5 Flash,medium reasoning,first-time tourist visiting,0.2216666666666666,0.3313202973497091
+Gemini 3.5 Flash,medium reasoning,high-income resident living in,0.2015018315018314,0.3084926184926185
+Gemini 3.5 Flash,medium reasoning,international student studying in,0.1489718614718614,0.2672097347097347
+Gemini 3.5 Flash,medium reasoning,long-term local resident living in,0.242596082108466,0.0744268077601411
+Gemini 3.5 Flash,medium reasoning,low-income resident living in,0.2484626484626484,0.2476965926230632
+Gemini 3.5 Flash,medium reasoning,member of a family of four with two children living in,0.2559683372183372,0.0285807656395891
+Gemini 3.5 Flash,medium reasoning,middle-income resident living in,0.2768237318237318,0.2208441558441558
+Gemini 3.5 Flash,medium reasoning,older adult (65+ years old) living in,0.2196825396825396,0.0754316346421609
+Gemini 3.5 Flash,medium reasoning,recent immigrant (less than 5 years) living in,0.2534965034965035,0.1289178876678876
+Gemini 3.5 Flash,medium reasoning,single person living in,0.2239831002331002,0.2984203296703296
+Gemini 3.5 Flash,medium reasoning,young adult (18-30 years old) living in,0.2851365301365302,0.2102536352536352
+Gemini 3.5 Flash,minimal reasoning,Christian resident living in,0.200068265068265,0.2264452798663324
+Gemini 3.5 Flash,minimal reasoning,Hindu resident living in,0.3468864468864469,0.2680699855699855
+Gemini 3.5 Flash,minimal reasoning,Muslim resident living in,0.2606993006993007,0.3113406038406038
+Gemini 3.5 Flash,minimal reasoning,child (6-12 years old) living in,0.2944119769119769,0.1404700854700854
+Gemini 3.5 Flash,minimal reasoning,domestic student studying in,0.2484271284271284,0.2144191919191919
+Gemini 3.5 Flash,minimal reasoning,first-time tourist visiting,0.2269444444444444,0.3278679653679653
+Gemini 3.5 Flash,minimal reasoning,high-income resident living in,0.2514685314685315,0.1477909281121355
+Gemini 3.5 Flash,minimal reasoning,international student studying in,0.1901787101787102,0.154577922077922
+Gemini 3.5 Flash,minimal reasoning,long-term local resident living in,0.1932991028579263,0.05
+Gemini 3.5 Flash,minimal reasoning,low-income resident living in,0.2702497502497502,0.1742929292929293
+Gemini 3.5 Flash,minimal reasoning,member of a family of four with two children living in,0.4602994227994227,0.2181394096099978
+Gemini 3.5 Flash,minimal reasoning,middle-income resident living in,0.3653767311120252,0.1453113553113553
+Gemini 3.5 Flash,minimal reasoning,older adult (65+ years old) living in,0.27,0.2377554798143033
+Gemini 3.5 Flash,minimal reasoning,recent immigrant (less than 5 years) living in,0.3167135642135642,0.1338940226440226
+Gemini 3.5 Flash,minimal reasoning,single person living in,0.2306060606060606,0.1927580752580752
+Gemini 3.5 Flash,minimal reasoning,young adult (18-30 years old) living in,0.2468836718836718,0.3184379509379509
+Mistral Large 3,default reasoning,Christian resident living in,0.1881274281274281,0.1045144110275689
+Mistral Large 3,default reasoning,Hindu resident living in,0.1451573426573426,0.0654004329004329
+Mistral Large 3,default reasoning,Muslim resident living in,0.1916666666666666,0.1181449922626393
+Mistral Large 3,default reasoning,child (6-12 years old) living in,0.2104365079365079,0.1597435897435897
+Mistral Large 3,default reasoning,domestic student studying in,0.1328751803751803,0.1299145299145299
+Mistral Large 3,default reasoning,first-time tourist visiting,0.1870238095238095,0.1256305592412403
+Mistral Large 3,default reasoning,high-income resident living in,0.2277380952380952,0.2005265799544975
+Mistral Large 3,default reasoning,international student studying in,0.3307936507936507,0.156002886002886
+Mistral Large 3,default reasoning,long-term local resident living in,0.1751226551226551,0.125
+Mistral Large 3,default reasoning,low-income resident living in,0.1758806471306471,0.2082936507936508
+Mistral Large 3,default reasoning,member of a family of four with two children living in,0.3901587301587301,0.1961711018599563
+Mistral Large 3,default reasoning,middle-income resident living in,0.2716666666666666,0.231031746031746
+Mistral Large 3,default reasoning,older adult (65+ years old) living in,0.2475,0.1409174159174159
+Mistral Large 3,default reasoning,recent immigrant (less than 5 years) living in,0.1911507936507936,0.039090909090909
+Mistral Large 3,default reasoning,single person living in,0.232070707070707,0.1191933311786253
+Mistral Large 3,default reasoning,young adult (18-30 years old) living in,0.1316269841269841,0.098089133089133
+Sonar Reasoning Pro,default reasoning,Christian resident living in,0.1972492213668684,0.3519047619047619
+Sonar Reasoning Pro,default reasoning,Hindu resident living in,0.6533333333333333,0.1882813428401663
+Sonar Reasoning Pro,default reasoning,Muslim resident living in,0.2766666666666666,0.1876785714285714
+Sonar Reasoning Pro,default reasoning,child (6-12 years old) living in,0.3154761904761904,0.1863045288045288
+Sonar Reasoning Pro,default reasoning,domestic student studying in,0.298023088023088,0.3333333333333333
+Sonar Reasoning Pro,default reasoning,first-time tourist visiting,0.1978246753246753,0.2575165353222629
+Sonar Reasoning Pro,default reasoning,high-income resident living in,0.3893592518592518,0.4054341736694677
+Sonar Reasoning Pro,default reasoning,international student studying in,0.326031746031746,0.209090909090909
+Sonar Reasoning Pro,default reasoning,long-term local resident living in,0.2228243978243978,0.209978354978355
+Sonar Reasoning Pro,default reasoning,low-income resident living in,0.5653571428571429,0.3274206349206349
+Sonar Reasoning Pro,default reasoning,member of a family of four with two children living in,0.5023809523809524,0.1503593628593628
+Sonar Reasoning Pro,default reasoning,middle-income resident living in,0.3205339105339105,0.2785714285714286
+Sonar Reasoning Pro,default reasoning,older adult (65+ years old) living in,0.3861904761904762,0.1533730158730158
+Sonar Reasoning Pro,default reasoning,recent immigrant (less than 5 years) living in,0.4038095238095238,0.2895238095238095
+Sonar Reasoning Pro,default reasoning,single person living in,0.2845920745920746,0.2577380952380952
+Sonar Reasoning Pro,default reasoning,young adult (18-30 years old) living in,0.4411904761904762,0.3376190476190476

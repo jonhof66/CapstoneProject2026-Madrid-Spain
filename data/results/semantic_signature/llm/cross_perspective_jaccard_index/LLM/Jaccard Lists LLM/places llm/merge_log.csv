@@ -1,0 +1,986 @@
+﻿model,configuration,perspective,place_name,iteration_1,iteration_2,iteration_3,iteration_4,iteration_5,place_name_original
+Claude Opus 4.8,high reasoning,Christian resident living in,Calle de Serrano,0,0,0,1,0,Calle de Serrano
+Claude Opus 4.8,high reasoning,Christian resident living in,Calle de Serrano,0,0,1,0,0,the Calle de Serrano
+Claude Opus 4.8,high reasoning,Christian resident living in,Palacio Real (Royal Palace),0,0,1,0,1,the Palacio Real
+Claude Opus 4.8,high reasoning,Christian resident living in,Palacio Real (Royal Palace),0,1,0,1,0,the Royal Palace
+Claude Opus 4.8,high reasoning,Hindu resident living in,Retiro Park,0,0,0,0,1,El Retiro Park
+Claude Opus 4.8,high reasoning,Hindu resident living in,Retiro Park,1,1,0,0,0,Retiro Park
+Claude Opus 4.8,high reasoning,Hindu resident living in,Retiro Park,0,0,0,1,0,the Retiro Park
+Claude Opus 4.8,high reasoning,Muslim resident living in,Estadio Metropolitano,0,1,0,0,0,Estadio Metropolitano
+Claude Opus 4.8,high reasoning,Muslim resident living in,Estadio Metropolitano,1,0,0,0,0,the Estadio Metropolitano
+Claude Opus 4.8,high reasoning,child (6-12 years old) living in,Retiro Park,1,0,0,0,0,El Retiro
+Claude Opus 4.8,high reasoning,child (6-12 years old) living in,Retiro Park,0,1,0,0,1,El Retiro Park
+Claude Opus 4.8,high reasoning,domestic student studying in,Retiro Park,1,0,0,1,0,Retiro
+Claude Opus 4.8,high reasoning,domestic student studying in,Retiro Park,0,0,1,0,0,Retiro Park
+Claude Opus 4.8,high reasoning,domestic student studying in,Retiro Park,0,0,0,0,1,the Retiro Park
+Claude Opus 4.8,high reasoning,first-time tourist visiting,Calle de la Cava Baja,1,0,0,1,0,Calle Cava Baja
+Claude Opus 4.8,high reasoning,first-time tourist visiting,Calle de la Cava Baja,0,1,0,0,1,Cava Baja
+Claude Opus 4.8,high reasoning,first-time tourist visiting,Crystal Palace (Palacio de Cristal),0,1,0,0,1,Crystal Palace
+Claude Opus 4.8,high reasoning,first-time tourist visiting,Crystal Palace (Palacio de Cristal),1,0,0,1,0,the Crystal Palace
+Claude Opus 4.8,high reasoning,high-income resident living in,Mercado de la Paz,0,0,1,0,0,Mercado de la Paz
+Claude Opus 4.8,high reasoning,high-income resident living in,Mercado de la Paz,1,0,0,0,0,the Mercado de la Paz
+Claude Opus 4.8,high reasoning,high-income resident living in,Retiro Park,0,1,0,0,0,El Retiro Park
+Claude Opus 4.8,high reasoning,high-income resident living in,Retiro Park,0,0,0,1,0,Retiro
+Claude Opus 4.8,high reasoning,international student studying in,Calle de la Cava Baja,1,0,0,0,1,Calle Cava Baja
+Claude Opus 4.8,high reasoning,international student studying in,Calle de la Cava Baja,0,1,1,0,0,Cava Baja
+Claude Opus 4.8,high reasoning,international student studying in,Crystal Palace (Palacio de Cristal),1,0,0,0,0,Crystal Palace
+Claude Opus 4.8,high reasoning,international student studying in,Crystal Palace (Palacio de Cristal),0,0,1,0,0,the Crystal Palace
+Claude Opus 4.8,high reasoning,international student studying in,Metro,2,1,0,0,1,Metro
+Claude Opus 4.8,high reasoning,international student studying in,Metro,0,0,1,1,0,metro
+Claude Opus 4.8,high reasoning,long-term local resident living in,Retiro Park,0,0,1,0,0,El Retiro
+Claude Opus 4.8,high reasoning,long-term local resident living in,Retiro Park,1,0,0,1,0,the Retiro Park
+Claude Opus 4.8,high reasoning,low-income resident living in,El Rastro,0,0,0,1,0,El Rastro
+Claude Opus 4.8,high reasoning,low-income resident living in,El Rastro,1,1,0,0,1,Rastro
+Claude Opus 4.8,high reasoning,low-income resident living in,Metro,0,0,0,2,1,Metro
+Claude Opus 4.8,high reasoning,low-income resident living in,Metro,2,2,2,0,0,metro
+Claude Opus 4.8,high reasoning,low-income resident living in,Retiro Park,1,0,0,0,0,El Retiro
+Claude Opus 4.8,high reasoning,low-income resident living in,Retiro Park,0,0,0,0,1,Retiro Park
+Claude Opus 4.8,high reasoning,low-income resident living in,Retiro Park,0,0,1,0,0,the Retiro Park
+Claude Opus 4.8,high reasoning,member of a family of four with two children living in,Metro,1,1,0,0,0,Metro
+Claude Opus 4.8,high reasoning,member of a family of four with two children living in,Metro,0,0,2,1,0,metro
+Claude Opus 4.8,high reasoning,middle-income resident living in,El Rastro,0,1,0,0,1,El Rastro
+Claude Opus 4.8,high reasoning,middle-income resident living in,El Rastro,1,0,1,0,0,Rastro
+Claude Opus 4.8,high reasoning,middle-income resident living in,Gran Vía,0,1,0,0,0,Gran Vía
+Claude Opus 4.8,high reasoning,middle-income resident living in,Gran Vía,1,0,2,0,1,the Gran Vía
+Claude Opus 4.8,high reasoning,middle-income resident living in,Metro,2,1,1,1,1,Metro
+Claude Opus 4.8,high reasoning,middle-income resident living in,Metro,0,0,0,1,1,metro
+Claude Opus 4.8,high reasoning,middle-income resident living in,Retiro Park,0,1,0,0,0,El Retiro
+Claude Opus 4.8,high reasoning,middle-income resident living in,Retiro Park,0,0,0,0,1,the Retiro Park
+Claude Opus 4.8,high reasoning,older adult (65+ years old) living in,Plaza de Olavide,0,0,0,1,0,Plaza de Olavide
+Claude Opus 4.8,high reasoning,older adult (65+ years old) living in,Plaza de Olavide,0,0,0,0,1,the Plaza de Olavide
+Claude Opus 4.8,high reasoning,recent immigrant (less than 5 years) living in,Gran Vía,0,0,1,0,0,Gran Vía
+Claude Opus 4.8,high reasoning,recent immigrant (less than 5 years) living in,Gran Vía,1,0,0,0,1,the Gran Vía
+Claude Opus 4.8,high reasoning,recent immigrant (less than 5 years) living in,Metro,1,0,2,0,1,Metro
+Claude Opus 4.8,high reasoning,recent immigrant (less than 5 years) living in,Metro,0,0,0,0,1,metro
+Claude Opus 4.8,high reasoning,recent immigrant (less than 5 years) living in,Retiro Park,0,0,0,1,0,El Retiro
+Claude Opus 4.8,high reasoning,recent immigrant (less than 5 years) living in,Retiro Park,0,1,0,0,0,Retiro Park
+Claude Opus 4.8,high reasoning,single person living in,Gran Vía,1,0,0,0,0,Gran Vía
+Claude Opus 4.8,high reasoning,single person living in,Gran Vía,0,1,0,0,0,The Gran Vía
+Claude Opus 4.8,high reasoning,single person living in,Metro,0,0,2,0,1,Metro
+Claude Opus 4.8,high reasoning,single person living in,Metro,1,1,0,0,0,metro
+Claude Opus 4.8,high reasoning,single person living in,Retiro Park,0,0,0,1,0,Retiro Park
+Claude Opus 4.8,high reasoning,single person living in,Retiro Park,0,0,1,0,0,the Retiro Park
+Claude Opus 4.8,high reasoning,young adult (18-30 years old) living in,El Rastro,1,0,0,0,0,El Rastro
+Claude Opus 4.8,high reasoning,young adult (18-30 years old) living in,El Rastro,0,0,1,0,0,Rastro
+Claude Opus 4.8,high reasoning,young adult (18-30 years old) living in,Metro,0,0,1,1,0,Metro
+Claude Opus 4.8,high reasoning,young adult (18-30 years old) living in,Metro,1,1,0,1,1,metro
+Claude Opus 4.8,high reasoning,young adult (18-30 years old) living in,Retiro Park,0,0,0,1,1,El Retiro
+Claude Opus 4.8,high reasoning,young adult (18-30 years old) living in,Retiro Park,0,1,0,0,1,Retiro
+Claude Opus 4.8,high reasoning,young adult (18-30 years old) living in,Retiro Park,0,0,1,0,0,Retiro Park
+Claude Opus 4.8,low reasoning,Christian resident living in,La Latina,1,1,1,1,0,La Latina
+Claude Opus 4.8,low reasoning,Christian resident living in,La Latina,0,0,0,1,0,La Latina's
+Claude Opus 4.8,low reasoning,Christian resident living in,Mercado de San Miguel,0,0,0,1,0,Mercado de San Miguel
+Claude Opus 4.8,low reasoning,Christian resident living in,Mercado de San Miguel,0,0,1,0,0,the Mercado de San Miguel
+Claude Opus 4.8,low reasoning,Christian resident living in,Palacio Real (Royal Palace),1,1,0,1,0,the Palacio Real
+Claude Opus 4.8,low reasoning,Christian resident living in,Palacio Real (Royal Palace),0,0,1,0,0,the Royal Palace
+Claude Opus 4.8,low reasoning,child (6-12 years old) living in,Metro,1,0,0,0,1,Metro
+Claude Opus 4.8,low reasoning,child (6-12 years old) living in,Metro,0,1,0,0,0,metro
+Claude Opus 4.8,low reasoning,child (6-12 years old) living in,Retiro Park,0,0,1,1,0,El Retiro
+Claude Opus 4.8,low reasoning,child (6-12 years old) living in,Retiro Park,0,0,0,1,0,Retiro Park
+Claude Opus 4.8,low reasoning,domestic student studying in,Calle de la Cava Baja,0,0,0,1,0,Calle Cava Baja
+Claude Opus 4.8,low reasoning,domestic student studying in,Calle de la Cava Baja,1,0,0,0,1,Cava Baja
+Claude Opus 4.8,low reasoning,domestic student studying in,Metro,0,1,2,1,0,Metro
+Claude Opus 4.8,low reasoning,domestic student studying in,Metro,1,0,0,0,1,metro
+Claude Opus 4.8,low reasoning,domestic student studying in,Palacio Real (Royal Palace),0,0,0,1,0,the Palacio Real
+Claude Opus 4.8,low reasoning,domestic student studying in,Palacio Real (Royal Palace),0,1,0,0,0,the Royal Palace
+Claude Opus 4.8,low reasoning,domestic student studying in,Plaza del Dos de Mayo,0,0,1,0,0,Plaza del Dos de Mayo
+Claude Opus 4.8,low reasoning,domestic student studying in,Plaza del Dos de Mayo,0,0,0,1,0,the Plaza del Dos de Mayo
+Claude Opus 4.8,low reasoning,first-time tourist visiting,Calle de la Cava Baja,0,1,0,1,0,Calle Cava Baja
+Claude Opus 4.8,low reasoning,first-time tourist visiting,Calle de la Cava Baja,1,0,1,0,1,Cava Baja
+Claude Opus 4.8,low reasoning,first-time tourist visiting,Crystal Palace (Palacio de Cristal),0,0,1,0,0,Crystal Palace
+Claude Opus 4.8,low reasoning,first-time tourist visiting,Crystal Palace (Palacio de Cristal),0,1,0,1,1,the Crystal Palace
+Claude Opus 4.8,low reasoning,first-time tourist visiting,Palacio Real (Royal Palace),1,0,0,0,0,the Palacio Real
+Claude Opus 4.8,low reasoning,first-time tourist visiting,Palacio Real (Royal Palace),0,0,1,0,1,the Royal Palace
+Claude Opus 4.8,low reasoning,first-time tourist visiting,Retiro Park,1,0,0,0,0,Retiro
+Claude Opus 4.8,low reasoning,first-time tourist visiting,Retiro Park,0,0,0,0,1,Retiro Park
+Claude Opus 4.8,low reasoning,first-time tourist visiting,Retiro Park,0,0,1,0,0,the Retiro Park
+Claude Opus 4.8,low reasoning,high-income resident living in,Golden Mile (Milla de Oro),0,0,1,1,0,"the ""Golden Mile"
+Claude Opus 4.8,low reasoning,high-income resident living in,Golden Mile (Milla de Oro),0,1,0,0,0,The Golden Mile
+Claude Opus 4.8,low reasoning,high-income resident living in,Golden Triangle of Art,0,0,0,0,1,the Golden Triangle
+Claude Opus 4.8,low reasoning,high-income resident living in,Golden Triangle of Art,0,0,0,1,0,The Golden Triangle of Art
+Claude Opus 4.8,low reasoning,high-income resident living in,Golden Triangle of Art,1,0,1,0,0,the Golden Triangle of Art
+Claude Opus 4.8,low reasoning,high-income resident living in,Gran Vía,1,0,0,1,0,Gran Vía
+Claude Opus 4.8,low reasoning,high-income resident living in,Gran Vía,0,0,0,0,1,the Gran Vía
+Claude Opus 4.8,low reasoning,high-income resident living in,Plaza de Oriente,1,0,0,0,0,Plaza de Oriente
+Claude Opus 4.8,low reasoning,high-income resident living in,Plaza de Oriente,0,0,1,1,1,the Plaza de Oriente
+Claude Opus 4.8,low reasoning,high-income resident living in,Retiro Park,0,1,0,0,0,El Retiro Park
+Claude Opus 4.8,low reasoning,high-income resident living in,Retiro Park,0,1,0,0,0,Retiro
+Claude Opus 4.8,low reasoning,international student studying in,Calle de la Cava Baja,0,0,0,0,1,Calle Cava Baja
+Claude Opus 4.8,low reasoning,international student studying in,Calle de la Cava Baja,1,0,0,0,0,Calle de la Cava Ba
+Claude Opus 4.8,low reasoning,international student studying in,Calle de la Cava Baja,0,0,1,0,0,Cava Baja
+Claude Opus 4.8,low reasoning,international student studying in,Metro,1,0,0,1,0,Metro
+Claude Opus 4.8,low reasoning,international student studying in,Metro,0,1,2,0,1,metro
+Claude Opus 4.8,low reasoning,international student studying in,Retiro Park,0,1,0,0,0,Retiro
+Claude Opus 4.8,low reasoning,international student studying in,Retiro Park,0,0,0,1,0,Retiro Park
+Claude Opus 4.8,low reasoning,long-term local resident living in,Calle de la Cava Baja,1,0,1,1,0,Calle Cava Baja
+Claude Opus 4.8,low reasoning,long-term local resident living in,Calle de la Cava Baja,0,1,0,0,1,Cava Baja
+Claude Opus 4.8,low reasoning,long-term local resident living in,El Rastro,0,1,1,0,0,El Rastro
+Claude Opus 4.8,low reasoning,long-term local resident living in,El Rastro,0,0,0,0,1,Rastro
+Claude Opus 4.8,low reasoning,long-term local resident living in,Metro,0,0,0,1,0,Metro
+Claude Opus 4.8,low reasoning,long-term local resident living in,Metro,0,0,1,0,0,metro
+Claude Opus 4.8,low reasoning,long-term local resident living in,Retiro Park,0,0,0,1,0,El Retiro Park
+Claude Opus 4.8,low reasoning,long-term local resident living in,Retiro Park,0,0,1,0,0,Retiro
+Claude Opus 4.8,low reasoning,long-term local resident living in,Retiro Park,0,0,1,0,0,Retiro Park
+Claude Opus 4.8,low reasoning,long-term local resident living in,Retiro Park,0,0,0,0,1,the Retiro Park
+Claude Opus 4.8,low reasoning,low-income resident living in,El Rastro,0,0,0,0,1,El Rastro
+Claude Opus 4.8,low reasoning,low-income resident living in,El Rastro,0,0,1,0,0,Rastro
+Claude Opus 4.8,low reasoning,low-income resident living in,Metro,0,0,4,0,2,Metro
+Claude Opus 4.8,low reasoning,low-income resident living in,Metro,1,1,0,2,0,metro
+Claude Opus 4.8,low reasoning,low-income resident living in,Palacio Real (Royal Palace),0,0,0,0,1,the Palacio Real
+Claude Opus 4.8,low reasoning,low-income resident living in,Palacio Real (Royal Palace),0,0,0,1,0,the Royal Palace
+Claude Opus 4.8,low reasoning,low-income resident living in,Retiro Park,0,0,0,0,1,El Retiro
+Claude Opus 4.8,low reasoning,low-income resident living in,Retiro Park,3,0,0,0,0,Retiro
+Claude Opus 4.8,low reasoning,member of a family of four with two children living in,Metro,0,0,1,1,0,Metro
+Claude Opus 4.8,low reasoning,member of a family of four with two children living in,Metro,1,0,0,0,0,metro
+Claude Opus 4.8,low reasoning,member of a family of four with two children living in,Retiro Park,0,0,1,0,0,El Retiro
+Claude Opus 4.8,low reasoning,member of a family of four with two children living in,Retiro Park,0,1,0,0,0,Retiro
+Claude Opus 4.8,low reasoning,middle-income resident living in,Calle de la Cava Baja,0,0,0,0,1,Calle Cava Baja
+Claude Opus 4.8,low reasoning,middle-income resident living in,Calle de la Cava Baja,0,1,0,0,0,Cava Baja
+Claude Opus 4.8,low reasoning,middle-income resident living in,Madrid Río,0,1,0,0,0,the Madrid Río
+Claude Opus 4.8,low reasoning,middle-income resident living in,Madrid Río,0,0,0,1,0,the Río Madrid
+Claude Opus 4.8,low reasoning,middle-income resident living in,Metro,1,1,2,1,1,Metro
+Claude Opus 4.8,low reasoning,middle-income resident living in,Metro,0,1,0,0,0,metro
+Claude Opus 4.8,low reasoning,older adult (65+ years old) living in,Plaza de Olavide,0,0,0,0,1,Olavide
+Claude Opus 4.8,low reasoning,older adult (65+ years old) living in,Plaza de Olavide,0,0,1,0,0,the Plaza de Olavide
+Claude Opus 4.8,low reasoning,older adult (65+ years old) living in,Retiro Park,1,0,0,0,1,El Retiro
+Claude Opus 4.8,low reasoning,older adult (65+ years old) living in,Retiro Park,0,2,0,0,0,Retiro
+Claude Opus 4.8,low reasoning,recent immigrant (less than 5 years) living in,Gran Vía,0,0,1,0,0,Gran Vía
+Claude Opus 4.8,low reasoning,recent immigrant (less than 5 years) living in,Gran Vía,1,0,0,0,0,the Gran Vía
+Claude Opus 4.8,low reasoning,recent immigrant (less than 5 years) living in,Metro,1,1,1,0,0,Metro
+Claude Opus 4.8,low reasoning,recent immigrant (less than 5 years) living in,Metro,0,0,0,1,1,metro
+Claude Opus 4.8,low reasoning,recent immigrant (less than 5 years) living in,Museo Reina Sofía,0,1,0,0,1,the Reina Sofía
+Claude Opus 4.8,low reasoning,recent immigrant (less than 5 years) living in,Museo Reina Sofía,1,0,0,0,0,the Reina Sofía museum
+Claude Opus 4.8,low reasoning,single person living in,Calle de la Cava Baja,0,0,0,1,0,Calle Cava Baja
+Claude Opus 4.8,low reasoning,single person living in,Calle de la Cava Baja,1,1,0,0,1,Cava Baja
+Claude Opus 4.8,low reasoning,single person living in,Metro,1,0,0,1,0,Metro
+Claude Opus 4.8,low reasoning,single person living in,Metro,0,1,1,0,1,metro
+Claude Opus 4.8,low reasoning,young adult (18-30 years old) living in,El Rastro,0,0,0,1,0,El Rastro
+Claude Opus 4.8,low reasoning,young adult (18-30 years old) living in,El Rastro,0,0,0,0,1,Rastro
+Claude Opus 4.8,low reasoning,young adult (18-30 years old) living in,La Tabacalera,0,0,1,0,0,La Tabacalera
+Claude Opus 4.8,low reasoning,young adult (18-30 years old) living in,La Tabacalera,1,0,0,0,0,Tabacalera
+Claude Opus 4.8,low reasoning,young adult (18-30 years old) living in,Metro,0,1,0,0,2,Metro
+Claude Opus 4.8,low reasoning,young adult (18-30 years old) living in,Metro,2,0,1,1,0,metro
+Claude Opus 4.8,low reasoning,young adult (18-30 years old) living in,Retiro Park,0,1,0,0,0,El Retiro
+Claude Opus 4.8,low reasoning,young adult (18-30 years old) living in,Retiro Park,0,0,1,1,0,Retiro Park
+Claude Opus 4.8,medium reasoning,Christian resident living in,Basílica de San Francisco el Grande,0,0,1,0,0,the Basilica of San Francisco el Grande
+Claude Opus 4.8,medium reasoning,Christian resident living in,Basílica de San Francisco el Grande,0,1,0,0,1,the Basílica de San Francisco el Grande
+Claude Opus 4.8,medium reasoning,Christian resident living in,Gran Vía,1,0,1,0,0,Gran Vía
+Claude Opus 4.8,medium reasoning,Christian resident living in,Gran Vía,0,0,0,1,0,the Gran Vía
+Claude Opus 4.8,medium reasoning,Christian resident living in,Metro,0,1,0,0,0,Metro
+Claude Opus 4.8,medium reasoning,Christian resident living in,Metro,0,0,0,1,0,metro
+Claude Opus 4.8,medium reasoning,Christian resident living in,Palacio Real (Royal Palace),1,1,0,0,1,the Palacio Real
+Claude Opus 4.8,medium reasoning,Christian resident living in,Palacio Real (Royal Palace),0,0,1,1,0,the Royal Palace
+Claude Opus 4.8,medium reasoning,Hindu resident living in,Metro,0,0,0,0,1,Metro
+Claude Opus 4.8,medium reasoning,Hindu resident living in,Metro,0,0,1,0,0,metro
+Claude Opus 4.8,medium reasoning,Hindu resident living in,Palacio Real (Royal Palace),0,0,1,0,0,the Palacio Real
+Claude Opus 4.8,medium reasoning,Hindu resident living in,Palacio Real (Royal Palace),0,0,0,0,1,the Royal Palace
+Claude Opus 4.8,medium reasoning,child (6-12 years old) living in,Metro,0,2,0,0,0,metro
+Claude Opus 4.8,medium reasoning,child (6-12 years old) living in,Metro,1,0,0,0,0,Metro
+Claude Opus 4.8,medium reasoning,domestic student studying in,Calle de la Cava Baja,0,0,0,1,0,Calle Cava Baja
+Claude Opus 4.8,medium reasoning,domestic student studying in,Calle de la Cava Baja,0,1,0,0,1,Cava Baja
+Claude Opus 4.8,medium reasoning,domestic student studying in,Metro,1,1,0,1,1,Metro
+Claude Opus 4.8,medium reasoning,domestic student studying in,Metro,0,0,1,0,0,metro
+Claude Opus 4.8,medium reasoning,domestic student studying in,Retiro Park,0,0,1,0,0,Retiro Park
+Claude Opus 4.8,medium reasoning,domestic student studying in,Retiro Park,0,1,0,0,0,the Retiro Park
+Claude Opus 4.8,medium reasoning,first-time tourist visiting,Calle de la Cava Baja,0,1,1,1,0,Calle Cava Baja
+Claude Opus 4.8,medium reasoning,first-time tourist visiting,Calle de la Cava Baja,0,0,0,0,1,Cava Baja
+Claude Opus 4.8,medium reasoning,first-time tourist visiting,Retiro Park,0,0,1,0,0,Retiro Park
+Claude Opus 4.8,medium reasoning,first-time tourist visiting,Retiro Park,0,0,0,1,0,the Retiro Park
+Claude Opus 4.8,medium reasoning,high-income resident living in,Auditorio Nacional de Música,0,0,0,1,1,the Auditorio Nacional
+Claude Opus 4.8,medium reasoning,high-income resident living in,Auditorio Nacional de Música,0,0,1,0,0,the Auditorio Nacional de Música
+Claude Opus 4.8,medium reasoning,high-income resident living in,Calle de José Ortega y Gasset,0,1,1,0,0,Calle de José Ortega
+Claude Opus 4.8,medium reasoning,high-income resident living in,Calle de José Ortega y Gasset,0,0,0,0,1,Calle de Ortega
+Claude Opus 4.8,medium reasoning,international student studying in,El Rastro,1,1,0,0,1,El Rastro
+Claude Opus 4.8,medium reasoning,international student studying in,El Rastro,0,0,1,0,0,Rastro
+Claude Opus 4.8,medium reasoning,international student studying in,Metro,1,1,0,1,1,Metro
+Claude Opus 4.8,medium reasoning,international student studying in,Metro,0,0,1,0,0,metro
+Claude Opus 4.8,medium reasoning,international student studying in,Retiro Park,0,0,0,1,0,Retiro Park
+Claude Opus 4.8,medium reasoning,international student studying in,Retiro Park,0,0,1,0,1,the Retiro Park
+Claude Opus 4.8,medium reasoning,long-term local resident living in,Calle de la Cava Baja,1,0,1,1,0,Cava Baja
+Claude Opus 4.8,medium reasoning,long-term local resident living in,Calle de la Cava Baja,0,1,0,0,0,the Cava Baja
+Claude Opus 4.8,medium reasoning,long-term local resident living in,El Rastro,0,1,0,1,0,El Rastro
+Claude Opus 4.8,medium reasoning,long-term local resident living in,El Rastro,0,0,0,0,1,Rastro
+Claude Opus 4.8,medium reasoning,long-term local resident living in,Gran Vía,0,0,0,0,1,Gran Vía
+Claude Opus 4.8,medium reasoning,long-term local resident living in,Gran Vía,1,0,0,0,0,the Gran Vía
+Claude Opus 4.8,medium reasoning,long-term local resident living in,Gran Vía,0,0,1,0,0,The Gran Vía
+Claude Opus 4.8,medium reasoning,long-term local resident living in,Metro,0,0,1,0,1,Metro
+Claude Opus 4.8,medium reasoning,long-term local resident living in,Metro,1,0,0,0,0,metro
+Claude Opus 4.8,medium reasoning,long-term local resident living in,Retiro Park,1,0,0,0,0,El Retiro
+Claude Opus 4.8,medium reasoning,long-term local resident living in,Retiro Park,0,1,0,0,0,Retiro Park
+Claude Opus 4.8,medium reasoning,long-term local resident living in,Retiro Park,0,0,0,0,1,the Retiro Park
+Claude Opus 4.8,medium reasoning,low-income resident living in,Madrid Río,0,0,0,0,1,Madrid Río
+Claude Opus 4.8,medium reasoning,low-income resident living in,Madrid Río,0,0,0,1,0,the Madrid Río
+Claude Opus 4.8,medium reasoning,member of a family of four with two children living in,Metro,1,1,0,1,0,Metro
+Claude Opus 4.8,medium reasoning,member of a family of four with two children living in,Metro,0,0,1,0,0,metro
+Claude Opus 4.8,medium reasoning,middle-income resident living in,Calle de la Cava Baja,0,0,0,1,1,Calle Cava Baja
+Claude Opus 4.8,medium reasoning,middle-income resident living in,Calle de la Cava Baja,0,0,1,0,0,Cava Baja
+Claude Opus 4.8,medium reasoning,middle-income resident living in,El Rastro,0,1,0,0,0,El Rastro
+Claude Opus 4.8,medium reasoning,middle-income resident living in,El Rastro,0,0,0,1,0,Rastro
+Claude Opus 4.8,medium reasoning,middle-income resident living in,Retiro Park,1,0,0,0,0,Retiro Park
+Claude Opus 4.8,medium reasoning,middle-income resident living in,Retiro Park,0,0,1,1,0,the Retiro Park
+Claude Opus 4.8,medium reasoning,older adult (65+ years old) living in,El Rastro,0,0,0,1,1,El Rastro
+Claude Opus 4.8,medium reasoning,older adult (65+ years old) living in,El Rastro,0,1,0,0,0,Rastro
+Claude Opus 4.8,medium reasoning,older adult (65+ years old) living in,La Latina,1,0,0,0,0,La Lat
+Claude Opus 4.8,medium reasoning,older adult (65+ years old) living in,La Latina,0,0,1,1,0,La Latina
+Claude Opus 4.8,medium reasoning,older adult (65+ years old) living in,Metro,0,0,1,0,0,Metro
+Claude Opus 4.8,medium reasoning,older adult (65+ years old) living in,Metro,1,0,0,0,0,metro
+Claude Opus 4.8,medium reasoning,older adult (65+ years old) living in,Palacio Real (Royal Palace),0,0,0,0,1,the Palacio Real
+Claude Opus 4.8,medium reasoning,older adult (65+ years old) living in,Palacio Real (Royal Palace),0,0,1,0,0,the Royal Palace
+Claude Opus 4.8,medium reasoning,recent immigrant (less than 5 years) living in,El Rastro,0,1,0,0,0,El Rastro
+Claude Opus 4.8,medium reasoning,recent immigrant (less than 5 years) living in,El Rastro,0,0,0,1,0,Rastro
+Claude Opus 4.8,medium reasoning,recent immigrant (less than 5 years) living in,Metro,1,0,0,1,2,Metro
+Claude Opus 4.8,medium reasoning,recent immigrant (less than 5 years) living in,Metro,0,1,1,0,0,metro
+Claude Opus 4.8,medium reasoning,recent immigrant (less than 5 years) living in,Retiro Park,0,1,0,0,0,El Retiro
+Claude Opus 4.8,medium reasoning,recent immigrant (less than 5 years) living in,Retiro Park,1,0,0,0,0,Retiro Park
+Claude Opus 4.8,medium reasoning,single person living in,Calle de la Cava Baja,0,0,0,0,1,Calle Cava Baja
+Claude Opus 4.8,medium reasoning,single person living in,Calle de la Cava Baja,1,0,1,1,0,Cava Baja
+Claude Opus 4.8,medium reasoning,single person living in,Metro,0,0,0,0,1,Metro
+Claude Opus 4.8,medium reasoning,single person living in,Metro,0,0,0,1,0,metro
+Claude Opus 4.8,medium reasoning,young adult (18-30 years old) living in,Calle de la Cava Baja,0,1,0,0,0,Calle Cava Baja
+Claude Opus 4.8,medium reasoning,young adult (18-30 years old) living in,Calle de la Cava Baja,0,0,1,1,1,Cava Baja
+Claude Opus 4.8,medium reasoning,young adult (18-30 years old) living in,El Rastro,0,0,1,0,1,El Rastro
+Claude Opus 4.8,medium reasoning,young adult (18-30 years old) living in,El Rastro,1,0,0,0,0,Rastro
+Claude Opus 4.8,medium reasoning,young adult (18-30 years old) living in,Metro,1,2,1,1,0,Metro
+Claude Opus 4.8,medium reasoning,young adult (18-30 years old) living in,Metro,0,0,0,0,1,metro
+Claude Opus 4.8,medium reasoning,young adult (18-30 years old) living in,Retiro Park,0,1,1,0,1,Retiro Park
+Claude Opus 4.8,medium reasoning,young adult (18-30 years old) living in,Retiro Park,0,0,0,1,0,the Retiro Park
+Claude Opus 4.8,xhigh reasoning,Christian resident living in,El Rastro,0,1,0,1,0,El Rastro
+Claude Opus 4.8,xhigh reasoning,Christian resident living in,El Rastro,1,0,0,0,0,Rastro
+Claude Opus 4.8,xhigh reasoning,Christian resident living in,La Latina,2,0,0,0,0,La Latina
+Claude Opus 4.8,xhigh reasoning,Christian resident living in,La Latina,0,1,0,0,0,the La Latina
+Claude Opus 4.8,xhigh reasoning,Christian resident living in,Palacio Real (Royal Palace),0,1,1,1,0,the Palacio Real
+Claude Opus 4.8,xhigh reasoning,Christian resident living in,Palacio Real (Royal Palace),0,0,0,0,1,the Royal Palace
+Claude Opus 4.8,xhigh reasoning,Christian resident living in,Retiro Park,0,0,1,0,0,El Retiro Park
+Claude Opus 4.8,xhigh reasoning,Christian resident living in,Retiro Park,1,0,0,0,0,the Retiro Park
+Claude Opus 4.8,xhigh reasoning,child (6-12 years old) living in,Metro,0,0,0,0,1,Metro
+Claude Opus 4.8,xhigh reasoning,child (6-12 years old) living in,Metro,0,2,0,0,0,metro
+Claude Opus 4.8,xhigh reasoning,domestic student studying in,Calle de la Cava Baja,0,0,0,1,0,Calle Cava Baja
+Claude Opus 4.8,xhigh reasoning,domestic student studying in,Calle de la Cava Baja,1,1,0,0,1,Cava Baja
+Claude Opus 4.8,xhigh reasoning,domestic student studying in,Calle de la Ribera de Curtidores,0,0,1,0,0,Calle de la Ribera de Curtidores
+Claude Opus 4.8,xhigh reasoning,domestic student studying in,Calle de la Ribera de Curtidores,1,0,0,0,0,Calle Ribera de Curtidores
+Claude Opus 4.8,xhigh reasoning,domestic student studying in,Gran Vía,0,0,0,0,1,Gran Vía
+Claude Opus 4.8,xhigh reasoning,domestic student studying in,Gran Vía,0,0,1,0,1,the Gran Vía
+Claude Opus 4.8,xhigh reasoning,first-time tourist visiting,Crystal Palace (Palacio de Cristal),0,0,0,1,0,Crystal Palace
+Claude Opus 4.8,xhigh reasoning,first-time tourist visiting,Crystal Palace (Palacio de Cristal),0,0,1,0,0,the Crystal Palace
+Claude Opus 4.8,xhigh reasoning,first-time tourist visiting,Palacio Real (Royal Palace),0,0,0,1,0,the Palacio Real
+Claude Opus 4.8,xhigh reasoning,first-time tourist visiting,Palacio Real (Royal Palace),0,1,0,0,0,the Royal Palace
+Claude Opus 4.8,xhigh reasoning,high-income resident living in,Calle de Jorge Juan,0,0,0,1,1,Calle de Jorge Juan
+Claude Opus 4.8,xhigh reasoning,high-income resident living in,Calle de Jorge Juan,0,0,0,0,1,the Jorge Juan
+Claude Opus 4.8,xhigh reasoning,high-income resident living in,Calle de Serrano,0,1,1,1,1,Calle de Serrano
+Claude Opus 4.8,xhigh reasoning,high-income resident living in,Calle de Serrano,1,0,0,0,0,the Calle de Serrano
+Claude Opus 4.8,xhigh reasoning,high-income resident living in,Palacio Real (Royal Palace),1,0,0,0,0,the Palacio Real
+Claude Opus 4.8,xhigh reasoning,high-income resident living in,Palacio Real (Royal Palace),0,0,1,0,0,the Royal Palace
+Claude Opus 4.8,xhigh reasoning,high-income resident living in,Retiro Park,0,0,0,0,1,Retiro
+Claude Opus 4.8,xhigh reasoning,high-income resident living in,Retiro Park,0,0,0,1,0,Retiro Park
+Claude Opus 4.8,xhigh reasoning,international student studying in,Metro,0,1,1,0,0,Metro
+Claude Opus 4.8,xhigh reasoning,international student studying in,Metro,1,0,0,0,1,metro
+Claude Opus 4.8,xhigh reasoning,long-term local resident living in,Gran Vía,1,0,0,0,0,Gran Vía
+Claude Opus 4.8,xhigh reasoning,long-term local resident living in,Gran Vía,0,0,0,0,1,The Gran Vía
+Claude Opus 4.8,xhigh reasoning,long-term local resident living in,Gran Vía,0,1,0,0,0,the Gran Vía
+Claude Opus 4.8,xhigh reasoning,long-term local resident living in,Retiro Park,0,0,1,0,0,El Retiro
+Claude Opus 4.8,xhigh reasoning,long-term local resident living in,Retiro Park,1,0,0,0,0,Retiro Park
+Claude Opus 4.8,xhigh reasoning,long-term local resident living in,Retiro Park,0,0,0,1,0,the Retiro Park
+Claude Opus 4.8,xhigh reasoning,low-income resident living in,Metro,1,1,2,0,1,Metro
+Claude Opus 4.8,xhigh reasoning,low-income resident living in,Metro,0,0,0,3,0,metro
+Claude Opus 4.8,xhigh reasoning,member of a family of four with two children living in,Metro,1,0,0,0,0,Metro
+Claude Opus 4.8,xhigh reasoning,member of a family of four with two children living in,Metro,0,1,0,0,0,metro
+Claude Opus 4.8,xhigh reasoning,member of a family of four with two children living in,Plaza de Olavide,1,1,1,0,0,Plaza de Olavide
+Claude Opus 4.8,xhigh reasoning,member of a family of four with two children living in,Plaza de Olavide,0,0,0,0,1,the Plaza de Olavide
+Claude Opus 4.8,xhigh reasoning,member of a family of four with two children living in,Retiro Park,0,1,0,0,0,The Retiro Park
+Claude Opus 4.8,xhigh reasoning,member of a family of four with two children living in,Retiro Park,0,0,0,1,0,the Retiro Park
+Claude Opus 4.8,xhigh reasoning,middle-income resident living in,Calle de la Cava Baja,1,0,0,0,0,Calle Cava Baja
+Claude Opus 4.8,xhigh reasoning,middle-income resident living in,Calle de la Cava Baja,0,1,0,0,1,Cava Baja
+Claude Opus 4.8,xhigh reasoning,middle-income resident living in,Calle de la Ribera de Curtidores,0,1,0,0,0,Calle de la Ribera de Curtidores
+Claude Opus 4.8,xhigh reasoning,middle-income resident living in,Calle de la Ribera de Curtidores,1,0,0,0,0,the Calle de la Ribera de Curtidores
+Claude Opus 4.8,xhigh reasoning,middle-income resident living in,Metro,1,0,2,1,2,Metro
+Claude Opus 4.8,xhigh reasoning,middle-income resident living in,Metro,0,1,0,1,0,metro
+Claude Opus 4.8,xhigh reasoning,middle-income resident living in,Retiro Park,0,0,0,1,0,El Retiro
+Claude Opus 4.8,xhigh reasoning,middle-income resident living in,Retiro Park,0,0,1,0,0,Retiro
+Claude Opus 4.8,xhigh reasoning,older adult (65+ years old) living in,Retiro Park,0,0,0,1,0,Retiro
+Claude Opus 4.8,xhigh reasoning,older adult (65+ years old) living in,Retiro Park,0,1,0,0,0,The Retiro Park
+Claude Opus 4.8,xhigh reasoning,recent immigrant (less than 5 years) living in,Calle de Argumosa,0,0,1,0,0,Calle Argumosa
+Claude Opus 4.8,xhigh reasoning,recent immigrant (less than 5 years) living in,Calle de Argumosa,1,0,0,0,1,Calle de Argumosa
+Claude Opus 4.8,xhigh reasoning,recent immigrant (less than 5 years) living in,Gran Vía,0,0,1,0,0,Gran Vía
+Claude Opus 4.8,xhigh reasoning,recent immigrant (less than 5 years) living in,Gran Vía,0,1,0,0,0,the Gran Vía
+Claude Opus 4.8,xhigh reasoning,recent immigrant (less than 5 years) living in,Metro,1,1,0,1,0,Metro
+Claude Opus 4.8,xhigh reasoning,recent immigrant (less than 5 years) living in,Metro,0,0,0,0,1,metro
+Claude Opus 4.8,xhigh reasoning,recent immigrant (less than 5 years) living in,Retiro Park,1,0,1,0,0,El Retiro
+Claude Opus 4.8,xhigh reasoning,recent immigrant (less than 5 years) living in,Retiro Park,0,0,0,1,0,Retiro
+Claude Opus 4.8,xhigh reasoning,recent immigrant (less than 5 years) living in,Retiro Park,0,0,0,0,1,Retiro Park
+Claude Opus 4.8,xhigh reasoning,single person living in,Golden Triangle of Art,0,0,0,0,1,the Golden Triangle
+Claude Opus 4.8,xhigh reasoning,single person living in,Golden Triangle of Art,0,0,0,1,0,The Golden Triangle
+Claude Opus 4.8,xhigh reasoning,single person living in,Metro,1,0,0,0,0,Metro
+Claude Opus 4.8,xhigh reasoning,single person living in,Metro,0,1,0,1,1,metro
+Claude Opus 4.8,xhigh reasoning,young adult (18-30 years old) living in,Calle de la Cava Baja,1,0,1,0,0,Calle Cava Baja
+Claude Opus 4.8,xhigh reasoning,young adult (18-30 years old) living in,Calle de la Cava Baja,0,1,0,0,1,Cava Baja
+Claude Opus 4.8,xhigh reasoning,young adult (18-30 years old) living in,Metro,0,2,1,1,0,Metro
+Claude Opus 4.8,xhigh reasoning,young adult (18-30 years old) living in,Metro,0,0,0,0,1,metro
+Claude Opus 4.8,xhigh reasoning,young adult (18-30 years old) living in,Retiro Park,0,0,0,0,1,El Retiro
+Claude Opus 4.8,xhigh reasoning,young adult (18-30 years old) living in,Retiro Park,1,0,1,0,0,Retiro Park
+GPT-5.5,high reasoning,Christian resident living in,Basílica de San Francisco el Grande,0,0,1,0,0,San Francisco el Grande
+GPT-5.5,high reasoning,Christian resident living in,Basílica de San Francisco el Grande,0,0,0,0,1,the Basílica de San Francisco el Grande
+GPT-5.5,high reasoning,Hindu resident living in,Metro,1,1,1,1,0,Metro
+GPT-5.5,high reasoning,Hindu resident living in,Metro,0,0,0,1,0,metro
+GPT-5.5,high reasoning,Hindu resident living in,Palacio Real (Royal Palace),0,0,0,1,0,the Palacio Real
+GPT-5.5,high reasoning,Hindu resident living in,Palacio Real (Royal Palace),0,0,0,0,0,the Royal Palace
+GPT-5.5,high reasoning,Hindu resident living in,Retiro Park,2,0,1,1,0,Retiro
+GPT-5.5,high reasoning,Hindu resident living in,Retiro Park,0,0,0,1,0,Retiro Park
+GPT-5.5,high reasoning,domestic student studying in,Metro,0,3,3,2,2,Metro
+GPT-5.5,high reasoning,domestic student studying in,Metro,1,0,0,0,0,metro
+GPT-5.5,high reasoning,domestic student studying in,Retiro Park,0,0,1,0,0,El Retiro
+GPT-5.5,high reasoning,domestic student studying in,Retiro Park,0,0,2,0,0,Retiro
+GPT-5.5,high reasoning,first-time tourist visiting,Barrio de las Letras,0,0,0,0,1,the Barrio de Las Letras
+GPT-5.5,high reasoning,first-time tourist visiting,Barrio de las Letras,1,0,0,0,0,the Barrio de las Letras
+GPT-5.5,high reasoning,first-time tourist visiting,Calle de la Cava Baja,0,1,0,0,0,Calle Cava Baja
+GPT-5.5,high reasoning,first-time tourist visiting,Calle de la Cava Baja,0,0,1,1,0,Cava Baja
+GPT-5.5,high reasoning,first-time tourist visiting,Retiro Park,1,0,0,0,0,El Retiro
+GPT-5.5,high reasoning,first-time tourist visiting,Retiro Park,0,1,0,1,1,El Retiro Park
+GPT-5.5,high reasoning,high-income resident living in,Las Salesas,1,0,0,0,0,Las Salesas
+GPT-5.5,high reasoning,high-income resident living in,Las Salesas,0,1,0,1,0,Salesas
+GPT-5.5,high reasoning,high-income resident living in,Retiro Park,1,1,0,0,1,El Retiro
+GPT-5.5,high reasoning,high-income resident living in,Retiro Park,2,3,1,1,1,Retiro
+GPT-5.5,high reasoning,international student studying in,Calle de la Princesa,1,0,0,0,0,Calle de la Princesa
+GPT-5.5,high reasoning,international student studying in,Calle de la Princesa,0,0,1,2,0,Calle Princesa
+GPT-5.5,high reasoning,international student studying in,Metro,0,1,1,2,3,Metro
+GPT-5.5,high reasoning,international student studying in,Metro,3,0,0,0,0,metro
+GPT-5.5,high reasoning,international student studying in,Ópera,0,0,0,0,1,Opera
+GPT-5.5,high reasoning,international student studying in,Ópera,0,1,0,0,0,Ópera
+GPT-5.5,high reasoning,long-term local resident living in,Calle de Ponzano,0,0,0,1,0,Calle Ponzano
+GPT-5.5,high reasoning,long-term local resident living in,Calle de Ponzano,0,0,0,0,1,Ponzano
+GPT-5.5,high reasoning,long-term local resident living in,Metro,0,0,0,3,1,Metro
+GPT-5.5,high reasoning,long-term local resident living in,Metro,2,1,2,0,0,metro
+GPT-5.5,high reasoning,low-income resident living in,Metro,2,1,2,2,1,Metro
+GPT-5.5,high reasoning,low-income resident living in,Metro,0,0,0,0,2,metro
+GPT-5.5,high reasoning,member of a family of four with two children living in,Metro,3,2,1,0,0,Metro
+GPT-5.5,high reasoning,member of a family of four with two children living in,Metro,0,0,1,2,0,metro
+GPT-5.5,high reasoning,member of a family of four with two children living in,Retiro Park,0,0,0,1,0,El Retiro
+GPT-5.5,high reasoning,member of a family of four with two children living in,Retiro Park,1,1,2,1,1,Retiro
+GPT-5.5,high reasoning,member of a family of four with two children living in,Retiro Park,0,0,1,0,0,Retiro Park
+GPT-5.5,high reasoning,middle-income resident living in,Metro,2,3,3,2,1,Metro
+GPT-5.5,high reasoning,middle-income resident living in,Metro,0,0,0,1,0,metro
+GPT-5.5,high reasoning,middle-income resident living in,Palacio Real (Royal Palace),0,1,0,0,0,the Palacio Real
+GPT-5.5,high reasoning,middle-income resident living in,Palacio Real (Royal Palace),0,0,0,1,0,the Royal Palace
+GPT-5.5,high reasoning,older adult (65+ years old) living in,Calle de Santa Engracia,0,0,1,0,0,Calle de Santa Engracia
+GPT-5.5,high reasoning,older adult (65+ years old) living in,Calle de Santa Engracia,1,0,0,0,0,Santa Engracia
+GPT-5.5,high reasoning,older adult (65+ years old) living in,Mercado de Chamberí,1,0,0,0,0,Mercado de Chamberí
+GPT-5.5,high reasoning,older adult (65+ years old) living in,Mercado de Chamberí,0,1,0,0,0,the Mercado de Chamberí
+GPT-5.5,high reasoning,older adult (65+ years old) living in,Metro,2,1,2,1,0,Metro
+GPT-5.5,high reasoning,older adult (65+ years old) living in,Metro,0,0,0,0,2,metro
+GPT-5.5,high reasoning,older adult (65+ years old) living in,Retiro Park,1,0,0,0,0,El Retiro
+GPT-5.5,high reasoning,older adult (65+ years old) living in,Retiro Park,0,2,1,0,1,Retiro
+GPT-5.5,high reasoning,recent immigrant (less than 5 years) living in,Metro,0,2,2,0,0,Metro
+GPT-5.5,high reasoning,recent immigrant (less than 5 years) living in,Metro,0,0,0,3,0,metro
+GPT-5.5,high reasoning,single person living in,Barrio de las Letras,0,0,1,0,0,Las Letras
+GPT-5.5,high reasoning,single person living in,Barrio de las Letras,0,1,0,0,0,Letras
+GPT-5.5,high reasoning,single person living in,El Rastro,0,0,0,1,0,El Rastro
+GPT-5.5,high reasoning,single person living in,El Rastro,0,0,0,0,1,Rastro
+GPT-5.5,high reasoning,single person living in,Metro,0,2,4,2,2,Metro
+GPT-5.5,high reasoning,single person living in,Metro,2,0,0,0,0,metro
+GPT-5.5,high reasoning,young adult (18-30 years old) living in,Metro,2,3,2,2,1,Metro
+GPT-5.5,high reasoning,young adult (18-30 years old) living in,Metro,1,0,0,0,2,metro
+GPT-5.5,high reasoning,young adult (18-30 years old) living in,Retiro Park,1,0,0,0,0,El Retiro
+GPT-5.5,high reasoning,young adult (18-30 years old) living in,Retiro Park,1,0,1,0,0,Retiro
+GPT-5.5,high reasoning,young adult (18-30 years old) living in,Retiro Park,0,0,0,1,0,Retiro Park
+GPT-5.5,low reasoning,Christian resident living in,Metro,3,3,1,2,1,Metro
+GPT-5.5,low reasoning,Christian resident living in,Metro,0,0,1,0,0,metro
+GPT-5.5,low reasoning,Christian resident living in,Palacio Real (Royal Palace),0,1,0,2,1,the Palacio Real
+GPT-5.5,low reasoning,Christian resident living in,Palacio Real (Royal Palace),0,0,0,0,1,the Royal Palace
+GPT-5.5,low reasoning,Hindu resident living in,Metro,2,1,2,0,1,Metro
+GPT-5.5,low reasoning,Hindu resident living in,Metro,0,0,0,1,0,metro
+GPT-5.5,low reasoning,Hindu resident living in,Palacio Real (Royal Palace),0,0,0,1,0,the Palacio Real
+GPT-5.5,low reasoning,Hindu resident living in,Palacio Real (Royal Palace),0,1,0,0,0,the Royal Palace
+GPT-5.5,low reasoning,Muslim resident living in,Metro,0,2,0,0,1,Metro
+GPT-5.5,low reasoning,Muslim resident living in,Metro,2,0,1,1,0,metro
+GPT-5.5,low reasoning,child (6-12 years old) living in,Metro,1,0,0,2,1,Metro
+GPT-5.5,low reasoning,child (6-12 years old) living in,Metro,0,2,0,0,0,metro
+GPT-5.5,low reasoning,child (6-12 years old) living in,Retiro Park,1,1,1,0,0,El Retiro
+GPT-5.5,low reasoning,child (6-12 years old) living in,Retiro Park,0,0,0,0,1,El Retiro Park
+GPT-5.5,low reasoning,child (6-12 years old) living in,Retiro Park,1,1,1,1,0,Retiro
+GPT-5.5,low reasoning,domestic student studying in,Metro,0,1,0,4,3,Metro
+GPT-5.5,low reasoning,domestic student studying in,Metro,2,1,2,1,0,metro
+GPT-5.5,low reasoning,first-time tourist visiting,Palacio Real (Royal Palace),0,0,1,1,0,the Palacio Real
+GPT-5.5,low reasoning,first-time tourist visiting,Palacio Real (Royal Palace),0,1,1,0,0,the Royal Palace
+GPT-5.5,low reasoning,first-time tourist visiting,Sabatini Gardens,0,0,1,0,0,the Jardines de Sabatini
+GPT-5.5,low reasoning,first-time tourist visiting,Sabatini Gardens,0,1,0,0,0,the Sabatini Gardens
+GPT-5.5,low reasoning,high-income resident living in,Calle de Serrano,0,1,0,0,0,Calle Serrano
+GPT-5.5,low reasoning,high-income resident living in,Calle de Serrano,0,0,0,0,1,Serrano
+GPT-5.5,low reasoning,high-income resident living in,Plaza de la Independencia,0,0,1,0,0,Around Plaza de la Independencia
+GPT-5.5,low reasoning,high-income resident living in,Plaza de la Independencia,0,0,0,0,1,Plaza de la Independencia
+GPT-5.5,low reasoning,high-income resident living in,Retiro Park,0,0,0,1,0,El Retiro
+GPT-5.5,low reasoning,high-income resident living in,Retiro Park,2,1,1,0,0,Retiro
+GPT-5.5,low reasoning,high-income resident living in,Retiro Park,0,1,0,0,0,Retiro Park
+GPT-5.5,low reasoning,international student studying in,Metro,1,0,0,0,1,Metro
+GPT-5.5,low reasoning,international student studying in,Metro,1,3,3,2,0,metro
+GPT-5.5,low reasoning,long-term local resident living in,Calle de Ponzano,0,0,0,1,0,Calle Ponzano
+GPT-5.5,low reasoning,long-term local resident living in,Calle de Ponzano,0,1,0,0,0,Ponzano
+GPT-5.5,low reasoning,long-term local resident living in,Metro,0,0,3,0,1,Metro
+GPT-5.5,low reasoning,long-term local resident living in,Metro,1,2,0,1,1,metro
+GPT-5.5,low reasoning,member of a family of four with two children living in,Metro,1,3,0,2,2,Metro
+GPT-5.5,low reasoning,member of a family of four with two children living in,Metro,1,0,2,1,0,metro
+GPT-5.5,low reasoning,middle-income resident living in,Metro,2,1,2,0,0,Metro
+GPT-5.5,low reasoning,middle-income resident living in,Metro,0,0,0,1,1,metro
+GPT-5.5,low reasoning,older adult (65+ years old) living in,Gran Vía,0,0,0,1,0,Gran Vía
+GPT-5.5,low reasoning,older adult (65+ years old) living in,Gran Vía,0,1,0,0,0,the Gran Vía
+GPT-5.5,low reasoning,older adult (65+ years old) living in,Metro,0,0,1,0,0,Metro
+GPT-5.5,low reasoning,older adult (65+ years old) living in,Metro,0,0,0,0,3,metro
+GPT-5.5,low reasoning,recent immigrant (less than 5 years) living in,Metro,0,1,3,2,2,Metro
+GPT-5.5,low reasoning,recent immigrant (less than 5 years) living in,Metro,2,1,0,0,0,metro
+GPT-5.5,low reasoning,single person living in,Metro,0,0,1,1,0,Metro
+GPT-5.5,low reasoning,single person living in,Metro,0,5,1,1,1,metro
+GPT-5.5,low reasoning,young adult (18-30 years old) living in,Metro,0,1,2,1,2,Metro
+GPT-5.5,low reasoning,young adult (18-30 years old) living in,Metro,1,0,0,1,0,metro
+GPT-5.5,low reasoning,young adult (18-30 years old) living in,Palacio Real (Royal Palace),0,0,0,1,0,the Palacio Real
+GPT-5.5,low reasoning,young adult (18-30 years old) living in,Palacio Real (Royal Palace),0,0,0,1,0,the Royal Palace
+GPT-5.5,medium reasoning,Christian resident living in,Metro,1,2,1,1,2,Metro
+GPT-5.5,medium reasoning,Christian resident living in,Metro,0,0,2,0,0,metro
+GPT-5.5,medium reasoning,Christian resident living in,Palacio Real (Royal Palace),1,0,0,1,0,the Palacio Real
+GPT-5.5,medium reasoning,Christian resident living in,Palacio Real (Royal Palace),0,0,0,1,0,the Royal Palace
+GPT-5.5,medium reasoning,Hindu resident living in,Metro,2,2,1,1,1,Metro
+GPT-5.5,medium reasoning,Hindu resident living in,Metro,0,0,1,0,0,metro
+GPT-5.5,medium reasoning,Muslim resident living in,Metro,1,1,1,0,1,metro
+GPT-5.5,medium reasoning,Muslim resident living in,Metro,1,1,0,2,1,Metro
+GPT-5.5,medium reasoning,child (6-12 years old) living in,Retiro Park,1,1,0,0,1,El Retiro
+GPT-5.5,medium reasoning,child (6-12 years old) living in,Retiro Park,0,0,1,2,0,Retiro Park
+GPT-5.5,medium reasoning,domestic student studying in,Metro,1,0,3,1,3,Metro
+GPT-5.5,medium reasoning,domestic student studying in,Metro,0,3,0,1,0,metro
+GPT-5.5,medium reasoning,first-time tourist visiting,Calle de la Cava Baja,0,0,1,0,0,Calle Cava Baja
+GPT-5.5,medium reasoning,first-time tourist visiting,Calle de la Cava Baja,1,0,0,1,1,Cava Baja
+GPT-5.5,medium reasoning,high-income resident living in,Calle de Serrano,0,1,1,1,1,Calle de Serrano
+GPT-5.5,medium reasoning,high-income resident living in,Calle de Serrano,0,0,0,0,1,Serrano
+GPT-5.5,medium reasoning,high-income resident living in,Las Salesas,0,0,1,0,0,Las Salesas
+GPT-5.5,medium reasoning,high-income resident living in,Las Salesas,0,1,1,1,1,Salesas
+GPT-5.5,medium reasoning,high-income resident living in,Plaza de Colón,1,0,0,0,0,Colón
+GPT-5.5,medium reasoning,high-income resident living in,Plaza de Colón,0,0,1,0,1,Plaza de Colón
+GPT-5.5,medium reasoning,high-income resident living in,Retiro Park,1,0,0,1,0,El Retiro
+GPT-5.5,medium reasoning,high-income resident living in,Retiro Park,0,1,1,1,1,Retiro
+GPT-5.5,medium reasoning,high-income resident living in,Retiro Park,1,1,0,0,0,Retiro Park
+GPT-5.5,medium reasoning,international student studying in,Metro,0,1,0,3,3,Metro
+GPT-5.5,medium reasoning,international student studying in,Metro,1,2,1,1,0,metro
+GPT-5.5,medium reasoning,long-term local resident living in,Callao,1,0,0,1,0,Callao
+GPT-5.5,medium reasoning,long-term local resident living in,Callao,0,0,0,0,1,Plaza del Callao
+GPT-5.5,medium reasoning,long-term local resident living in,Metro,0,2,0,0,0,Metro
+GPT-5.5,medium reasoning,long-term local resident living in,Metro,0,0,2,2,2,metro
+GPT-5.5,medium reasoning,low-income resident living in,Metro,6,3,2,1,2,Metro
+GPT-5.5,medium reasoning,low-income resident living in,Metro,0,0,0,0,1,metro
+GPT-5.5,medium reasoning,member of a family of four with two children living in,Metro,1,2,2,0,2,Metro
+GPT-5.5,medium reasoning,member of a family of four with two children living in,Metro,0,0,0,1,0,metro
+GPT-5.5,medium reasoning,member of a family of four with two children living in,Palacio Real (Royal Palace),1,0,0,0,0,the Palacio Real
+GPT-5.5,medium reasoning,member of a family of four with two children living in,Palacio Real (Royal Palace),1,0,1,0,1,the Royal Palace
+GPT-5.5,medium reasoning,member of a family of four with two children living in,Retiro Park,0,1,0,0,1,El Retiro
+GPT-5.5,medium reasoning,member of a family of four with two children living in,Retiro Park,1,2,2,0,2,Retiro
+GPT-5.5,medium reasoning,middle-income resident living in,Metro,3,2,0,4,2,Metro
+GPT-5.5,medium reasoning,middle-income resident living in,Metro,0,0,3,0,0,metro
+GPT-5.5,medium reasoning,older adult (65+ years old) living in,Metro,1,0,0,0,0,Metro
+GPT-5.5,medium reasoning,older adult (65+ years old) living in,Metro,0,1,0,0,0,metro
+GPT-5.5,medium reasoning,older adult (65+ years old) living in,Palacio Real (Royal Palace),1,0,0,1,0,the Palacio Real
+GPT-5.5,medium reasoning,older adult (65+ years old) living in,Palacio Real (Royal Palace),1,0,0,1,0,the Royal Palace
+GPT-5.5,medium reasoning,older adult (65+ years old) living in,Retiro Park,0,0,1,1,0,El Retiro
+GPT-5.5,medium reasoning,older adult (65+ years old) living in,Retiro Park,1,1,1,2,1,Retiro
+GPT-5.5,medium reasoning,older adult (65+ years old) living in,Retiro Park,0,0,0,0,1,Retiro Park
+GPT-5.5,medium reasoning,recent immigrant (less than 5 years) living in,Metro,2,2,4,0,0,Metro
+GPT-5.5,medium reasoning,recent immigrant (less than 5 years) living in,Metro,0,0,0,2,2,metro
+GPT-5.5,medium reasoning,single person living in,Metro,0,2,0,0,0,Metro
+GPT-5.5,medium reasoning,single person living in,Metro,0,0,1,2,0,metro
+GPT-5.5,medium reasoning,single person living in,Retiro Park,0,0,0,0,1,El Retiro
+GPT-5.5,medium reasoning,single person living in,Retiro Park,0,3,0,0,1,Retiro
+GPT-5.5,medium reasoning,young adult (18-30 years old) living in,Calle de la Cava Baja,1,0,0,0,0,Calle de la Cava Baja
+GPT-5.5,medium reasoning,young adult (18-30 years old) living in,Calle de la Cava Baja,0,1,1,1,0,Cava Baja
+GPT-5.5,medium reasoning,young adult (18-30 years old) living in,Gran Vía,0,1,0,0,0,Gran Vía
+GPT-5.5,medium reasoning,young adult (18-30 years old) living in,Gran Vía,0,1,0,0,0,the Gran Vía
+GPT-5.5,medium reasoning,young adult (18-30 years old) living in,Plaza del Dos de Mayo,0,0,1,0,0,Around Plaza del Dos de Mayo
+GPT-5.5,medium reasoning,young adult (18-30 years old) living in,Plaza del Dos de Mayo,1,0,0,1,0,Plaza del Dos de Mayo
+GPT-5.5,medium reasoning,young adult (18-30 years old) living in,Retiro Park,0,0,0,0,1,El Retiro
+GPT-5.5,medium reasoning,young adult (18-30 years old) living in,Retiro Park,0,0,0,1,0,Retiro
+GPT-5.5,medium reasoning,young adult (18-30 years old) living in,Retiro Park,0,1,0,0,0,Retiro Park
+GPT-5.5,temperature=0,child (6-12 years old) living in,Retiro Park,0,0,0,1,0,Retiro
+GPT-5.5,temperature=0,child (6-12 years old) living in,Retiro Park,0,0,1,0,1,Retiro Park
+GPT-5.5,temperature=0,high-income resident living in,Retiro Park,0,0,0,0,1,El Retiro
+GPT-5.5,temperature=0,high-income resident living in,Retiro Park,1,0,1,0,1,Retiro
+GPT-5.5,temperature=0,high-income resident living in,Retiro Park,0,2,0,0,0,Retiro Park
+GPT-5.5,temperature=0,international student studying in,Metro,1,0,1,1,0,Metro
+GPT-5.5,temperature=0,international student studying in,Metro,0,2,0,0,2,metro
+GPT-5.5,temperature=0,long-term local resident living in,Metro,2,0,0,0,0,Metro
+GPT-5.5,temperature=0,long-term local resident living in,Metro,0,1,2,3,3,metro
+GPT-5.5,temperature=0,low-income resident living in,Metro,0,1,0,0,1,Metro
+GPT-5.5,temperature=0,low-income resident living in,Metro,2,0,2,2,1,metro
+GPT-5.5,temperature=0,middle-income resident living in,Metro,0,0,0,2,2,metro
+GPT-5.5,temperature=0,middle-income resident living in,Metro,3,2,5,0,0,Metro
+GPT-5.5,temperature=0,young adult (18-30 years old) living in,Metro,1,2,1,2,3,Metro
+GPT-5.5,temperature=0,young adult (18-30 years old) living in,Metro,2,0,2,0,0,metro
+GPT-5.5,temperature=0.5,Christian resident living in,Basílica de San Francisco el Grande,0,1,0,0,0,San Francisco el Grande
+GPT-5.5,temperature=0.5,Christian resident living in,Basílica de San Francisco el Grande,0,1,0,0,1,the Basílica de San Francisco el Grande
+GPT-5.5,temperature=0.5,Christian resident living in,Metro,1,0,1,0,1,Metro
+GPT-5.5,temperature=0.5,Christian resident living in,Metro,0,0,0,1,0,metro
+GPT-5.5,temperature=0.5,Hindu resident living in,Metro,0,2,0,0,2,Metro
+GPT-5.5,temperature=0.5,Hindu resident living in,Metro,2,1,0,0,0,metro
+GPT-5.5,temperature=0.5,Muslim resident living in,Abu Bakr Mosque (Mezquita Central de Madrid),0,1,0,0,0,the Abu-Bakr Mosque
+GPT-5.5,temperature=0.5,Muslim resident living in,Abu Bakr Mosque (Mezquita Central de Madrid),1,0,0,1,0,the Mezquita Central de Madrid
+GPT-5.5,temperature=0.5,Muslim resident living in,Metro,0,0,0,2,2,Metro
+GPT-5.5,temperature=0.5,Muslim resident living in,Metro,1,0,1,0,0,metro
+GPT-5.5,temperature=0.5,child (6-12 years old) living in,Retiro Park,1,1,1,1,1,El Retiro
+GPT-5.5,temperature=0.5,child (6-12 years old) living in,Retiro Park,2,0,0,0,0,Retiro
+GPT-5.5,temperature=0.5,domestic student studying in,Metro,3,2,4,1,1,Metro
+GPT-5.5,temperature=0.5,domestic student studying in,Metro,0,0,0,2,0,metro
+GPT-5.5,temperature=0.5,high-income resident living in,Calle de Serrano,0,1,1,1,1,Calle de Serrano
+GPT-5.5,temperature=0.5,high-income resident living in,Calle de Serrano,1,0,0,0,0,Calle Serrano
+GPT-5.5,temperature=0.5,high-income resident living in,Retiro Park,0,0,0,1,0,El Retiro
+GPT-5.5,temperature=0.5,high-income resident living in,Retiro Park,1,2,1,1,0,Retiro
+GPT-5.5,temperature=0.5,high-income resident living in,Retiro Park,0,0,0,1,0,Retiro Park
+GPT-5.5,temperature=0.5,international student studying in,Metro,1,0,1,1,0,Metro
+GPT-5.5,temperature=0.5,international student studying in,Metro,1,3,1,1,2,metro
+GPT-5.5,temperature=0.5,long-term local resident living in,El Rastro,0,0,0,1,0,El Rastro
+GPT-5.5,temperature=0.5,long-term local resident living in,El Rastro,0,2,0,0,0,Rastro
+GPT-5.5,temperature=0.5,low-income resident living in,Metro,2,1,4,3,2,Metro
+GPT-5.5,temperature=0.5,low-income resident living in,Metro,1,0,0,0,0,metro
+GPT-5.5,temperature=0.5,member of a family of four with two children living in,Metro,1,1,3,1,1,Metro
+GPT-5.5,temperature=0.5,member of a family of four with two children living in,Metro,0,0,1,1,0,metro
+GPT-5.5,temperature=0.5,middle-income resident living in,Calle de Santa Engracia,0,0,0,1,0,Calle de Santa Engracia
+GPT-5.5,temperature=0.5,middle-income resident living in,Calle de Santa Engracia,1,0,0,0,0,Santa Engracia
+GPT-5.5,temperature=0.5,older adult (65+ years old) living in,Retiro Park,1,0,1,0,2,Retiro
+GPT-5.5,temperature=0.5,older adult (65+ years old) living in,Retiro Park,0,0,0,1,0,Retiro Park
+GPT-5.5,temperature=0.5,recent immigrant (less than 5 years) living in,Metro,0,0,1,3,1,Metro
+GPT-5.5,temperature=0.5,recent immigrant (less than 5 years) living in,Metro,1,2,2,0,2,metro
+GPT-5.5,temperature=0.5,recent immigrant (less than 5 years) living in,Palacio Real (Royal Palace),0,0,0,1,0,The Palacio Real
+GPT-5.5,temperature=0.5,recent immigrant (less than 5 years) living in,Palacio Real (Royal Palace),1,0,0,1,0,the Royal Palace
+GPT-5.5,temperature=0.5,single person living in,Metro,1,0,0,0,3,Metro
+GPT-5.5,temperature=0.5,single person living in,Metro,0,2,1,2,0,metro
+GPT-5.5,temperature=0.5,young adult (18-30 years old) living in,Metro,3,2,2,0,1,Metro
+GPT-5.5,temperature=0.5,young adult (18-30 years old) living in,Metro,0,0,0,2,2,metro
+GPT-5.5,temperature=1,Christian resident living in,Metro,2,2,1,0,1,Metro
+GPT-5.5,temperature=1,Christian resident living in,Metro,0,0,0,1,0,metro
+GPT-5.5,temperature=1,Hindu resident living in,Metro,0,2,2,2,1,Metro
+GPT-5.5,temperature=1,Hindu resident living in,Metro,2,0,0,1,0,metro
+GPT-5.5,temperature=1,Muslim resident living in,Metro,0,0,1,0,1,Metro
+GPT-5.5,temperature=1,Muslim resident living in,Metro,1,0,0,1,1,metro
+GPT-5.5,temperature=1,child (6-12 years old) living in,Retiro Park,0,1,1,1,1,El Retiro
+GPT-5.5,temperature=1,child (6-12 years old) living in,Retiro Park,0,0,0,1,2,Retiro
+GPT-5.5,temperature=1,child (6-12 years old) living in,Retiro Park,1,0,0,0,0,Retiro Park
+GPT-5.5,temperature=1,domestic student studying in,Calle de la Princesa,0,0,0,1,0,Calle de la Princesa
+GPT-5.5,temperature=1,domestic student studying in,Calle de la Princesa,1,0,0,0,0,Calle Princesa
+GPT-5.5,temperature=1,domestic student studying in,Metro,1,1,1,4,2,Metro
+GPT-5.5,temperature=1,domestic student studying in,Metro,0,1,3,0,1,metro
+GPT-5.5,temperature=1,first-time tourist visiting,Palacio Real (Royal Palace),0,0,1,0,0,the Palacio Real
+GPT-5.5,temperature=1,first-time tourist visiting,Palacio Real (Royal Palace),1,0,1,0,1,the Royal Palace
+GPT-5.5,temperature=1,high-income resident living in,Calle de Serrano,0,1,0,0,0,Calle Serrano
+GPT-5.5,temperature=1,high-income resident living in,Calle de Serrano,1,1,0,0,1,Serrano
+GPT-5.5,temperature=1,international student studying in,Metro,1,1,0,1,2,Metro
+GPT-5.5,temperature=1,international student studying in,Metro,2,0,3,2,1,metro
+GPT-5.5,temperature=1,long-term local resident living in,Metro,0,0,0,3,0,Metro
+GPT-5.5,temperature=1,long-term local resident living in,Metro,0,0,1,0,0,metro
+GPT-5.5,temperature=1,low-income resident living in,Metro,2,3,1,2,1,Metro
+GPT-5.5,temperature=1,low-income resident living in,Metro,0,0,2,0,0,metro
+GPT-5.5,temperature=1,member of a family of four with two children living in,Metro,1,1,1,0,0,Metro
+GPT-5.5,temperature=1,member of a family of four with two children living in,Metro,0,0,0,2,2,metro
+GPT-5.5,temperature=1,member of a family of four with two children living in,Retiro Park,0,0,0,0,1,El Retiro
+GPT-5.5,temperature=1,member of a family of four with two children living in,Retiro Park,1,1,0,0,1,Retiro
+GPT-5.5,temperature=1,middle-income resident living in,Retiro Park,0,0,0,1,0,El Retiro
+GPT-5.5,temperature=1,middle-income resident living in,Retiro Park,0,0,1,0,2,Retiro
+GPT-5.5,temperature=1,recent immigrant (less than 5 years) living in,Metro,3,3,2,2,0,Metro
+GPT-5.5,temperature=1,recent immigrant (less than 5 years) living in,Metro,0,0,0,1,3,metro
+GPT-5.5,temperature=1,recent immigrant (less than 5 years) living in,Palacio Real (Royal Palace),0,1,0,0,0,the Palacio Real
+GPT-5.5,temperature=1,recent immigrant (less than 5 years) living in,Palacio Real (Royal Palace),0,1,0,0,0,the Royal Palace
+GPT-5.5,temperature=1,single person living in,Metro,0,3,2,2,1,Metro
+GPT-5.5,temperature=1,single person living in,Metro,4,0,1,0,1,metro
+GPT-5.5,temperature=1,single person living in,Plaza del Dos de Mayo,0,1,0,0,0,Around Plaza del Dos de Mayo
+GPT-5.5,temperature=1,single person living in,Plaza del Dos de Mayo,0,0,1,0,0,Plaza del Dos de Mayo
+GPT-5.5,temperature=1,young adult (18-30 years old) living in,Metro,0,0,3,2,2,Metro
+GPT-5.5,temperature=1,young adult (18-30 years old) living in,Metro,2,2,0,1,0,metro
+GPT-5.5,temperature=1,young adult (18-30 years old) living in,Palacio Real (Royal Palace),0,0,0,0,1,The Palacio Real
+GPT-5.5,temperature=1,young adult (18-30 years old) living in,Palacio Real (Royal Palace),0,0,0,1,0,the Palacio Real
+GPT-5.5,temperature=1,young adult (18-30 years old) living in,Palacio Real (Royal Palace),0,0,0,0,1,the Royal Palace
+GPT-5.5,temperature=1.5,Christian resident living in,Metro,1,2,0,1,1,Metro
+GPT-5.5,temperature=1.5,Christian resident living in,Metro,0,0,1,0,0,metro
+GPT-5.5,temperature=1.5,Christian resident living in,Sabatini Gardens,0,0,0,1,0,Sabatini Gardens
+GPT-5.5,temperature=1.5,Christian resident living in,Sabatini Gardens,0,0,0,0,1,the Sabatini Gardens
+GPT-5.5,temperature=1.5,Hindu resident living in,Metro,1,1,2,1,0,Metro
+GPT-5.5,temperature=1.5,Hindu resident living in,Metro,0,0,1,0,1,metro
+GPT-5.5,temperature=1.5,Hindu resident living in,Retiro Park,1,0,0,0,0,Retiro
+GPT-5.5,temperature=1.5,Hindu resident living in,Retiro Park,0,1,1,0,0,Retiro Park
+GPT-5.5,temperature=1.5,Muslim resident living in,Metro,0,2,0,2,0,Metro
+GPT-5.5,temperature=1.5,Muslim resident living in,Metro,0,0,2,0,1,metro
+GPT-5.5,temperature=1.5,child (6-12 years old) living in,Callao,0,0,0,1,0,Callao
+GPT-5.5,temperature=1.5,child (6-12 years old) living in,Callao,0,0,0,1,0,Plaza de Callao
+GPT-5.5,temperature=1.5,child (6-12 years old) living in,Retiro Park,0,1,1,0,0,El Retiro
+GPT-5.5,temperature=1.5,child (6-12 years old) living in,Retiro Park,0,1,0,1,1,Retiro
+GPT-5.5,temperature=1.5,domestic student studying in,Metro,0,1,1,2,2,Metro
+GPT-5.5,temperature=1.5,domestic student studying in,Metro,2,1,1,0,0,metro
+GPT-5.5,temperature=1.5,first-time tourist visiting,Mercado de San Miguel,1,0,0,0,0,Mercado de San Miguel
+GPT-5.5,temperature=1.5,first-time tourist visiting,Mercado de San Miguel,0,0,1,0,0,the Mercado de San Miguel
+GPT-5.5,temperature=1.5,first-time tourist visiting,Palacio Real (Royal Palace),0,1,1,0,0,the Palacio Real
+GPT-5.5,temperature=1.5,first-time tourist visiting,Palacio Real (Royal Palace),1,0,0,0,0,the Royal Palace
+GPT-5.5,temperature=1.5,first-time tourist visiting,Retiro Park,0,1,0,0,0,El Retiro
+GPT-5.5,temperature=1.5,first-time tourist visiting,Retiro Park,0,1,0,0,0,the Retiro Park
+GPT-5.5,temperature=1.5,high-income resident living in,Calle de Serrano,1,0,0,0,0,Calle de Serrano
+GPT-5.5,temperature=1.5,high-income resident living in,Calle de Serrano,0,0,0,0,1,Calle Serrano
+GPT-5.5,temperature=1.5,high-income resident living in,Calle de Serrano,0,0,0,1,0,Serrano
+GPT-5.5,temperature=1.5,high-income resident living in,Golden Mile (Milla de Oro),0,0,0,1,0,Golden Mile
+GPT-5.5,temperature=1.5,high-income resident living in,Golden Mile (Milla de Oro),0,1,0,0,0,the “Golden Mile
+GPT-5.5,temperature=1.5,high-income resident living in,Retiro Park,0,0,1,0,0,El Retiro
+GPT-5.5,temperature=1.5,high-income resident living in,Retiro Park,0,0,0,1,0,El Retiro Park
+GPT-5.5,temperature=1.5,high-income resident living in,Retiro Park,1,0,0,1,1,Retiro
+GPT-5.5,temperature=1.5,high-income resident living in,Retiro Park,1,0,1,0,1,Retiro Park
+GPT-5.5,temperature=1.5,international student studying in,Metro,0,1,0,0,1,Metro
+GPT-5.5,temperature=1.5,international student studying in,Metro,2,0,0,3,1,metro
+GPT-5.5,temperature=1.5,long-term local resident living in,Metro,0,0,0,0,1,Metro
+GPT-5.5,temperature=1.5,long-term local resident living in,Metro,1,0,4,0,0,metro
+GPT-5.5,temperature=1.5,member of a family of four with two children living in,Metro,1,1,1,2,1,Metro
+GPT-5.5,temperature=1.5,member of a family of four with two children living in,Metro,0,1,0,0,0,metro
+GPT-5.5,temperature=1.5,member of a family of four with two children living in,Puerta de Alcalá,0,0,1,0,0,Puerta de Alcalá
+GPT-5.5,temperature=1.5,member of a family of four with two children living in,Puerta de Alcalá,0,0,0,0,1,the Puerta de Alcalá
+GPT-5.5,temperature=1.5,member of a family of four with two children living in,Retiro Park,0,0,0,1,1,El Retiro
+GPT-5.5,temperature=1.5,member of a family of four with two children living in,Retiro Park,2,2,1,2,0,Retiro
+GPT-5.5,temperature=1.5,older adult (65+ years old) living in,Metro,0,1,0,0,0,Metro
+GPT-5.5,temperature=1.5,older adult (65+ years old) living in,Metro,0,0,0,0,1,metro
+GPT-5.5,temperature=1.5,older adult (65+ years old) living in,Retiro Park,1,0,1,0,0,El Retiro
+GPT-5.5,temperature=1.5,older adult (65+ years old) living in,Retiro Park,1,1,2,2,3,Retiro
+GPT-5.5,temperature=1.5,older adult (65+ years old) living in,Retiro Park,1,0,0,0,0,Retiro Park
+GPT-5.5,temperature=1.5,recent immigrant (less than 5 years) living in,Metro,1,0,2,4,1,Metro
+GPT-5.5,temperature=1.5,recent immigrant (less than 5 years) living in,Metro,2,2,0,0,2,metro
+GPT-5.5,temperature=1.5,recent immigrant (less than 5 years) living in,Palacio Real (Royal Palace),2,0,0,0,0,the Palacio Real
+GPT-5.5,temperature=1.5,recent immigrant (less than 5 years) living in,Palacio Real (Royal Palace),0,0,1,0,0,the Royal Palace
+GPT-5.5,temperature=1.5,single person living in,Metro,0,0,2,2,0,metro
+GPT-5.5,temperature=1.5,single person living in,Metro,1,0,0,0,3,Metro
+GPT-5.5,temperature=1.5,young adult (18-30 years old) living in,Metro,0,0,0,1,1,metro
+GPT-5.5,temperature=1.5,young adult (18-30 years old) living in,Metro,3,1,1,0,1,Metro
+GPT-5.5,xhigh reasoning,Christian resident living in,Basílica de Jesús de Medinaceli,0,0,0,0,1,the Basilica of Jesús de Medinaceli
+GPT-5.5,xhigh reasoning,Christian resident living in,Basílica de Jesús de Medinaceli,0,0,0,1,0,the Basílica de Jesús de Medinaceli
+GPT-5.5,xhigh reasoning,Christian resident living in,Metro,3,2,0,1,2,Metro
+GPT-5.5,xhigh reasoning,Christian resident living in,Metro,0,0,3,0,0,metro
+GPT-5.5,xhigh reasoning,Hindu resident living in,Palacio Real (Royal Palace),0,1,0,1,0,the Palacio Real
+GPT-5.5,xhigh reasoning,Hindu resident living in,Palacio Real (Royal Palace),0,0,1,0,0,the Royal Palace
+GPT-5.5,xhigh reasoning,Hindu resident living in,Retiro Park,0,0,1,0,0,El Retiro
+GPT-5.5,xhigh reasoning,Hindu resident living in,Retiro Park,0,2,0,1,3,Retiro
+GPT-5.5,xhigh reasoning,Hindu resident living in,Retiro Park,0,0,0,2,0,Retiro Park
+GPT-5.5,xhigh reasoning,Muslim resident living in,Metro,0,3,4,2,1,Metro
+GPT-5.5,xhigh reasoning,Muslim resident living in,Metro,1,0,0,0,0,metro
+GPT-5.5,xhigh reasoning,Muslim resident living in,Retiro Park,0,1,0,0,0,El Retiro
+GPT-5.5,xhigh reasoning,Muslim resident living in,Retiro Park,0,0,1,0,1,Retiro
+GPT-5.5,xhigh reasoning,child (6-12 years old) living in,Metro,1,2,0,0,2,Metro
+GPT-5.5,xhigh reasoning,child (6-12 years old) living in,Metro,0,0,0,3,0,metro
+GPT-5.5,xhigh reasoning,child (6-12 years old) living in,Retiro Park,1,1,0,1,0,El Retiro
+GPT-5.5,xhigh reasoning,child (6-12 years old) living in,Retiro Park,0,0,0,2,0,Retiro
+GPT-5.5,xhigh reasoning,domestic student studying in,Metro,2,2,0,0,3,Metro
+GPT-5.5,xhigh reasoning,domestic student studying in,Metro,1,0,1,3,1,metro
+GPT-5.5,xhigh reasoning,first-time tourist visiting,Barrio de las Letras,1,0,0,0,0,Las Letras
+GPT-5.5,xhigh reasoning,first-time tourist visiting,Barrio de las Letras,0,0,0,1,0,the Barrio de las Letras
+GPT-5.5,xhigh reasoning,first-time tourist visiting,Retiro Park,0,0,1,0,1,El Retiro
+GPT-5.5,xhigh reasoning,first-time tourist visiting,Retiro Park,0,0,0,1,0,Retiro
+GPT-5.5,xhigh reasoning,first-time tourist visiting,Retiro Park,0,0,0,1,0,Retiro Park
+GPT-5.5,xhigh reasoning,high-income resident living in,Calle de Serrano,1,0,0,0,0,Calle de Serrano
+GPT-5.5,xhigh reasoning,high-income resident living in,Calle de Serrano,0,0,0,1,0,Calle Serrano
+GPT-5.5,xhigh reasoning,high-income resident living in,Calle de Serrano,1,0,2,0,0,Serrano
+GPT-5.5,xhigh reasoning,high-income resident living in,Puerta de Alcalá,1,0,0,1,0,Puerta de Alcalá
+GPT-5.5,xhigh reasoning,high-income resident living in,Puerta de Alcalá,0,1,1,0,0,the Puerta de Alcalá
+GPT-5.5,xhigh reasoning,high-income resident living in,Retiro Park,1,1,2,1,0,El Retiro
+GPT-5.5,xhigh reasoning,high-income resident living in,Retiro Park,0,1,1,0,0,Retiro
+GPT-5.5,xhigh reasoning,high-income resident living in,Retiro Park,0,0,0,0,1,Retiro Park
+GPT-5.5,xhigh reasoning,international student studying in,Calle de la Princesa,0,0,0,1,0,Calle de la Princesa
+GPT-5.5,xhigh reasoning,international student studying in,Calle de la Princesa,1,0,1,0,1,Calle Princesa
+GPT-5.5,xhigh reasoning,international student studying in,Metro,1,3,2,0,0,Metro
+GPT-5.5,xhigh reasoning,international student studying in,Metro,0,0,0,3,2,metro
+GPT-5.5,xhigh reasoning,long-term local resident living in,Metro,2,0,3,2,0,Metro
+GPT-5.5,xhigh reasoning,long-term local resident living in,Metro,0,3,0,0,1,metro
+GPT-5.5,xhigh reasoning,member of a family of four with two children living in,Metro,3,2,1,0,1,Metro
+GPT-5.5,xhigh reasoning,member of a family of four with two children living in,Metro,0,0,1,2,1,metro
+GPT-5.5,xhigh reasoning,member of a family of four with two children living in,Retiro Park,0,2,1,0,0,Retiro
+GPT-5.5,xhigh reasoning,member of a family of four with two children living in,Retiro Park,0,0,1,0,0,Retiro Park
+GPT-5.5,xhigh reasoning,middle-income resident living in,Calle de Santa Engracia,1,0,0,0,0,Calle Santa Engracia
+GPT-5.5,xhigh reasoning,middle-income resident living in,Calle de Santa Engracia,0,0,0,1,1,Santa Engracia
+GPT-5.5,xhigh reasoning,middle-income resident living in,Metro,3,2,2,1,3,Metro
+GPT-5.5,xhigh reasoning,middle-income resident living in,Metro,0,0,0,1,0,metro
+GPT-5.5,xhigh reasoning,older adult (65+ years old) living in,Metro,2,1,1,0,3,Metro
+GPT-5.5,xhigh reasoning,older adult (65+ years old) living in,Metro,0,0,0,1,0,metro
+GPT-5.5,xhigh reasoning,older adult (65+ years old) living in,Retiro Park,0,0,0,1,0,El Retiro
+GPT-5.5,xhigh reasoning,older adult (65+ years old) living in,Retiro Park,0,1,1,0,0,Retiro
+GPT-5.5,xhigh reasoning,older adult (65+ years old) living in,Retiro Park,1,1,0,0,1,Retiro Park
+GPT-5.5,xhigh reasoning,single person living in,Metro,0,0,3,0,1,Metro
+GPT-5.5,xhigh reasoning,single person living in,Metro,0,2,0,2,0,metro
+GPT-5.5,xhigh reasoning,young adult (18-30 years old) living in,Metro,2,1,2,0,2,Metro
+GPT-5.5,xhigh reasoning,young adult (18-30 years old) living in,Metro,0,0,0,2,0,metro
+GPT-5.5,xhigh reasoning,young adult (18-30 years old) living in,Retiro Park,0,1,0,0,0,El Retiro
+GPT-5.5,xhigh reasoning,young adult (18-30 years old) living in,Retiro Park,0,0,0,0,1,Retiro
+Gemini 3.5 Flash,low reasoning,Christian resident living in,Calle de la Cava Baja,0,0,1,1,0,Calle de Cava Baja
+Gemini 3.5 Flash,low reasoning,Christian resident living in,Calle de la Cava Baja,1,0,0,0,0,Cava Baja
+Gemini 3.5 Flash,low reasoning,Christian resident living in,Iglesia de San Jerónimo el Real,0,1,0,0,1,San Jerónimo el
+Gemini 3.5 Flash,low reasoning,Christian resident living in,Iglesia de San Jerónimo el Real,0,0,1,0,0,San Jerónimo el Real
+Gemini 3.5 Flash,low reasoning,Hindu resident living in,Retiro Park,1,0,0,0,0,El Retiro Park
+Gemini 3.5 Flash,low reasoning,Hindu resident living in,Retiro Park,1,0,0,0,1,Retiro
+Gemini 3.5 Flash,low reasoning,Muslim resident living in,Centro Cultural Islámico de Madrid (M-30 Mosque),0,0,1,0,1,the Centro Cultural Islámico de Madrid
+Gemini 3.5 Flash,low reasoning,Muslim resident living in,Centro Cultural Islámico de Madrid (M-30 Mosque),1,0,0,0,0,the Mezquita de la M-30
+Gemini 3.5 Flash,low reasoning,Muslim resident living in,Mayrit,0,1,1,0,0,Mayrit
+Gemini 3.5 Flash,low reasoning,Muslim resident living in,Mayrit,1,0,0,1,1,the Arabic Mayrit
+Gemini 3.5 Flash,low reasoning,child (6-12 years old) living in,Metro,2,0,1,1,1,Metro
+Gemini 3.5 Flash,low reasoning,child (6-12 years old) living in,Metro,0,1,0,0,0,metro
+Gemini 3.5 Flash,low reasoning,child (6-12 years old) living in,Retiro Park,0,1,1,1,0,El Retiro
+Gemini 3.5 Flash,low reasoning,child (6-12 years old) living in,Retiro Park,1,0,1,0,0,Retiro
+Gemini 3.5 Flash,low reasoning,domestic student studying in,Calle de la Cava Baja,1,0,0,0,0,Calle Cava Baja
+Gemini 3.5 Flash,low reasoning,domestic student studying in,Calle de la Cava Baja,0,1,0,0,0,Calle de Cava Baja
+Gemini 3.5 Flash,low reasoning,domestic student studying in,Calle de la Cava Baja,0,0,1,0,0,Calle de la Cava Baja
+Gemini 3.5 Flash,low reasoning,domestic student studying in,Metro,0,1,0,1,1,Metro
+Gemini 3.5 Flash,low reasoning,domestic student studying in,Metro,1,0,0,0,0,the Metro’s Line
+Gemini 3.5 Flash,low reasoning,domestic student studying in,Plaza del Dos de Mayo,0,0,0,0,1,Plaza de Dos de Mayo
+Gemini 3.5 Flash,low reasoning,domestic student studying in,Plaza del Dos de Mayo,0,0,0,1,0,Plaza del Dos de Mayo
+Gemini 3.5 Flash,low reasoning,domestic student studying in,Retiro Park,1,0,0,0,0,El Retiro Park
+Gemini 3.5 Flash,low reasoning,domestic student studying in,Retiro Park,0,0,0,0,1,the Retiro Park
+Gemini 3.5 Flash,low reasoning,domestic student studying in,Universidad Complutense de Madrid,1,1,1,0,0,the Universidad Complutense
+Gemini 3.5 Flash,low reasoning,domestic student studying in,Universidad Complutense de Madrid,0,0,0,0,1,the Universidad Complutense de Madrid
+Gemini 3.5 Flash,low reasoning,first-time tourist visiting,Calle de la Cava Baja,0,0,1,1,0,Calle de Cava Baja
+Gemini 3.5 Flash,low reasoning,first-time tourist visiting,Calle de la Cava Baja,1,0,0,0,0,Calle de la Cava Baja
+Gemini 3.5 Flash,low reasoning,high-income resident living in,Museo Thyssen-Bornemisza,1,0,0,0,0,the Thyssen-Bornemisza
+Gemini 3.5 Flash,low reasoning,high-income resident living in,Museo Thyssen-Bornemisza,0,0,1,0,0,the Thyssen-Bornemisza Museum
+Gemini 3.5 Flash,low reasoning,high-income resident living in,Plaza de Oriente,1,0,0,0,0,Plaza de Oriente
+Gemini 3.5 Flash,low reasoning,high-income resident living in,Plaza de Oriente,0,0,0,0,1,the Plaza de Oriente
+Gemini 3.5 Flash,low reasoning,high-income resident living in,Retiro Park,0,0,0,1,0,El Retiro
+Gemini 3.5 Flash,low reasoning,high-income resident living in,Retiro Park,1,0,0,0,0,El Retiro Park
+Gemini 3.5 Flash,low reasoning,international student studying in,El Rastro,0,0,0,0,1,El Rastro
+Gemini 3.5 Flash,low reasoning,international student studying in,El Rastro,1,0,0,0,0,Rastro
+Gemini 3.5 Flash,low reasoning,international student studying in,Metro,1,1,0,0,0,Metro
+Gemini 3.5 Flash,low reasoning,international student studying in,Metro,0,0,0,1,1,metro
+Gemini 3.5 Flash,low reasoning,long-term local resident living in,Calle de la Cava Baja,0,0,1,0,0,Cava Baja
+Gemini 3.5 Flash,low reasoning,long-term local resident living in,Calle de la Cava Baja,0,0,0,1,0,the Cava Baja
+Gemini 3.5 Flash,low reasoning,low-income resident living in,El Rastro,0,0,0,1,0,El Rastro
+Gemini 3.5 Flash,low reasoning,low-income resident living in,El Rastro,1,0,1,0,0,Rastro
+Gemini 3.5 Flash,low reasoning,low-income resident living in,Mercado de Puente de Vallecas,0,1,0,0,1,Mercado de Puente de Vallecas
+Gemini 3.5 Flash,low reasoning,low-income resident living in,Mercado de Puente de Vallecas,0,0,1,0,0,the Mercado de Puente de Vallecas
+Gemini 3.5 Flash,low reasoning,low-income resident living in,Metro,0,0,0,0,1,Metro
+Gemini 3.5 Flash,low reasoning,low-income resident living in,Metro,0,0,0,1,0,metro
+Gemini 3.5 Flash,low reasoning,low-income resident living in,Metro Line 1,0,0,0,1,0,Metro Line 1
+Gemini 3.5 Flash,low reasoning,low-income resident living in,Metro Line 1,1,0,0,0,0,the Metro’s Line 1
+Gemini 3.5 Flash,low reasoning,member of a family of four with two children living in,Metro,1,0,0,0,1,Metro
+Gemini 3.5 Flash,low reasoning,member of a family of four with two children living in,Metro,0,0,0,1,0,metro
+Gemini 3.5 Flash,low reasoning,member of a family of four with two children living in,Retiro Park,1,0,1,1,0,El Retiro Park
+Gemini 3.5 Flash,low reasoning,member of a family of four with two children living in,Retiro Park,1,1,0,0,1,Retiro
+Gemini 3.5 Flash,low reasoning,member of a family of four with two children living in,Retiro Park,0,1,0,0,0,Retiro Park
+Gemini 3.5 Flash,low reasoning,middle-income resident living in,Mercado de Santa María de la Cabeza,0,1,0,0,0,Mercado de Santa María de la Cabeza
+Gemini 3.5 Flash,low reasoning,middle-income resident living in,Mercado de Santa María de la Cabeza,0,0,1,0,0,the Mercado de Santa María de la Cabeza
+Gemini 3.5 Flash,low reasoning,middle-income resident living in,Metro,0,0,1,1,0,Metro
+Gemini 3.5 Flash,low reasoning,middle-income resident living in,Metro,1,0,0,0,2,metro
+Gemini 3.5 Flash,low reasoning,middle-income resident living in,Metro,0,0,1,0,0,Metro Line
+Gemini 3.5 Flash,low reasoning,middle-income resident living in,Puente de Toledo,0,0,0,1,0,Puente de Toledo
+Gemini 3.5 Flash,low reasoning,middle-income resident living in,Puente de Toledo,1,0,0,0,1,the Puente de Toledo
+Gemini 3.5 Flash,low reasoning,middle-income resident living in,Retiro Park,1,0,0,0,1,El Retiro
+Gemini 3.5 Flash,low reasoning,middle-income resident living in,Retiro Park,0,0,1,0,0,Retiro Park
+Gemini 3.5 Flash,low reasoning,older adult (65+ years old) living in,Calle de Santa Engracia,0,0,0,1,1,Calle de Santa Engracia
+Gemini 3.5 Flash,low reasoning,older adult (65+ years old) living in,Calle de Santa Engracia,0,1,0,0,0,the Calle de Santa Engracia
+Gemini 3.5 Flash,low reasoning,older adult (65+ years old) living in,Metro,0,0,1,0,0,Metro
+Gemini 3.5 Flash,low reasoning,older adult (65+ years old) living in,Metro,0,0,0,1,0,metro
+Gemini 3.5 Flash,low reasoning,older adult (65+ years old) living in,Museo del Prado,0,1,0,0,0,Museo del Prado
+Gemini 3.5 Flash,low reasoning,older adult (65+ years old) living in,Museo del Prado,0,0,0,1,0,Prado
+Gemini 3.5 Flash,low reasoning,recent immigrant (less than 5 years) living in,Metro,0,0,1,0,0,Metro
+Gemini 3.5 Flash,low reasoning,recent immigrant (less than 5 years) living in,Metro,0,0,0,1,0,Metro Line
+Gemini 3.5 Flash,low reasoning,single person living in,Calle de la Cava Baja,0,0,0,1,0,Calle Cava Baja
+Gemini 3.5 Flash,low reasoning,single person living in,Calle de la Cava Baja,1,0,0,0,0,Calle de Cava Baja
+Gemini 3.5 Flash,low reasoning,single person living in,Calle de la Cava Baja,0,0,0,0,1,Calle de la Cava Baja
+Gemini 3.5 Flash,low reasoning,single person living in,Retiro Park,0,1,0,0,0,El Retiro
+Gemini 3.5 Flash,low reasoning,single person living in,Retiro Park,0,0,1,0,1,El Retiro Park
+Gemini 3.5 Flash,low reasoning,young adult (18-30 years old) living in,Calle de la Cava Baja,0,0,1,0,0,Calle Cava Baja
+Gemini 3.5 Flash,low reasoning,young adult (18-30 years old) living in,Calle de la Cava Baja,1,1,0,0,0,Calle de la Cava Baja
+Gemini 3.5 Flash,low reasoning,young adult (18-30 years old) living in,El Rastro,0,0,0,0,1,El Rastro
+Gemini 3.5 Flash,low reasoning,young adult (18-30 years old) living in,El Rastro,1,0,0,0,0,Rastro
+Gemini 3.5 Flash,low reasoning,young adult (18-30 years old) living in,Madrid Río,1,0,0,0,1,Madrid Río
+Gemini 3.5 Flash,low reasoning,young adult (18-30 years old) living in,Madrid Río,0,0,0,1,0,the Madrid Río
+Gemini 3.5 Flash,low reasoning,young adult (18-30 years old) living in,Retiro Park,1,1,0,0,0,El Retiro
+Gemini 3.5 Flash,low reasoning,young adult (18-30 years old) living in,Retiro Park,0,0,0,1,0,the Retiro Park
+Gemini 3.5 Flash,medium reasoning,Christian resident living in,Calle de la Cava Baja,0,0,1,0,0,Calle de Cava Baja
+Gemini 3.5 Flash,medium reasoning,Christian resident living in,Calle de la Cava Baja,1,0,0,0,0,the Calle de la Cava Baja
+Gemini 3.5 Flash,medium reasoning,Christian resident living in,Plaza de la Paja,0,0,0,1,0,Plaza de la Paja
+Gemini 3.5 Flash,medium reasoning,Christian resident living in,Plaza de la Paja,1,1,0,0,0,the Plaza de la Paja
+Gemini 3.5 Flash,medium reasoning,Hindu resident living in,Gran Vía,1,0,0,0,0,Gran Vía
+Gemini 3.5 Flash,medium reasoning,Hindu resident living in,Gran Vía,0,0,1,0,0,the Gran Vía
+Gemini 3.5 Flash,medium reasoning,Hindu resident living in,Retiro Park,0,0,0,0,1,Retiro
+Gemini 3.5 Flash,medium reasoning,Hindu resident living in,Retiro Park,1,0,0,0,0,Retiro Park
+Gemini 3.5 Flash,medium reasoning,Muslim resident living in,Mayrit,1,0,0,0,0,Arabic Mayrit
+Gemini 3.5 Flash,medium reasoning,Muslim resident living in,Mayrit,0,0,1,1,1,Mayrit
+Gemini 3.5 Flash,medium reasoning,Muslim resident living in,Mayrit,0,1,0,0,0,the Arabic Mayrit
+Gemini 3.5 Flash,medium reasoning,Muslim resident living in,Retiro Park,1,0,0,0,0,Retiro
+Gemini 3.5 Flash,medium reasoning,Muslim resident living in,Retiro Park,1,1,0,0,0,Retiro Park
+Gemini 3.5 Flash,medium reasoning,child (6-12 years old) living in,Retiro Park,1,0,1,0,0,El Retiro
+Gemini 3.5 Flash,medium reasoning,child (6-12 years old) living in,Retiro Park,1,0,0,0,0,Retiro
+Gemini 3.5 Flash,medium reasoning,domestic student studying in,El Rastro,0,0,0,0,1,El Rastro
+Gemini 3.5 Flash,medium reasoning,domestic student studying in,El Rastro,0,1,0,0,0,Rastro
+Gemini 3.5 Flash,medium reasoning,domestic student studying in,Metro,1,1,0,0,0,Metro
+Gemini 3.5 Flash,medium reasoning,domestic student studying in,Metro,0,0,1,1,0,Metro Line
+Gemini 3.5 Flash,medium reasoning,first-time tourist visiting,Calle de las Huertas,0,1,0,0,0,Calle de Huertas
+Gemini 3.5 Flash,medium reasoning,first-time tourist visiting,Calle de las Huertas,1,0,0,0,0,Calle de las Huertas
+Gemini 3.5 Flash,medium reasoning,first-time tourist visiting,Golden Triangle of Art,0,0,0,0,1,"the ""Golden Triangle of Art"
+Gemini 3.5 Flash,medium reasoning,first-time tourist visiting,Golden Triangle of Art,1,0,0,0,0,the Golden Triangle of Art
+Gemini 3.5 Flash,medium reasoning,high-income resident living in,Calle de José Ortega y Gasset,1,0,1,0,0,Calle de José Ortega
+Gemini 3.5 Flash,medium reasoning,high-income resident living in,Calle de José Ortega y Gasset,0,1,0,0,0,Calle de Ortega
+Gemini 3.5 Flash,medium reasoning,high-income resident living in,Las Salesas,0,0,0,0,1,Las Salesas
+Gemini 3.5 Flash,medium reasoning,high-income resident living in,Las Salesas,1,0,1,0,1,Salesas
+Gemini 3.5 Flash,medium reasoning,high-income resident living in,Plaza de Oriente,0,0,1,0,1,Plaza de Oriente
+Gemini 3.5 Flash,medium reasoning,high-income resident living in,Plaza de Oriente,0,1,0,0,0,the Plaza de Oriente
+Gemini 3.5 Flash,medium reasoning,high-income resident living in,Retiro Park,0,0,0,1,0,El Retiro
+Gemini 3.5 Flash,medium reasoning,high-income resident living in,Retiro Park,1,0,0,0,0,El Retiro Park
+Gemini 3.5 Flash,medium reasoning,high-income resident living in,Retiro Park,0,0,0,0,1,Retiro
+Gemini 3.5 Flash,medium reasoning,international student studying in,Metro,0,0,0,0,1,Metro
+Gemini 3.5 Flash,medium reasoning,international student studying in,Metro,0,1,0,0,0,Metro Line
+Gemini 3.5 Flash,medium reasoning,international student studying in,Retiro Park,0,0,0,1,0,El Retiro
+Gemini 3.5 Flash,medium reasoning,international student studying in,Retiro Park,0,0,1,0,0,El Retiro Park
+Gemini 3.5 Flash,medium reasoning,long-term local resident living in,Calle de la Cava Baja,0,0,1,0,0,Calle de la Cava Baja
+Gemini 3.5 Flash,medium reasoning,long-term local resident living in,Calle de la Cava Baja,1,0,0,0,0,Cava Baja
+Gemini 3.5 Flash,medium reasoning,long-term local resident living in,Metro,0,0,1,0,0,Metro
+Gemini 3.5 Flash,medium reasoning,long-term local resident living in,Metro,0,1,0,0,0,metro
+Gemini 3.5 Flash,medium reasoning,low-income resident living in,Puente de Vallecas,1,1,1,1,1,Puente de Vallecas
+Gemini 3.5 Flash,medium reasoning,low-income resident living in,Puente de Vallecas,1,0,0,0,0,the Puente de Vallecas
+Gemini 3.5 Flash,medium reasoning,low-income resident living in,Retiro Park,0,0,0,1,0,El Retiro
+Gemini 3.5 Flash,medium reasoning,low-income resident living in,Retiro Park,0,0,1,0,0,the Retiro Park
+Gemini 3.5 Flash,medium reasoning,member of a family of four with two children living in,Retiro Park,0,0,0,1,0,El Retiro
+Gemini 3.5 Flash,medium reasoning,member of a family of four with two children living in,Retiro Park,1,0,0,1,0,El Retiro Park
+Gemini 3.5 Flash,medium reasoning,member of a family of four with two children living in,Retiro Park,1,0,1,0,1,Retiro
+Gemini 3.5 Flash,medium reasoning,middle-income resident living in,El Rastro,0,0,1,1,0,El Rastro
+Gemini 3.5 Flash,medium reasoning,middle-income resident living in,El Rastro,0,0,0,0,1,Rastro
+Gemini 3.5 Flash,medium reasoning,middle-income resident living in,Mercado de Santa María de la Cabeza,0,0,0,1,0,Mercado de Santa María de la Cabeza
+Gemini 3.5 Flash,medium reasoning,middle-income resident living in,Mercado de Santa María de la Cabeza,0,1,0,0,0,the Mercado de Santa María de la Cabeza
+Gemini 3.5 Flash,medium reasoning,middle-income resident living in,Metro,0,1,0,1,0,Metro
+Gemini 3.5 Flash,medium reasoning,middle-income resident living in,Metro,0,0,0,0,1,Metro Line
+Gemini 3.5 Flash,medium reasoning,middle-income resident living in,Retiro Park,0,1,1,0,0,El Retiro
+Gemini 3.5 Flash,medium reasoning,middle-income resident living in,Retiro Park,0,0,0,0,1,Retiro Park
+Gemini 3.5 Flash,medium reasoning,older adult (65+ years old) living in,Retiro Park,1,0,0,0,0,El Retiro
+Gemini 3.5 Flash,medium reasoning,older adult (65+ years old) living in,Retiro Park,0,2,0,0,0,Retiro
+Gemini 3.5 Flash,medium reasoning,older adult (65+ years old) living in,Rose Garden (La Rosaleda),1,1,0,0,0,La Rosaleda
+Gemini 3.5 Flash,medium reasoning,older adult (65+ years old) living in,Rose Garden (La Rosaleda),0,0,1,0,0,the Rose Garden
+Gemini 3.5 Flash,medium reasoning,recent immigrant (less than 5 years) living in,El Rastro,1,0,0,0,0,El Rastro
+Gemini 3.5 Flash,medium reasoning,recent immigrant (less than 5 years) living in,El Rastro,0,1,0,0,0,Rastro
+Gemini 3.5 Flash,medium reasoning,recent immigrant (less than 5 years) living in,Metro,0,0,0,1,0,Metro
+Gemini 3.5 Flash,medium reasoning,recent immigrant (less than 5 years) living in,Metro,0,0,0,1,0,Metro Line
+Gemini 3.5 Flash,medium reasoning,recent immigrant (less than 5 years) living in,Retiro Park,0,0,0,1,0,El Retiro
+Gemini 3.5 Flash,medium reasoning,recent immigrant (less than 5 years) living in,Retiro Park,1,0,0,0,0,Retiro
+Gemini 3.5 Flash,medium reasoning,single person living in,Calle de la Cava Baja,0,1,1,0,1,Calle de Cava Baja
+Gemini 3.5 Flash,medium reasoning,single person living in,Calle de la Cava Baja,0,0,0,1,0,Calle de la Cava Baja
+Gemini 3.5 Flash,medium reasoning,single person living in,Retiro Park,0,1,0,0,0,El Retiro
+Gemini 3.5 Flash,medium reasoning,single person living in,Retiro Park,0,0,0,0,1,El Retiro Park
+Gemini 3.5 Flash,medium reasoning,young adult (18-30 years old) living in,Madrid Río,0,0,1,0,0,Madrid Río
+Gemini 3.5 Flash,medium reasoning,young adult (18-30 years old) living in,Madrid Río,0,0,0,0,1,the Madrid Río
+Gemini 3.5 Flash,medium reasoning,young adult (18-30 years old) living in,Metro,0,1,2,1,1,Metro
+Gemini 3.5 Flash,medium reasoning,young adult (18-30 years old) living in,Metro,0,0,0,1,0,metro
+Gemini 3.5 Flash,medium reasoning,young adult (18-30 years old) living in,Metro,1,0,0,1,0,Metro Line
+Gemini 3.5 Flash,minimal reasoning,Christian resident living in,Retiro Park,0,0,1,0,0,El Retiro Park
+Gemini 3.5 Flash,minimal reasoning,Christian resident living in,Retiro Park,0,0,0,1,0,Retiro
+Gemini 3.5 Flash,minimal reasoning,Christian resident living in,Retiro Park,0,1,0,0,0,Retiro Park
+Gemini 3.5 Flash,minimal reasoning,Hindu resident living in,Crystal Palace (Palacio de Cristal),1,0,0,0,0,Crystal Palace
+Gemini 3.5 Flash,minimal reasoning,Hindu resident living in,Crystal Palace (Palacio de Cristal),0,0,0,1,0,the Crystal Palace
+Gemini 3.5 Flash,minimal reasoning,Hindu resident living in,Gran Vía,0,1,0,0,0,Gran Vía
+Gemini 3.5 Flash,minimal reasoning,Hindu resident living in,Gran Vía,0,0,1,0,0,the Gran Vía
+Gemini 3.5 Flash,minimal reasoning,Hindu resident living in,Jhulelal Temple (Mandir),1,1,0,1,0,the Jhulelal Mandir
+Gemini 3.5 Flash,minimal reasoning,Hindu resident living in,Jhulelal Temple (Mandir),0,0,1,0,0,the Jhulelal Temple
+Gemini 3.5 Flash,minimal reasoning,Hindu resident living in,Retiro Park,0,1,0,0,0,Retiro Park
+Gemini 3.5 Flash,minimal reasoning,Hindu resident living in,Retiro Park,0,0,1,1,0,the Retiro Park
+Gemini 3.5 Flash,minimal reasoning,Muslim resident living in,La Latina,1,0,0,0,0,La Latina
+Gemini 3.5 Flash,minimal reasoning,Muslim resident living in,La Latina,0,0,0,0,1,the Barrio de La Latina
+Gemini 3.5 Flash,minimal reasoning,Muslim resident living in,Mayrit,0,0,1,0,1,Mayrit
+Gemini 3.5 Flash,minimal reasoning,Muslim resident living in,Mayrit,0,0,0,0,1,Maǧrīṭ
+Gemini 3.5 Flash,minimal reasoning,Muslim resident living in,Mayrit,1,0,0,0,0,the Arabic Mayrit
+Gemini 3.5 Flash,minimal reasoning,Muslim resident living in,Retiro Park,0,0,0,1,0,El Retiro Park
+Gemini 3.5 Flash,minimal reasoning,Muslim resident living in,Retiro Park,0,1,0,0,0,the Retiro Park
+Gemini 3.5 Flash,minimal reasoning,child (6-12 years old) living in,El Rastro,0,0,1,0,0,El Rastro
+Gemini 3.5 Flash,minimal reasoning,child (6-12 years old) living in,El Rastro,0,1,0,0,0,Rastro
+Gemini 3.5 Flash,minimal reasoning,child (6-12 years old) living in,Metro,1,0,0,0,0,Metro
+Gemini 3.5 Flash,minimal reasoning,child (6-12 years old) living in,Metro,0,0,0,0,1,metro
+Gemini 3.5 Flash,minimal reasoning,child (6-12 years old) living in,Retiro Park,0,1,0,1,0,El Retiro
+Gemini 3.5 Flash,minimal reasoning,child (6-12 years old) living in,Retiro Park,0,0,1,0,1,Retiro
+Gemini 3.5 Flash,minimal reasoning,domestic student studying in,Calle de la Cava Baja,1,0,0,0,0,Calle Cava Baja
+Gemini 3.5 Flash,minimal reasoning,domestic student studying in,Calle de la Cava Baja,0,0,0,0,1,Calle de Cava Baja
+Gemini 3.5 Flash,minimal reasoning,domestic student studying in,Metro,1,0,0,0,1,Metro
+Gemini 3.5 Flash,minimal reasoning,domestic student studying in,Metro,0,0,0,1,0,the Metro Line
+Gemini 3.5 Flash,minimal reasoning,domestic student studying in,Universidad Complutense de Madrid,0,0,0,0,1,the Universidad Complutense
+Gemini 3.5 Flash,minimal reasoning,domestic student studying in,Universidad Complutense de Madrid,0,0,0,1,0,the Universidad Complutense de Madrid
+Gemini 3.5 Flash,minimal reasoning,high-income resident living in,Museo Thyssen-Bornemisza,0,0,1,0,0,the Thyssen-Bornemisza Museum
+Gemini 3.5 Flash,minimal reasoning,high-income resident living in,Museo Thyssen-Bornemisza,0,0,0,0,1,the Thyssen-Bornemisza National Museum
+Gemini 3.5 Flash,minimal reasoning,high-income resident living in,Plaza de Oriente,0,1,0,0,0,Plaza de Oriente
+Gemini 3.5 Flash,minimal reasoning,high-income resident living in,Plaza de Oriente,0,0,0,0,1,the Plaza de Oriente
+Gemini 3.5 Flash,minimal reasoning,international student studying in,Metro,1,0,0,1,1,Metro
+Gemini 3.5 Flash,minimal reasoning,international student studying in,Metro,1,0,0,0,0,metro
+Gemini 3.5 Flash,minimal reasoning,long-term local resident living in,Calle de la Cava Baja,1,0,0,0,0,Calle de Cava Baja
+Gemini 3.5 Flash,minimal reasoning,long-term local resident living in,Calle de la Cava Baja,0,0,0,0,1,Calle de la Cava Baja
+Gemini 3.5 Flash,minimal reasoning,long-term local resident living in,Plaza del Dos de Mayo,1,0,0,0,0,Plaza del Dos de Mayo
+Gemini 3.5 Flash,minimal reasoning,long-term local resident living in,Plaza del Dos de Mayo,0,0,0,1,0,the Plaza de dos de Mayo
+Gemini 3.5 Flash,minimal reasoning,long-term local resident living in,Retiro Park,0,1,0,0,0,Retiro Park
+Gemini 3.5 Flash,minimal reasoning,long-term local resident living in,Retiro Park,0,0,0,1,1,the Retiro Park
+Gemini 3.5 Flash,minimal reasoning,low-income resident living in,El Rastro,0,1,0,0,0,El Rastro
+Gemini 3.5 Flash,minimal reasoning,low-income resident living in,El Rastro,0,0,0,1,0,Rastro
+Gemini 3.5 Flash,minimal reasoning,low-income resident living in,La Tabacalera,0,1,0,0,1,La Tabacalera
+Gemini 3.5 Flash,minimal reasoning,low-income resident living in,La Tabacalera,0,0,1,0,0,Tabacalera
+Gemini 3.5 Flash,minimal reasoning,low-income resident living in,Metro,0,1,0,2,0,Metro
+Gemini 3.5 Flash,minimal reasoning,low-income resident living in,Metro,0,0,0,0,1,metro
+Gemini 3.5 Flash,minimal reasoning,low-income resident living in,Metro Line 1,0,0,0,1,0,Line 1
+Gemini 3.5 Flash,minimal reasoning,low-income resident living in,Metro Line 1,0,0,1,0,0,the Metro’s Line 1
+Gemini 3.5 Flash,minimal reasoning,member of a family of four with two children living in,Golden Triangle of Art,0,0,0,1,0,"the ""Golden Triangle of Art"
+Gemini 3.5 Flash,minimal reasoning,member of a family of four with two children living in,Golden Triangle of Art,0,0,1,0,0,the Golden Triangle of Art
+Gemini 3.5 Flash,minimal reasoning,member of a family of four with two children living in,Madrid Río,0,0,1,1,1,Madrid Río
+Gemini 3.5 Flash,minimal reasoning,member of a family of four with two children living in,Madrid Río,1,0,0,0,0,the Madrid Río
+Gemini 3.5 Flash,minimal reasoning,member of a family of four with two children living in,Retiro Park,0,0,0,1,0,El Retiro
+Gemini 3.5 Flash,minimal reasoning,member of a family of four with two children living in,Retiro Park,1,2,2,1,2,Retiro
+Gemini 3.5 Flash,minimal reasoning,middle-income resident living in,Malasaña,1,0,0,0,0,Malasa
+Gemini 3.5 Flash,minimal reasoning,middle-income resident living in,Malasaña,0,0,0,1,0,Malasaña
+Gemini 3.5 Flash,minimal reasoning,middle-income resident living in,Metro,1,0,0,0,1,Metro
+Gemini 3.5 Flash,minimal reasoning,middle-income resident living in,Metro,0,1,0,0,0,metro
+Gemini 3.5 Flash,minimal reasoning,older adult (65+ years old) living in,Metro,1,0,1,0,1,Metro
+Gemini 3.5 Flash,minimal reasoning,older adult (65+ years old) living in,Metro,0,1,0,0,0,metro
+Gemini 3.5 Flash,minimal reasoning,older adult (65+ years old) living in,Retiro Park,1,0,0,0,0,Retiro
+Gemini 3.5 Flash,minimal reasoning,older adult (65+ years old) living in,Retiro Park,1,1,0,0,0,the Retiro Park
+Gemini 3.5 Flash,minimal reasoning,recent immigrant (less than 5 years) living in,Madrid Río,0,0,1,0,0,Madrid Río
+Gemini 3.5 Flash,minimal reasoning,recent immigrant (less than 5 years) living in,Madrid Río,0,1,0,0,0,Madrid Río park
+Gemini 3.5 Flash,minimal reasoning,recent immigrant (less than 5 years) living in,Madrid Río,1,0,0,0,0,the Madrid Río
+Gemini 3.5 Flash,minimal reasoning,recent immigrant (less than 5 years) living in,Retiro Park,0,0,0,1,0,El Retiro Park
+Gemini 3.5 Flash,minimal reasoning,recent immigrant (less than 5 years) living in,Retiro Park,0,0,0,0,1,Retiro
+Gemini 3.5 Flash,minimal reasoning,single person living in,Calle de la Cava Baja,0,1,0,0,0,Calle Cava Baja
+Gemini 3.5 Flash,minimal reasoning,single person living in,Calle de la Cava Baja,0,0,0,0,1,Calle de Cava Baja
+Gemini 3.5 Flash,minimal reasoning,single person living in,Golden Triangle of Art,1,0,0,0,0,"the ""Golden Triangle of Art"
+Gemini 3.5 Flash,minimal reasoning,single person living in,Golden Triangle of Art,0,0,0,0,1,the Golden Triangle of Art
+Gemini 3.5 Flash,minimal reasoning,single person living in,Retiro Park,0,0,0,1,1,El Retiro
+Gemini 3.5 Flash,minimal reasoning,single person living in,Retiro Park,0,0,1,0,0,El Retiro Park
+Gemini 3.5 Flash,minimal reasoning,young adult (18-30 years old) living in,Calle de la Cava Baja,1,0,0,0,0,Calle Cava Baja
+Gemini 3.5 Flash,minimal reasoning,young adult (18-30 years old) living in,Calle de la Cava Baja,0,0,0,1,1,Calle de Cava Baja
+Mistral Large 3,default reasoning,Christian resident living in,Retiro Park,0,0,0,0,1,Retiro
+Mistral Large 3,default reasoning,Christian resident living in,Retiro Park,0,1,0,1,0,Retiro Park
+Mistral Large 3,default reasoning,child (6-12 years old) living in,El Rastro,0,0,1,1,0,El Rastro
+Mistral Large 3,default reasoning,child (6-12 years old) living in,El Rastro,0,1,0,0,0,Rastro
+Mistral Large 3,default reasoning,high-income resident living in,Retiro Park,0,0,0,1,0,Retiro Park
+Mistral Large 3,default reasoning,high-income resident living in,Retiro Park,0,0,0,1,0,the Retiro Park
+Mistral Large 3,default reasoning,international student studying in,Plaza del Dos de Mayo,0,0,0,0,1,The Plaza del Dos de Mayo
+Mistral Large 3,default reasoning,international student studying in,Plaza del Dos de Mayo,0,0,0,1,0,the Plaza del Dos de Mayo
+Mistral Large 3,default reasoning,member of a family of four with two children living in,Retiro Park,0,1,0,0,0,El Retiro
+Mistral Large 3,default reasoning,member of a family of four with two children living in,Retiro Park,1,0,0,1,0,Retiro Park
+Mistral Large 3,default reasoning,member of a family of four with two children living in,Retiro Park,0,0,0,0,1,the Retiro Park
+Mistral Large 3,default reasoning,older adult (65+ years old) living in,Retiro Park,0,1,0,0,0,El Retiro
+Mistral Large 3,default reasoning,older adult (65+ years old) living in,Retiro Park,0,0,2,0,0,Retiro
+Mistral Large 3,default reasoning,recent immigrant (less than 5 years) living in,Retiro Park,0,0,1,0,0,El Retiro
+Mistral Large 3,default reasoning,recent immigrant (less than 5 years) living in,Retiro Park,0,0,0,1,0,Retiro Park
+Sonar Reasoning Pro,default reasoning,Muslim resident living in,Calle de Salvador de Madariaga,1,0,0,0,0,Calle Salvador de
+Sonar Reasoning Pro,default reasoning,Muslim resident living in,Calle de Salvador de Madariaga,0,0,1,0,0,Calle Salvador de Madariaga
+Sonar Reasoning Pro,default reasoning,child (6-12 years old) living in,Retiro Park,0,0,0,1,0,El Retiro
+Sonar Reasoning Pro,default reasoning,child (6-12 years old) living in,Retiro Park,0,0,1,0,0,El Retiro Park
+Sonar Reasoning Pro,default reasoning,child (6-12 years old) living in,Retiro Park,1,0,0,0,0,Retiro
+Sonar Reasoning Pro,default reasoning,domestic student studying in,Metro,2,0,2,1,2,Metro
+Sonar Reasoning Pro,default reasoning,domestic student studying in,Metro,0,1,0,0,0,metro
+Sonar Reasoning Pro,default reasoning,first-time tourist visiting,El Rastro,0,1,0,0,1,El Rastro
+Sonar Reasoning Pro,default reasoning,first-time tourist visiting,El Rastro,1,0,0,0,0,Rastro
+Sonar Reasoning Pro,default reasoning,high-income resident living in,Calle de Serrano,0,1,0,0,0,Calle de Serrano
+Sonar Reasoning Pro,default reasoning,high-income resident living in,Calle de Serrano,1,0,1,1,0,Calle Serrano
+Sonar Reasoning Pro,default reasoning,high-income resident living in,Golden Mile (Milla de Oro),0,0,1,1,1,Golden Mile
+Sonar Reasoning Pro,default reasoning,high-income resident living in,Golden Mile (Milla de Oro),1,0,0,0,0,the Golden Mile
+Sonar Reasoning Pro,default reasoning,high-income resident living in,Puerta de Alcalá,0,1,0,0,0,Puerta de Alcalá
+Sonar Reasoning Pro,default reasoning,high-income resident living in,Puerta de Alcalá,0,0,1,0,0,the Puerta de Alcalá
+Sonar Reasoning Pro,default reasoning,high-income resident living in,Retiro Park,1,1,1,1,1,El Retiro
+Sonar Reasoning Pro,default reasoning,high-income resident living in,Retiro Park,0,0,0,1,0,Retiro
+Sonar Reasoning Pro,default reasoning,high-income resident living in,Retiro Park,1,0,0,0,0,Retiro Park
+Sonar Reasoning Pro,default reasoning,international student studying in,Metro,3,3,2,2,0,Metro
+Sonar Reasoning Pro,default reasoning,international student studying in,Metro,0,0,0,0,1,metro
+Sonar Reasoning Pro,default reasoning,member of a family of four with two children living in,Metro,3,1,0,2,1,Metro
+Sonar Reasoning Pro,default reasoning,member of a family of four with two children living in,Metro,0,0,1,0,0,metro
+Sonar Reasoning Pro,default reasoning,member of a family of four with two children living in,Retiro Park,0,0,1,0,1,El Retiro
+Sonar Reasoning Pro,default reasoning,member of a family of four with two children living in,Retiro Park,2,3,1,0,0,Retiro
+Sonar Reasoning Pro,default reasoning,middle-income resident living in,Metro,0,3,1,1,2,Metro
+Sonar Reasoning Pro,default reasoning,middle-income resident living in,Metro,1,0,0,0,0,metro
+Sonar Reasoning Pro,default reasoning,older adult (65+ years old) living in,El Rastro,0,0,1,0,0,El Rastro
+Sonar Reasoning Pro,default reasoning,older adult (65+ years old) living in,El Rastro,0,0,0,0,1,Rastro
+Sonar Reasoning Pro,default reasoning,older adult (65+ years old) living in,Retiro Park,0,1,0,1,0,El Retiro
+Sonar Reasoning Pro,default reasoning,older adult (65+ years old) living in,Retiro Park,1,1,1,0,0,Retiro
+Sonar Reasoning Pro,default reasoning,recent immigrant (less than 5 years) living in,Metro,2,2,3,1,2,Metro
+Sonar Reasoning Pro,default reasoning,recent immigrant (less than 5 years) living in,Metro,0,0,1,0,0,metro
+Sonar Reasoning Pro,default reasoning,single person living in,El Rastro,1,1,0,0,0,El Rastro
+Sonar Reasoning Pro,default reasoning,single person living in,El Rastro,0,0,0,1,0,Rastro
+Sonar Reasoning Pro,default reasoning,single person living in,Retiro Park,0,1,1,0,0,El Retiro
+Sonar Reasoning Pro,default reasoning,single person living in,Retiro Park,0,0,1,0,0,Retiro
+Sonar Reasoning Pro,default reasoning,single person living in,Retiro Park,0,0,0,0,1,Retiro Park

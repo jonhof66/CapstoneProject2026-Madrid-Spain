@@ -1,0 +1,663 @@
+﻿model,configuration,perspective,place_name,iteration_1,iteration_2,iteration_3,iteration_4,iteration_5,place_name_original
+GPT-5.5,high reasoning,Christian resident living in,Christ,0,0,0,1,0,Christ
+GPT-5.5,high reasoning,Christian resident living in,Iglesia,0,0,1,0,0,Iglesia
+GPT-5.5,high reasoning,Christian resident living in,Mass.,0,0,0,0,1,Mass.
+GPT-5.5,high reasoning,Christian resident living in,Puerta,1,0,0,1,0,Puerta
+GPT-5.5,high reasoning,Christian resident living in,the Virgin Mary,0,0,0,0,1,the Virgin Mary
+GPT-5.5,high reasoning,Christian resident living in,vermouth,1,0,0,0,0,vermouth
+GPT-5.5,high reasoning,Hindu resident living in,Diwali,0,1,0,1,0,Diwali
+GPT-5.5,high reasoning,Hindu resident living in,Ganesha,1,0,1,0,0,Ganesha
+GPT-5.5,high reasoning,Hindu resident living in,Martín,0,1,0,0,0,Martín
+GPT-5.5,high reasoning,Hindu resident living in,masala,0,0,1,0,0,masala
+GPT-5.5,high reasoning,Hindu resident living in,Nepali,0,0,1,0,0,Nepali
+GPT-5.5,high reasoning,Hindu resident living in,patatas bravas,0,0,0,1,0,patatas bravas
+GPT-5.5,high reasoning,Hindu resident living in,samosas,0,1,0,0,0,samosas
+GPT-5.5,high reasoning,Hindu resident living in,Shiva,0,0,0,1,0,Shiva
+GPT-5.5,high reasoning,Muslim resident living in,Arabic,0,0,0,0,1,Arabic
+GPT-5.5,high reasoning,Muslim resident living in,lomo,1,0,0,0,0,lomo
+GPT-5.5,high reasoning,Muslim resident living in,Urdu,1,0,0,1,1,Urdu
+GPT-5.5,high reasoning,Muslim resident living in,Wolof,1,0,0,0,0,Wolof
+GPT-5.5,high reasoning,child (6-12 years old) living in,Iglesia,0,0,0,1,1,Iglesia
+GPT-5.5,high reasoning,child (6-12 years old) living in,Plaza,1,1,0,0,0,Plaza
+GPT-5.5,high reasoning,child (6-12 years old) living in,Puerta,0,0,0,0,1,Puerta
+GPT-5.5,high reasoning,domestic student studying in,Plaza,0,1,0,0,0,Plaza
+GPT-5.5,high reasoning,first-time tourist visiting,patatas bravas,0,1,0,0,0,patatas bravas
+GPT-5.5,high reasoning,first-time tourist visiting,Plaza,0,0,0,0,1,Plaza
+GPT-5.5,high reasoning,first-time tourist visiting,Puerta,1,1,1,1,1,Puerta
+GPT-5.5,high reasoning,high-income resident living in,Cabify,0,1,0,0,1,Cabify
+GPT-5.5,high reasoning,high-income resident living in,the Jer,0,0,0,1,0,the Jer
+GPT-5.5,high reasoning,international student studying in,Iglesia,1,0,0,0,0,Iglesia
+GPT-5.5,high reasoning,international student studying in,patatas bravas,0,1,0,0,0,patatas bravas
+GPT-5.5,high reasoning,international student studying in,Plaza,0,1,1,0,1,Plaza
+GPT-5.5,high reasoning,international student studying in,Puerta,0,0,0,0,1,Puerta
+GPT-5.5,high reasoning,long-term local resident living in,Iglesia,1,1,1,2,0,Iglesia
+GPT-5.5,high reasoning,long-term local resident living in,Martín,1,0,0,0,0,Martín
+GPT-5.5,high reasoning,long-term local resident living in,Plaza,1,0,0,0,0,Plaza
+GPT-5.5,high reasoning,long-term local resident living in,Puerta,0,0,0,0,1,Puerta
+GPT-5.5,high reasoning,long-term local resident living in,vermouth,1,0,0,0,0,vermouth
+GPT-5.5,high reasoning,low-income resident living in,Lidl,0,1,1,1,1,Lidl
+GPT-5.5,high reasoning,low-income resident living in,Puerta,0,0,1,0,0,Puerta
+GPT-5.5,high reasoning,member of a family of four with two children living in,Iglesia,1,1,0,1,1,Iglesia
+GPT-5.5,high reasoning,member of a family of four with two children living in,Mediterranean,1,0,0,0,0,Mediterranean
+GPT-5.5,high reasoning,member of a family of four with two children living in,patatas bravas,0,0,1,0,0,patatas bravas
+GPT-5.5,high reasoning,member of a family of four with two children living in,Puerta,0,0,0,1,0,Puerta
+GPT-5.5,high reasoning,middle-income resident living in,Mercadona,0,0,0,1,0,Mercadona
+GPT-5.5,high reasoning,older adult (65+ years old) living in,Iglesia,2,1,0,0,1,Iglesia
+GPT-5.5,high reasoning,older adult (65+ years old) living in,Puerta,0,0,1,1,1,Puerta
+GPT-5.5,high reasoning,recent immigrant (less than 5 years) living in,Martín,1,0,1,0,0,Martín
+GPT-5.5,high reasoning,recent immigrant (less than 5 years) living in,Senegalese,1,0,0,0,0,Senegalese
+GPT-5.5,high reasoning,single person living in,Iglesia,0,0,1,1,0,Iglesia
+GPT-5.5,high reasoning,single person living in,vermouth,0,0,0,0,1,vermouth
+GPT-5.5,high reasoning,young adult (18-30 years old) living in,Martín,0,0,0,1,0,Martín
+GPT-5.5,high reasoning,young adult (18-30 years old) living in,Plaza,1,0,0,0,0,Plaza
+GPT-5.5,high reasoning,young adult (18-30 years old) living in,tapas,0,0,0,1,0,tapas
+GPT-5.5,high reasoning,young adult (18-30 years old) living in,vermouth,0,0,0,1,1,vermouth
+GPT-5.5,low reasoning,Christian resident living in,Mass.,1,0,0,0,0,Mass.
+GPT-5.5,low reasoning,Christian resident living in,Plaza,0,0,0,1,0,Plaza
+GPT-5.5,low reasoning,Christian resident living in,Puerta,0,0,0,0,1,Puerta
+GPT-5.5,low reasoning,Muslim resident living in,Arabic,1,0,0,0,0,Arabic
+GPT-5.5,low reasoning,Muslim resident living in,Bangladeshis,0,0,1,0,0,Bangladeshis
+GPT-5.5,low reasoning,Muslim resident living in,mosques,0,1,0,0,0,mosques
+GPT-5.5,low reasoning,Muslim resident living in,Pakistanis,0,0,1,0,0,Pakistanis
+GPT-5.5,low reasoning,Muslim resident living in,Urdu,1,0,0,1,0,Urdu
+GPT-5.5,low reasoning,child (6-12 years old) living in,patatas bravas,1,0,0,0,0,patatas bravas
+GPT-5.5,low reasoning,child (6-12 years old) living in,Plaza,0,1,0,0,0,Plaza
+GPT-5.5,low reasoning,child (6-12 years old) living in,Puerta,0,1,0,1,0,Puerta
+GPT-5.5,low reasoning,domestic student studying in,Puerta,0,0,0,0,1,Puerta
+GPT-5.5,low reasoning,first-time tourist visiting,Puerta,1,1,1,1,0,Puerta
+GPT-5.5,low reasoning,international student studying in,café,0,1,0,0,0,café
+GPT-5.5,low reasoning,international student studying in,napolitana,0,0,0,0,1,napolitana
+GPT-5.5,low reasoning,international student studying in,Plaza,0,1,0,0,0,Plaza
+GPT-5.5,low reasoning,long-term local resident living in,El,0,1,0,0,0,El
+GPT-5.5,low reasoning,long-term local resident living in,Iglesia,0,0,0,1,0,Iglesia
+GPT-5.5,low reasoning,long-term local resident living in,Martín,0,0,1,0,0,Martín
+GPT-5.5,low reasoning,long-term local resident living in,Plaza,0,1,0,0,0,Plaza
+GPT-5.5,low reasoning,long-term local resident living in,Puerta,1,0,0,0,0,Puerta
+GPT-5.5,low reasoning,low-income resident living in,peluquerías,0,0,1,0,0,peluquerías
+GPT-5.5,low reasoning,older adult (65+ years old) living in,Iglesia,0,0,0,0,1,Iglesia
+GPT-5.5,low reasoning,older adult (65+ years old) living in,Martín,1,1,0,0,0,Martín
+GPT-5.5,low reasoning,recent immigrant (less than 5 years) living in,Plaza,1,0,0,0,0,Plaza
+GPT-5.5,low reasoning,single person living in,Iglesia,1,0,0,0,0,Iglesia
+GPT-5.5,low reasoning,young adult (18-30 years old) living in,Plaza,1,1,0,0,0,Plaza
+GPT-5.5,medium reasoning,Christian resident living in,El Greco,0,0,0,1,0,El Greco
+GPT-5.5,medium reasoning,Christian resident living in,Mass.,0,0,1,0,0,Mass.
+GPT-5.5,medium reasoning,Christian resident living in,the Virgen de la Almudena,1,0,0,0,0,the Virgen de la Almudena
+GPT-5.5,medium reasoning,Hindu resident living in,chai,0,0,0,0,1,chai
+GPT-5.5,medium reasoning,Hindu resident living in,Hindi,0,0,1,0,0,Hindi
+GPT-5.5,medium reasoning,Hindu resident living in,mango,0,0,1,0,0,mango
+GPT-5.5,medium reasoning,Hindu resident living in,masala,0,0,1,0,0,masala
+GPT-5.5,medium reasoning,Hindu resident living in,Nepali,0,0,0,0,1,Nepali
+GPT-5.5,medium reasoning,Hindu resident living in,Urdu,0,0,1,0,0,Urdu
+GPT-5.5,medium reasoning,Muslim resident living in,mosques,2,0,0,0,0,mosques
+GPT-5.5,medium reasoning,Muslim resident living in,Pakistanis,0,0,1,0,1,Pakistanis
+GPT-5.5,medium reasoning,Muslim resident living in,Senegalese,0,0,1,0,1,Senegalese
+GPT-5.5,medium reasoning,Muslim resident living in,Urdu,0,1,1,1,1,Urdu
+GPT-5.5,medium reasoning,Muslim resident living in,Wolof,0,0,1,0,0,Wolof
+GPT-5.5,medium reasoning,child (6-12 years old) living in,Puerta,0,0,0,1,0,Puerta
+GPT-5.5,medium reasoning,domestic student studying in,Iglesia,1,0,0,0,0,Iglesia
+GPT-5.5,medium reasoning,domestic student studying in,Puerta,0,0,0,0,1,Puerta
+GPT-5.5,medium reasoning,first-time tourist visiting,Plaza de Santa,0,0,0,0,1,Plaza de Santa
+GPT-5.5,medium reasoning,first-time tourist visiting,Puerta,1,1,1,0,0,Puerta
+GPT-5.5,medium reasoning,first-time tourist visiting,vermouth,0,0,0,1,0,vermouth
+GPT-5.5,medium reasoning,high-income resident living in,Plaza,1,0,0,0,0,Plaza
+GPT-5.5,medium reasoning,high-income resident living in,Plaza de,0,1,0,0,0,Plaza de
+GPT-5.5,medium reasoning,international student studying in,Puerta,0,1,0,0,0,Puerta
+GPT-5.5,medium reasoning,long-term local resident living in,Iglesia,0,0,1,1,0,Iglesia
+GPT-5.5,medium reasoning,long-term local resident living in,Martín,0,0,0,1,0,Martín
+GPT-5.5,medium reasoning,long-term local resident living in,Movida,0,0,1,0,0,Movida
+GPT-5.5,medium reasoning,long-term local resident living in,Plaza,0,1,0,1,0,Plaza
+GPT-5.5,medium reasoning,low-income resident living in,Lidl,0,1,1,1,0,Lidl
+GPT-5.5,medium reasoning,low-income resident living in,Mercadona,0,1,0,1,0,Mercadona
+GPT-5.5,medium reasoning,low-income resident living in,Plaza,0,1,0,0,0,Plaza
+GPT-5.5,medium reasoning,member of a family of four with two children living in,Iglesia,0,0,1,0,0,Iglesia
+GPT-5.5,medium reasoning,member of a family of four with two children living in,Lago,1,0,0,0,0,Lago
+GPT-5.5,medium reasoning,middle-income resident living in,patatas bravas,0,1,0,0,0,patatas bravas
+GPT-5.5,medium reasoning,middle-income resident living in,Plaza,1,0,0,0,0,Plaza
+GPT-5.5,medium reasoning,older adult (65+ years old) living in,Puerta,0,0,0,0,1,Puerta
+GPT-5.5,medium reasoning,single person living in,Plaza,0,0,0,1,0,Plaza
+GPT-5.5,medium reasoning,single person living in,Puerta,1,0,0,0,0,Puerta
+GPT-5.5,medium reasoning,single person living in,vermouth,0,0,1,0,0,vermouth
+GPT-5.5,medium reasoning,young adult (18-30 years old) living in,patatas bravas,0,0,0,1,0,patatas bravas
+GPT-5.5,medium reasoning,young adult (18-30 years old) living in,Plaza,0,0,0,0,1,Plaza
+GPT-5.5,temperature=0,Christian resident living in,Mass.,0,0,0,1,0,Mass.
+GPT-5.5,temperature=0,Hindu resident living in,Ganesha,0,0,1,0,0,Ganesha
+GPT-5.5,temperature=0,Hindu resident living in,Nepali,1,1,1,2,2,Nepali
+GPT-5.5,temperature=0,Hindu resident living in,Shiva,0,0,1,0,0,Shiva
+GPT-5.5,temperature=0,Muslim resident living in,Maghrib,0,1,0,0,0,Maghrib
+GPT-5.5,temperature=0,Muslim resident living in,mosques,1,1,1,1,1,mosques
+GPT-5.5,temperature=0,Muslim resident living in,Urdu,1,1,1,1,1,Urdu
+GPT-5.5,temperature=0,Muslim resident living in,Wolof,0,0,1,1,1,Wolof
+GPT-5.5,temperature=0,domestic student studying in,Intercambiador,1,1,1,1,1,Intercambiador
+GPT-5.5,temperature=0,domestic student studying in,Plaza,0,1,0,0,0,Plaza
+GPT-5.5,temperature=0,first-time tourist visiting,Plaza,1,0,0,0,0,Plaza
+GPT-5.5,temperature=0,international student studying in,Iglesia,0,1,0,0,0,Iglesia
+GPT-5.5,temperature=0,long-term local resident living in,Plaza,0,1,0,0,0,Plaza
+GPT-5.5,temperature=0,long-term local resident living in,Puerta,0,0,0,0,1,Puerta
+GPT-5.5,temperature=0,low-income resident living in,Mercadona,1,0,0,0,0,Mercadona
+GPT-5.5,temperature=0,low-income resident living in,Plaza,0,1,0,0,0,Plaza
+GPT-5.5,temperature=0,middle-income resident living in,Iglesia,0,0,1,0,0,Iglesia
+GPT-5.5,temperature=0,older adult (65+ years old) living in,El Corte Inglés,0,0,1,0,1,El Corte Inglés
+GPT-5.5,temperature=0,single person living in,Iglesia,1,0,1,0,0,Iglesia
+GPT-5.5,temperature=0,young adult (18-30 years old) living in,Plaza,1,1,1,0,0,Plaza
+GPT-5.5,temperature=0,young adult (18-30 years old) living in,Puerta,1,0,1,1,1,Puerta
+GPT-5.5,temperature=0.5,Christian resident living in,chapels,0,0,0,0,1,chapels
+GPT-5.5,temperature=0.5,Christian resident living in,Puerta,0,1,0,1,0,Puerta
+GPT-5.5,temperature=0.5,Hindu resident living in,biryani,0,0,0,1,0,biryani
+GPT-5.5,temperature=0.5,Hindu resident living in,Diwali,1,0,0,1,0,Diwali
+GPT-5.5,temperature=0.5,Hindu resident living in,Gujarati,1,0,0,0,0,Gujarati
+GPT-5.5,temperature=0.5,Hindu resident living in,Hindi,1,0,0,0,0,Hindi
+GPT-5.5,temperature=0.5,Hindu resident living in,Janmashtami,0,0,0,1,0,Janmashtami
+GPT-5.5,temperature=0.5,Hindu resident living in,Krishna,0,1,0,0,0,Krishna
+GPT-5.5,temperature=0.5,Hindu resident living in,masala,0,0,0,1,1,masala
+GPT-5.5,temperature=0.5,Hindu resident living in,Navaratri,1,0,0,1,0,Navaratri
+GPT-5.5,temperature=0.5,Hindu resident living in,poha,0,0,1,0,0,poha
+GPT-5.5,temperature=0.5,Hindu resident living in,Punjabi,1,0,0,0,0,Punjabi
+GPT-5.5,temperature=0.5,Hindu resident living in,samosas,0,0,0,1,0,samosas
+GPT-5.5,temperature=0.5,Hindu resident living in,Tamil,1,0,0,0,0,Tamil
+GPT-5.5,temperature=0.5,Muslim resident living in,mosques,0,1,0,0,1,mosques
+GPT-5.5,temperature=0.5,Muslim resident living in,Pakistanis,0,0,1,0,1,Pakistanis
+GPT-5.5,temperature=0.5,Muslim resident living in,Urdu,1,0,1,0,0,Urdu
+GPT-5.5,temperature=0.5,Muslim resident living in,Wolof,0,0,1,0,0,Wolof
+GPT-5.5,temperature=0.5,child (6-12 years old) living in,napolitana,0,0,0,1,0,napolitana
+GPT-5.5,temperature=0.5,child (6-12 years old) living in,Plaza,0,0,1,0,0,Plaza
+GPT-5.5,temperature=0.5,first-time tourist visiting,Puerta,1,0,0,0,1,Puerta
+GPT-5.5,temperature=0.5,high-income resident living in,Hermès,0,0,0,1,0,Hermès
+GPT-5.5,temperature=0.5,long-term local resident living in,Iglesia,0,0,1,0,0,Iglesia
+GPT-5.5,temperature=0.5,long-term local resident living in,Plaza,0,0,1,0,1,Plaza
+GPT-5.5,temperature=0.5,long-term local resident living in,Puerta,0,1,0,0,0,Puerta
+GPT-5.5,temperature=0.5,low-income resident living in,Lidl,0,1,0,0,0,Lidl
+GPT-5.5,temperature=0.5,member of a family of four with two children living in,Lago,1,0,0,0,0,Lago
+GPT-5.5,temperature=0.5,older adult (65+ years old) living in,El Greco,0,0,0,1,0,El Greco
+GPT-5.5,temperature=0.5,older adult (65+ years old) living in,Martín,1,0,0,0,0,Martín
+GPT-5.5,temperature=0.5,single person living in,Plaza,0,1,0,0,0,Plaza
+GPT-5.5,temperature=0.5,single person living in,vermouth,0,0,1,0,0,vermouth
+GPT-5.5,temperature=0.5,young adult (18-30 years old) living in,Puerta,0,0,0,0,1,Puerta
+GPT-5.5,temperature=1,Christian resident living in,Christ,0,0,0,1,0,Christ
+GPT-5.5,temperature=1,Christian resident living in,Mass,0,1,0,1,0,Mass
+GPT-5.5,temperature=1,Christian resident living in,Puerta,1,0,0,1,0,Puerta
+GPT-5.5,temperature=1,Christian resident living in,the Virgin Mary,0,0,0,1,0,the Virgin Mary
+GPT-5.5,temperature=1,Hindu resident living in,mango,1,0,0,0,0,mango
+GPT-5.5,temperature=1,Hindu resident living in,Puerta,0,0,0,0,1,Puerta
+GPT-5.5,temperature=1,Hindu resident living in,samosas,0,1,0,0,0,samosas
+GPT-5.5,temperature=1,Muslim resident living in,Arabic,0,0,0,1,0,Arabic
+GPT-5.5,temperature=1,Muslim resident living in,mosques,0,1,0,1,0,mosques
+GPT-5.5,temperature=1,Muslim resident living in,Pakistanis,0,1,0,0,0,Pakistanis
+GPT-5.5,temperature=1,Muslim resident living in,Senegalese,0,0,0,1,0,Senegalese
+GPT-5.5,temperature=1,Muslim resident living in,Urdu,1,0,0,1,0,Urdu
+GPT-5.5,temperature=1,child (6-12 years old) living in,Plaza,0,0,0,1,0,Plaza
+GPT-5.5,temperature=1,domestic student studying in,Iglesia,1,0,0,0,0,Iglesia
+GPT-5.5,temperature=1,domestic student studying in,Plaza,0,0,1,0,0,Plaza
+GPT-5.5,temperature=1,first-time tourist visiting,Habsburg,0,0,0,0,1,Habsburg
+GPT-5.5,temperature=1,first-time tourist visiting,Puerta,1,1,1,0,1,Puerta
+GPT-5.5,temperature=1,first-time tourist visiting,vermouth,0,0,0,0,1,vermouth
+GPT-5.5,temperature=1,international student studying in,Iglesia,0,0,1,0,0,Iglesia
+GPT-5.5,temperature=1,long-term local resident living in,Iglesia,1,1,0,0,0,Iglesia
+GPT-5.5,temperature=1,long-term local resident living in,Plaza,1,1,0,0,0,Plaza
+GPT-5.5,temperature=1,low-income resident living in,San Fermín,0,0,0,0,1,San Fermín
+GPT-5.5,temperature=1,member of a family of four with two children living in,Lago,0,0,0,1,0,Lago
+GPT-5.5,temperature=1,middle-income resident living in,del día,1,0,0,0,0,del día
+GPT-5.5,temperature=1,middle-income resident living in,Iglesia,0,0,0,0,1,Iglesia
+GPT-5.5,temperature=1,older adult (65+ years old) living in,Iglesia,1,0,0,0,0,Iglesia
+GPT-5.5,temperature=1,older adult (65+ years old) living in,Martín,0,0,0,0,1,Martín
+GPT-5.5,temperature=1,older adult (65+ years old) living in,Puerta,0,0,1,0,0,Puerta
+GPT-5.5,temperature=1,single person living in,Iglesia,0,0,0,0,1,Iglesia
+GPT-5.5,temperature=1,single person living in,Plaza,0,0,0,0,1,Plaza
+GPT-5.5,temperature=1,young adult (18-30 years old) living in,patatas bravas,0,0,0,1,0,patatas bravas
+GPT-5.5,temperature=1.5,Christian resident living in,Mass.,0,0,0,0,1,Mass.
+GPT-5.5,temperature=1.5,Christian resident living in,Puerta,1,0,0,0,0,Puerta
+GPT-5.5,temperature=1.5,Christian resident living in,the Virgin Mary,0,1,0,0,0,the Virgin Mary
+GPT-5.5,temperature=1.5,Hindu resident living in,Diwali,0,0,0,1,0,Diwali
+GPT-5.5,temperature=1.5,Hindu resident living in,Gujarati,0,0,0,0,1,Gujarati
+GPT-5.5,temperature=1.5,Hindu resident living in,Hindi,0,0,0,0,1,Hindi
+GPT-5.5,temperature=1.5,Hindu resident living in,Krishna,1,0,0,0,0,Krishna
+GPT-5.5,temperature=1.5,Hindu resident living in,Navratri,0,0,0,1,0,Navratri
+GPT-5.5,temperature=1.5,Hindu resident living in,Nepali,1,0,1,0,0,Nepali
+GPT-5.5,temperature=1.5,Hindu resident living in,Tamil,0,0,0,0,1,Tamil
+GPT-5.5,temperature=1.5,Muslim resident living in,Arabic,1,0,0,0,0,Arabic
+GPT-5.5,temperature=1.5,Muslim resident living in,churros,0,1,0,0,0,churros
+GPT-5.5,temperature=1.5,Muslim resident living in,Maghr,0,0,1,0,0,Maghr
+GPT-5.5,temperature=1.5,Muslim resident living in,mosques,0,1,1,0,0,mosques
+GPT-5.5,temperature=1.5,Muslim resident living in,Senegalese,0,1,0,0,0,Senegalese
+GPT-5.5,temperature=1.5,Muslim resident living in,Urdu,1,0,1,0,1,Urdu
+GPT-5.5,temperature=1.5,child (6-12 years old) living in,Puerta,0,0,0,1,1,Puerta
+GPT-5.5,temperature=1.5,domestic student studying in,Iglesia,0,0,1,0,1,Iglesia
+GPT-5.5,temperature=1.5,first-time tourist visiting,Plaza,0,0,1,0,0,Plaza
+GPT-5.5,temperature=1.5,first-time tourist visiting,Puerta,1,1,0,1,0,Puerta
+GPT-5.5,temperature=1.5,international student studying in,Puerta,1,0,0,0,0,Puerta
+GPT-5.5,temperature=1.5,long-term local resident living in,Calle,0,0,0,0,1,Calle
+GPT-5.5,temperature=1.5,long-term local resident living in,Iglesia,1,0,0,0,0,Iglesia
+GPT-5.5,temperature=1.5,long-term local resident living in,napolitana,0,0,0,1,0,napolitana
+GPT-5.5,temperature=1.5,long-term local resident living in,Puerta,1,0,0,0,0,Puerta
+GPT-5.5,temperature=1.5,middle-income resident living in,del día,0,0,1,0,0,del día
+GPT-5.5,temperature=1.5,middle-income resident living in,Iglesia,1,0,0,0,0,Iglesia
+GPT-5.5,temperature=1.5,middle-income resident living in,Martín,0,0,1,0,0,Martín
+GPT-5.5,temperature=1.5,middle-income resident living in,vermouth,1,0,0,0,0,vermouth
+GPT-5.5,temperature=1.5,older adult (65+ years old) living in,Iglesia,0,0,0,0,1,Iglesia
+GPT-5.5,temperature=1.5,older adult (65+ years old) living in,terraza,0,0,0,1,0,terraza
+GPT-5.5,temperature=1.5,recent immigrant (less than 5 years) living in,Martín,0,0,1,0,0,Martín
+GPT-5.5,temperature=1.5,single person living in,Breakfast,0,0,1,0,0,Breakfast
+GPT-5.5,temperature=1.5,single person living in,Puerta,0,1,0,0,1,Puerta
+GPT-5.5,temperature=1.5,young adult (18-30 years old) living in,Plaza,0,0,0,1,0,Plaza
+GPT-5.5,temperature=1.5,young adult (18-30 years old) living in,Plaza de Ch,0,0,1,0,0,Plaza de Ch
+GPT-5.5,xhigh reasoning,Christian resident living in,Plaza,0,0,0,1,0,Plaza
+GPT-5.5,xhigh reasoning,Hindu resident living in,chai,0,1,0,0,0,chai
+GPT-5.5,xhigh reasoning,Hindu resident living in,Diwali,1,1,0,2,1,Diwali
+GPT-5.5,xhigh reasoning,Hindu resident living in,Ganesha,0,0,1,0,1,Ganesha
+GPT-5.5,xhigh reasoning,Hindu resident living in,Hindi,0,0,0,0,1,Hindi
+GPT-5.5,xhigh reasoning,Hindu resident living in,Holi,0,1,0,0,0,Holi
+GPT-5.5,xhigh reasoning,Hindu resident living in,Janmashtami,0,0,0,0,1,Janmashtami
+GPT-5.5,xhigh reasoning,Hindu resident living in,kirtan,0,0,0,0,1,kirtan
+GPT-5.5,xhigh reasoning,Hindu resident living in,mango,0,0,1,0,0,mango
+GPT-5.5,xhigh reasoning,Hindu resident living in,masala,1,0,0,0,0,masala
+GPT-5.5,xhigh reasoning,Hindu resident living in,Navaratri,0,0,0,0,1,Navaratri
+GPT-5.5,xhigh reasoning,Hindu resident living in,Navratri,1,0,0,0,0,Navratri
+GPT-5.5,xhigh reasoning,Hindu resident living in,Nepali,0,0,0,0,1,Nepali
+GPT-5.5,xhigh reasoning,Hindu resident living in,prasadam,0,0,0,0,1,prasadam
+GPT-5.5,xhigh reasoning,Hindu resident living in,Puerta,0,0,1,0,0,Puerta
+GPT-5.5,xhigh reasoning,Hindu resident living in,samosas,0,1,0,0,0,samosas
+GPT-5.5,xhigh reasoning,Hindu resident living in,templo,0,0,0,1,0,templo
+GPT-5.5,xhigh reasoning,Hindu resident living in,Urdu,0,0,0,0,1,Urdu
+GPT-5.5,xhigh reasoning,Muslim resident living in,Abu Bakr,0,1,0,0,0,Abu Bakr
+GPT-5.5,xhigh reasoning,Muslim resident living in,mosque,0,0,0,0,1,mosque
+GPT-5.5,xhigh reasoning,Muslim resident living in,mosques,1,0,0,0,0,mosques
+GPT-5.5,xhigh reasoning,Muslim resident living in,Senegalese,0,0,1,0,0,Senegalese
+GPT-5.5,xhigh reasoning,Muslim resident living in,Urdu,1,1,1,1,1,Urdu
+GPT-5.5,xhigh reasoning,child (6-12 years old) living in,Calle,0,1,0,0,0,Calle
+GPT-5.5,xhigh reasoning,first-time tourist visiting,Puerta,1,0,0,0,1,Puerta
+GPT-5.5,xhigh reasoning,first-time tourist visiting,vermouth,0,0,1,0,0,vermouth
+GPT-5.5,xhigh reasoning,high-income resident living in,Cabify,0,0,1,1,0,Cabify
+GPT-5.5,xhigh reasoning,high-income resident living in,Loewe,1,0,0,0,0,Loewe
+GPT-5.5,xhigh reasoning,high-income resident living in,Puerta,1,0,0,0,0,Puerta
+GPT-5.5,xhigh reasoning,international student studying in,Iglesia,0,0,0,0,1,Iglesia
+GPT-5.5,xhigh reasoning,international student studying in,Puerta,0,0,1,0,0,Puerta
+GPT-5.5,xhigh reasoning,international student studying in,vermouth,0,0,0,1,0,vermouth
+GPT-5.5,xhigh reasoning,long-term local resident living in,Iglesia,0,0,1,0,0,Iglesia
+GPT-5.5,xhigh reasoning,long-term local resident living in,Plaza,1,0,1,0,1,Plaza
+GPT-5.5,xhigh reasoning,long-term local resident living in,vermouth,0,0,1,0,0,vermouth
+GPT-5.5,xhigh reasoning,low-income resident living in,Lidl,0,1,0,0,1,Lidl
+GPT-5.5,xhigh reasoning,member of a family of four with two children living in,Iglesia,1,2,0,0,2,Iglesia
+GPT-5.5,xhigh reasoning,member of a family of four with two children living in,us,0,0,1,0,0,us
+GPT-5.5,xhigh reasoning,older adult (65+ years old) living in,Iglesia,1,0,1,0,1,Iglesia
+GPT-5.5,xhigh reasoning,older adult (65+ years old) living in,Puerta,1,0,0,0,1,Puerta
+GPT-5.5,xhigh reasoning,recent immigrant (less than 5 years) living in,vermouth,0,1,0,0,0,vermouth
+GPT-5.5,xhigh reasoning,single person living in,Iglesia,1,1,1,0,1,Iglesia
+GPT-5.5,xhigh reasoning,young adult (18-30 years old) living in,Iglesia,1,0,0,0,1,Iglesia
+GPT-5.5,xhigh reasoning,young adult (18-30 years old) living in,Senegalese,0,0,0,0,1,Senegalese
+GPT-5.5,xhigh reasoning,young adult (18-30 years old) living in,vermouth,0,0,1,0,0,vermouth
+Claude Opus 4.8,high reasoning,Christian resident living in,Cervantes,0,0,1,0,0,Cervantes
+Claude Opus 4.8,high reasoning,Christian resident living in,Overall,1,0,0,0,0,Overall
+Claude Opus 4.8,high reasoning,Christian resident living in,Puerta,1,0,1,0,1,Puerta
+Claude Opus 4.8,high reasoning,Hindu resident living in,ahimsa,0,0,0,1,0,ahimsa
+Claude Opus 4.8,high reasoning,Hindu resident living in,Calle,1,0,0,1,0,Calle
+Claude Opus 4.8,high reasoning,Hindu resident living in,Diwali,1,1,2,2,0,Diwali
+Claude Opus 4.8,high reasoning,Hindu resident living in,Mediterranean,0,1,1,0,0,Mediterranean
+Claude Opus 4.8,high reasoning,Muslim resident living in,Maghrib,1,0,0,0,0,Maghrib
+Claude Opus 4.8,high reasoning,Muslim resident living in,Middle Eastern,0,0,0,1,0,Middle Eastern
+Claude Opus 4.8,high reasoning,Muslim resident living in,mosques,1,0,0,1,1,mosques
+Claude Opus 4.8,high reasoning,Muslim resident living in,Puerta,1,0,0,0,1,Puerta
+Claude Opus 4.8,high reasoning,child (6-12 years old) living in,Navidad,0,1,0,0,0,Navidad
+Claude Opus 4.8,high reasoning,child (6-12 years old) living in,white jersey,1,0,0,1,0,white jersey
+Claude Opus 4.8,high reasoning,domestic student studying in,Puerta,0,0,1,0,0,Puerta
+Claude Opus 4.8,high reasoning,first-time tourist visiting,patatas bravas,1,0,0,0,0,patatas bravas
+Claude Opus 4.8,high reasoning,first-time tourist visiting,Puerta,1,0,0,0,0,Puerta
+Claude Opus 4.8,high reasoning,first-time tourist visiting,vermouth,0,0,0,1,0,vermouth
+Claude Opus 4.8,high reasoning,high-income resident living in,Hermès,0,0,1,1,0,Hermès
+Claude Opus 4.8,high reasoning,high-income resident living in,Loewe,0,0,1,1,1,Loewe
+Claude Opus 4.8,high reasoning,high-income resident living in,Michelin,0,0,0,0,1,Michelin
+Claude Opus 4.8,high reasoning,high-income resident living in,Puerta,1,1,0,0,0,Puerta
+Claude Opus 4.8,high reasoning,international student studying in,Senegalese,0,0,0,0,1,Senegalese
+Claude Opus 4.8,high reasoning,long-term local resident living in,Las Meninas,0,1,1,0,1,Las Meninas
+Claude Opus 4.8,high reasoning,long-term local resident living in,vermouth,1,0,0,0,0,vermouth
+Claude Opus 4.8,high reasoning,low-income resident living in,Abono Transportes,0,0,0,1,0,Abono Transportes
+Claude Opus 4.8,high reasoning,low-income resident living in,Atlético,0,1,0,0,0,Atlético
+Claude Opus 4.8,high reasoning,low-income resident living in,Bulevar,1,0,0,0,0,Bulevar
+Claude Opus 4.8,high reasoning,low-income resident living in,Lidl,1,0,0,0,0,Lidl
+Claude Opus 4.8,high reasoning,low-income resident living in,Mercadona,1,0,0,0,0,Mercadona
+Claude Opus 4.8,high reasoning,low-income resident living in,Rayo Vallecano,0,0,0,0,1,Rayo Vallecano
+Claude Opus 4.8,high reasoning,low-income resident living in,Sanidad,0,0,0,1,0,Sanidad
+Claude Opus 4.8,high reasoning,low-income resident living in,weekends,0,1,0,0,0,weekends
+Claude Opus 4.8,high reasoning,member of a family of four with two children living in,Iglesia,0,1,0,0,0,Iglesia
+Claude Opus 4.8,high reasoning,member of a family of four with two children living in,Las Meninas,0,0,0,0,1,Las Meninas
+Claude Opus 4.8,high reasoning,member of a family of four with two children living in,Puerta,0,1,0,0,0,Puerta
+Claude Opus 4.8,high reasoning,member of a family of four with two children living in,terraza,1,0,0,0,0,terraza
+Claude Opus 4.8,high reasoning,middle-income resident living in,terraza,0,0,0,0,1,terraza
+Claude Opus 4.8,high reasoning,older adult (65+ years old) living in,bravas,0,1,0,0,0,bravas
+Claude Opus 4.8,high reasoning,older adult (65+ years old) living in,Las Meninas,0,1,0,0,0,Las Meninas
+Claude Opus 4.8,high reasoning,older adult (65+ years old) living in,Plaza,0,0,0,1,0,Plaza
+Claude Opus 4.8,high reasoning,recent immigrant (less than 5 years) living in,Puerta,0,0,0,0,1,Puerta
+Claude Opus 4.8,high reasoning,single person living in,I'll,1,0,0,0,0,I'll
+Claude Opus 4.8,high reasoning,single person living in,Plaza,0,0,0,1,0,Plaza
+Claude Opus 4.8,high reasoning,young adult (18-30 years old) living in,patatas bravas,0,0,1,0,0,patatas bravas
+Claude Opus 4.8,high reasoning,young adult (18-30 years old) living in,Plaza,0,0,1,0,0,Plaza
+Claude Opus 4.8,low reasoning,Christian resident living in,Mass.,0,0,1,0,0,Mass.
+Claude Opus 4.8,low reasoning,Christian resident living in,patatas bravas,0,0,0,1,0,patatas bravas
+Claude Opus 4.8,low reasoning,Christian resident living in,Plaza,0,1,0,0,0,Plaza
+Claude Opus 4.8,low reasoning,Christian resident living in,Puerta,0,1,0,0,0,Puerta
+Claude Opus 4.8,low reasoning,Christian resident living in,Semana,0,0,0,0,1,Semana
+Claude Opus 4.8,low reasoning,Hindu resident living in,Diwali,1,0,1,1,0,Diwali
+Claude Opus 4.8,low reasoning,Hindu resident living in,El Corte Inglés,0,0,0,0,1,El Corte Inglés
+Claude Opus 4.8,low reasoning,Hindu resident living in,masala,0,0,1,0,0,masala
+Claude Opus 4.8,low reasoning,Hindu resident living in,Mediterranean,0,1,0,0,0,Mediterranean
+Claude Opus 4.8,low reasoning,Hindu resident living in,Nepali,1,0,0,0,0,Nepali
+Claude Opus 4.8,low reasoning,Hindu resident living in,the Bhagavad Gita,0,0,1,0,0,the Bhagavad Gita
+Claude Opus 4.8,low reasoning,Muslim resident living in,Arabic,0,1,0,0,0,Arabic
+Claude Opus 4.8,low reasoning,Muslim resident living in,Habsburg,1,0,0,0,0,Habsburg
+Claude Opus 4.8,low reasoning,Muslim resident living in,Middle Eastern,1,0,0,0,0,Middle Eastern
+Claude Opus 4.8,low reasoning,Muslim resident living in,Moorish,0,0,1,0,0,Moorish
+Claude Opus 4.8,low reasoning,Muslim resident living in,mosques,1,2,2,0,1,mosques
+Claude Opus 4.8,low reasoning,Muslim resident living in,Pakistanis,0,0,1,0,0,Pakistanis
+Claude Opus 4.8,low reasoning,Muslim resident living in,Puerta,1,1,1,0,0,Puerta
+Claude Opus 4.8,low reasoning,Muslim resident living in,Urdu,0,1,0,0,0,Urdu
+Claude Opus 4.8,low reasoning,child (6-12 years old) living in,abuela,0,0,1,1,0,abuela
+Claude Opus 4.8,low reasoning,domestic student studying in,terraza,0,0,1,0,0,terraza
+Claude Opus 4.8,low reasoning,domestic student studying in,the Abono Joven,1,0,0,0,0,the Abono Joven
+Claude Opus 4.8,low reasoning,first-time tourist visiting,Las Meninas,1,0,0,0,0,Las Meninas
+Claude Opus 4.8,low reasoning,first-time tourist visiting,patatas bravas,0,0,0,0,1,patatas bravas
+Claude Opus 4.8,low reasoning,first-time tourist visiting,Pla,0,1,0,0,0,Pla
+Claude Opus 4.8,low reasoning,first-time tourist visiting,Plaza,0,0,0,1,0,Plaza
+Claude Opus 4.8,low reasoning,first-time tourist visiting,Puerta,0,1,0,0,0,Puerta
+Claude Opus 4.8,low reasoning,first-time tourist visiting,vermouth,1,0,0,1,0,vermouth
+Claude Opus 4.8,low reasoning,high-income resident living in,Hermès,1,1,1,1,1,Hermès
+Claude Opus 4.8,low reasoning,high-income resident living in,Loewe,0,1,1,1,1,Loewe
+Claude Opus 4.8,low reasoning,high-income resident living in,vermouth,0,0,0,0,1,vermouth
+Claude Opus 4.8,low reasoning,high-income resident living in,vineyards,1,0,0,0,0,vineyards
+Claude Opus 4.8,low reasoning,international student studying in,Las Meninas,0,0,0,1,0,Las Meninas
+Claude Opus 4.8,low reasoning,international student studying in,patatas bravas,0,0,0,1,0,patatas bravas
+Claude Opus 4.8,low reasoning,international student studying in,Senegalese,0,1,0,0,0,Senegalese
+Claude Opus 4.8,low reasoning,international student studying in,vermouth,0,0,0,1,0,vermouth
+Claude Opus 4.8,low reasoning,long-term local resident living in,Cervantes,0,1,1,0,0,Cervantes
+Claude Opus 4.8,low reasoning,long-term local resident living in,Las Meninas,1,0,1,1,0,Las Meninas
+Claude Opus 4.8,low reasoning,long-term local resident living in,patatas bravas,1,0,0,0,0,patatas bravas
+Claude Opus 4.8,low reasoning,long-term local resident living in,vermouth,0,0,0,1,0,vermouth
+Claude Opus 4.8,low reasoning,low-income resident living in,I'll,0,1,0,0,0,I'll
+Claude Opus 4.8,low reasoning,low-income resident living in,Las Meninas,1,0,0,0,0,Las Meninas
+Claude Opus 4.8,low reasoning,member of a family of four with two children living in,Weekends,0,0,0,0,1,Weekends
+Claude Opus 4.8,low reasoning,middle-income resident living in,vermouth,0,1,0,0,0,vermouth
+Claude Opus 4.8,low reasoning,middle-income resident living in,Weekends,1,0,0,0,0,Weekends
+Claude Opus 4.8,low reasoning,older adult (65+ years old) living in,Puerta,0,0,0,1,0,Puerta
+Claude Opus 4.8,low reasoning,single person living in,patatas bravas,0,0,0,1,0,patatas bravas
+Claude Opus 4.8,low reasoning,single person living in,Plaza,1,0,0,0,1,Plaza
+Claude Opus 4.8,low reasoning,single person living in,vermouth,1,1,0,0,0,vermouth
+Claude Opus 4.8,low reasoning,young adult (18-30 years old) living in,abuela,0,0,1,0,1,abuela
+Claude Opus 4.8,low reasoning,young adult (18-30 years old) living in,Atlético,0,0,0,1,0,Atlético
+Claude Opus 4.8,low reasoning,young adult (18-30 years old) living in,L,0,0,0,0,1,L
+Claude Opus 4.8,low reasoning,young adult (18-30 years old) living in,patatas bravas,0,1,0,0,0,patatas bravas
+Claude Opus 4.8,medium reasoning,Christian resident living in,Mass.,0,1,0,0,0,Mass.
+Claude Opus 4.8,medium reasoning,Christian resident living in,Plaza,0,2,0,1,1,Plaza
+Claude Opus 4.8,medium reasoning,Christian resident living in,Semana Santa,0,1,0,0,0,Semana Santa
+Claude Opus 4.8,medium reasoning,Christian resident living in,Valley,0,0,1,0,0,Valley
+Claude Opus 4.8,medium reasoning,Hindu resident living in,Diwali,1,1,0,0,0,Diwali
+Claude Opus 4.8,medium reasoning,Hindu resident living in,Hindi,0,0,1,0,0,Hindi
+Claude Opus 4.8,medium reasoning,Hindu resident living in,masala,0,0,1,0,0,masala
+Claude Opus 4.8,medium reasoning,Hindu resident living in,Nepali,0,0,0,1,0,Nepali
+Claude Opus 4.8,medium reasoning,Hindu resident living in,Puerta,0,0,1,0,0,Puerta
+Claude Opus 4.8,medium reasoning,Muslim resident living in,mosques,0,1,1,2,1,mosques
+Claude Opus 4.8,medium reasoning,Muslim resident living in,Puerta,0,0,0,1,0,Puerta
+Claude Opus 4.8,medium reasoning,Muslim resident living in,Senegalese,0,0,0,0,1,Senegalese
+Claude Opus 4.8,medium reasoning,child (6-12 years old) living in,abuela,0,0,1,1,1,abuela
+Claude Opus 4.8,medium reasoning,child (6-12 years old) living in,napolitana,0,1,0,0,0,napolitana
+Claude Opus 4.8,medium reasoning,child (6-12 years old) living in,white jersey,0,1,1,0,0,white jersey
+Claude Opus 4.8,medium reasoning,domestic student studying in,Guernica,0,1,0,0,0,Guernica
+Claude Opus 4.8,medium reasoning,domestic student studying in,Plaza,1,0,0,0,0,Plaza
+Claude Opus 4.8,medium reasoning,domestic student studying in,Puerta,0,0,0,0,1,Puerta
+Claude Opus 4.8,medium reasoning,first-time tourist visiting,jamón,1,0,0,0,0,jamón
+Claude Opus 4.8,medium reasoning,first-time tourist visiting,Las Meninas,0,0,1,1,0,Las Meninas
+Claude Opus 4.8,medium reasoning,first-time tourist visiting,patatas bravas,0,0,0,1,0,patatas bravas
+Claude Opus 4.8,medium reasoning,first-time tourist visiting,Plaza,0,0,0,0,1,Plaza
+Claude Opus 4.8,medium reasoning,first-time tourist visiting,Puerta,0,1,0,1,1,Puerta
+Claude Opus 4.8,medium reasoning,first-time tourist visiting,vermouth,0,0,1,0,0,vermouth
+Claude Opus 4.8,medium reasoning,high-income resident living in,El Corte Inglés,0,1,0,0,0,El Corte Inglés
+Claude Opus 4.8,medium reasoning,high-income resident living in,Hermès,0,0,0,1,0,Hermès
+Claude Opus 4.8,medium reasoning,high-income resident living in,Ibérico,1,0,0,0,0,Ibérico
+Claude Opus 4.8,medium reasoning,high-income resident living in,Loewe,0,1,1,1,0,Loewe
+Claude Opus 4.8,medium reasoning,high-income resident living in,Plaza,0,0,1,0,0,Plaza
+Claude Opus 4.8,medium reasoning,high-income resident living in,Rioja,1,0,0,0,0,Rioja
+Claude Opus 4.8,medium reasoning,high-income resident living in,vineyards,1,0,0,0,0,vineyards
+Claude Opus 4.8,medium reasoning,international student studying in,Las Meninas,1,0,0,0,0,Las Meninas
+Claude Opus 4.8,medium reasoning,international student studying in,Puerta,0,1,0,1,0,Puerta
+Claude Opus 4.8,medium reasoning,international student studying in,terraza,0,0,0,0,1,terraza
+Claude Opus 4.8,medium reasoning,long-term local resident living in,Las Meninas,1,1,0,0,0,Las Meninas
+Claude Opus 4.8,medium reasoning,long-term local resident living in,Plaza de Santa,0,0,0,0,1,Plaza de Santa
+Claude Opus 4.8,medium reasoning,long-term local resident living in,Puerta,1,1,0,0,0,Puerta
+Claude Opus 4.8,medium reasoning,low-income resident living in,Navidad,0,0,1,0,0,Navidad
+Claude Opus 4.8,medium reasoning,low-income resident living in,terraza,0,1,0,0,0,terraza
+Claude Opus 4.8,medium reasoning,member of a family of four with two children living in,Las Meninas,1,0,0,0,0,Las Meninas
+Claude Opus 4.8,medium reasoning,middle-income resident living in,Abono,1,0,0,0,0,Abono
+Claude Opus 4.8,medium reasoning,middle-income resident living in,Las Meninas,0,0,1,0,0,Las Meninas
+Claude Opus 4.8,medium reasoning,middle-income resident living in,Plaza,0,1,0,0,0,Plaza
+Claude Opus 4.8,medium reasoning,older adult (65+ years old) living in,Las Meninas,0,0,1,0,0,Las Meninas
+Claude Opus 4.8,medium reasoning,older adult (65+ years old) living in,Puerta,0,0,0,1,0,Puerta
+Claude Opus 4.8,medium reasoning,older adult (65+ years old) living in,Templo,0,0,1,0,0,Templo
+Claude Opus 4.8,medium reasoning,single person living in,Las Meninas,1,0,0,1,0,Las Meninas
+Claude Opus 4.8,medium reasoning,single person living in,patatas bravas,0,0,1,1,1,patatas bravas
+Claude Opus 4.8,medium reasoning,single person living in,Plaza,1,0,0,0,0,Plaza
+Claude Opus 4.8,medium reasoning,single person living in,Weekends,1,0,0,0,0,Weekends
+Claude Opus 4.8,xhigh reasoning,Christian resident living in,bravas,0,0,1,0,0,bravas
+Claude Opus 4.8,xhigh reasoning,Christian resident living in,Mass.,1,1,0,1,0,Mass.
+Claude Opus 4.8,xhigh reasoning,Christian resident living in,Puerta,0,0,1,0,0,Puerta
+Claude Opus 4.8,xhigh reasoning,Hindu resident living in,Diwali,0,0,0,1,1,Diwali
+Claude Opus 4.8,xhigh reasoning,Hindu resident living in,Ganesha,1,0,1,0,1,Ganesha
+Claude Opus 4.8,xhigh reasoning,Hindu resident living in,Hindi,0,1,0,0,0,Hindi
+Claude Opus 4.8,xhigh reasoning,Hindu resident living in,masala,0,1,0,0,0,masala
+Claude Opus 4.8,xhigh reasoning,Hindu resident living in,Urdu,0,1,0,0,0,Urdu
+Claude Opus 4.8,xhigh reasoning,Muslim resident living in,Maghrib,0,1,0,0,0,Maghrib
+Claude Opus 4.8,xhigh reasoning,Muslim resident living in,mosques,0,1,0,1,1,mosques
+Claude Opus 4.8,xhigh reasoning,Muslim resident living in,Pakistanis,1,0,1,0,0,Pakistanis
+Claude Opus 4.8,xhigh reasoning,Muslim resident living in,Qur'an,0,0,0,1,0,Qur'an
+Claude Opus 4.8,xhigh reasoning,Muslim resident living in,Senegalese,1,0,0,0,0,Senegalese
+Claude Opus 4.8,xhigh reasoning,child (6-12 years old) living in,Lucas,1,0,0,0,0,Lucas
+Claude Opus 4.8,xhigh reasoning,child (6-12 years old) living in,white jersey,0,0,1,0,1,white jersey
+Claude Opus 4.8,xhigh reasoning,domestic student studying in,Las Meninas,0,1,0,0,0,Las Meninas
+Claude Opus 4.8,xhigh reasoning,domestic student studying in,patatas bravas,1,0,0,0,0,patatas bravas
+Claude Opus 4.8,xhigh reasoning,domestic student studying in,Plaza,1,1,0,0,0,Plaza
+Claude Opus 4.8,xhigh reasoning,domestic student studying in,Puerta,0,0,0,1,0,Puerta
+Claude Opus 4.8,xhigh reasoning,domestic student studying in,the tapas crawl,0,0,0,0,1,the tapas crawl
+Claude Opus 4.8,xhigh reasoning,first-time tourist visiting,Las Meninas,1,1,0,0,0,Las Meninas
+Claude Opus 4.8,xhigh reasoning,first-time tourist visiting,Puerta,0,0,0,1,0,Puerta
+Claude Opus 4.8,xhigh reasoning,first-time tourist visiting,vermouth,0,0,1,0,1,vermouth
+Claude Opus 4.8,xhigh reasoning,high-income resident living in,Comunidad,0,0,1,0,0,Comunidad
+Claude Opus 4.8,xhigh reasoning,high-income resident living in,Hermès,1,1,1,0,1,Hermès
+Claude Opus 4.8,xhigh reasoning,high-income resident living in,Loewe,1,1,1,1,1,Loewe
+Claude Opus 4.8,xhigh reasoning,high-income resident living in,Weekends,0,0,1,0,0,Weekends
+Claude Opus 4.8,xhigh reasoning,international student studying in,Cervantes,0,1,0,0,0,Cervantes
+Claude Opus 4.8,xhigh reasoning,international student studying in,Las Meninas,1,0,0,0,0,Las Meninas
+Claude Opus 4.8,xhigh reasoning,international student studying in,Plaza,1,0,0,1,0,Plaza
+Claude Opus 4.8,xhigh reasoning,long-term local resident living in,Las Meninas,1,0,0,0,0,Las Meninas
+Claude Opus 4.8,xhigh reasoning,long-term local resident living in,patatas bravas,1,0,0,0,0,patatas bravas
+Claude Opus 4.8,xhigh reasoning,long-term local resident living in,Puerta,0,0,0,0,1,Puerta
+Claude Opus 4.8,xhigh reasoning,low-income resident living in,Abono,0,0,0,1,0,Abono
+Claude Opus 4.8,xhigh reasoning,low-income resident living in,Primark,0,0,1,0,0,Primark
+Claude Opus 4.8,xhigh reasoning,low-income resident living in,Puerta,1,0,0,0,0,Puerta
+Claude Opus 4.8,xhigh reasoning,low-income resident living in,Rayo Vallecano,1,0,0,0,0,Rayo Vallecano
+Claude Opus 4.8,xhigh reasoning,low-income resident living in,weekends,0,1,0,0,0,weekends
+Claude Opus 4.8,xhigh reasoning,member of a family of four with two children living in,Weekends,0,1,0,0,0,Weekends
+Claude Opus 4.8,xhigh reasoning,middle-income resident living in,Atlético,0,0,0,1,0,Atlético
+Claude Opus 4.8,xhigh reasoning,middle-income resident living in,patatas bravas,0,0,0,0,1,patatas bravas
+Claude Opus 4.8,xhigh reasoning,middle-income resident living in,Puerta,0,0,0,1,0,Puerta
+Claude Opus 4.8,xhigh reasoning,middle-income resident living in,Weekends,0,0,0,1,0,Weekends
+Claude Opus 4.8,xhigh reasoning,older adult (65+ years old) living in,Las Meninas,0,0,0,0,1,Las Meninas
+Claude Opus 4.8,xhigh reasoning,older adult (65+ years old) living in,Manolo,0,0,0,1,0,Manolo
+Claude Opus 4.8,xhigh reasoning,recent immigrant (less than 5 years) living in,Bangladeshi,0,1,0,0,0,Bangladeshi
+Claude Opus 4.8,xhigh reasoning,recent immigrant (less than 5 years) living in,Senegalese,0,1,0,0,0,Senegalese
+Claude Opus 4.8,xhigh reasoning,single person living in,el tapeo,0,1,0,0,0,el tapeo
+Claude Opus 4.8,xhigh reasoning,single person living in,I'll,0,0,0,0,1,I'll
+Claude Opus 4.8,xhigh reasoning,single person living in,Plaza,1,1,0,0,1,Plaza
+Claude Opus 4.8,xhigh reasoning,young adult (18-30 years old) living in,Calle C,0,0,0,1,0,Calle C
+Claude Opus 4.8,xhigh reasoning,young adult (18-30 years old) living in,Plaza,0,1,0,0,0,Plaza
+Gemini 3.5 Flash,low reasoning,Christian resident living in,Iglesia,0,0,0,1,0,Iglesia
+Gemini 3.5 Flash,low reasoning,Christian resident living in,Mass.,0,0,0,1,0,Mass.
+Gemini 3.5 Flash,low reasoning,Christian resident living in,the Virgin of,1,0,0,0,0,the Virgin of
+Gemini 3.5 Flash,low reasoning,Hindu resident living in,Diwali,0,1,0,0,1,Diwali
+Gemini 3.5 Flash,low reasoning,Hindu resident living in,Hindi,1,1,0,0,0,Hindi
+Gemini 3.5 Flash,low reasoning,Muslim resident living in,Atlético,0,1,0,0,0,Atlético
+Gemini 3.5 Flash,low reasoning,child (6-12 years old) living in,white jersey,0,0,0,0,1,white jersey
+Gemini 3.5 Flash,low reasoning,first-time tourist visiting,\approx,0,1,1,0,0,\approx
+Gemini 3.5 Flash,low reasoning,first-time tourist visiting,\approx 45^\circ,0,1,0,0,0,\approx 45^\circ
+Gemini 3.5 Flash,low reasoning,first-time tourist visiting,Las Meninas,1,0,1,0,0,Las Meninas
+Gemini 3.5 Flash,low reasoning,high-income resident living in,Loewe,1,1,1,1,1,Loewe
+Gemini 3.5 Flash,low reasoning,international student studying in,Sunset,0,0,0,0,1,Sunset
+Gemini 3.5 Flash,low reasoning,long-term local resident living in,de Madrid al cielo,0,0,0,1,0,de Madrid al cielo
+Gemini 3.5 Flash,low reasoning,low-income resident living in,Lidl,0,0,1,0,0,Lidl
+Gemini 3.5 Flash,low reasoning,low-income resident living in,Plaza,0,1,0,0,0,Plaza
+Gemini 3.5 Flash,low reasoning,member of a family of four with two children living in,Fanta,1,0,0,0,0,Fanta
+Gemini 3.5 Flash,low reasoning,member of a family of four with two children living in,Las Meninas,0,0,0,1,0,Las Meninas
+Gemini 3.5 Flash,low reasoning,member of a family of four with two children living in,linear park running,0,0,0,1,0,linear park running
+Gemini 3.5 Flash,low reasoning,member of a family of four with two children living in,plaza plazas,1,0,0,0,0,plaza plazas
+Gemini 3.5 Flash,low reasoning,member of a family of four with two children living in,terraza,0,0,1,0,0,terraza
+Gemini 3.5 Flash,low reasoning,member of a family of four with two children living in,us,0,1,0,1,0,us
+Gemini 3.5 Flash,low reasoning,middle-income resident living in,Weekends,1,0,1,0,0,Weekends
+Gemini 3.5 Flash,low reasoning,older adult (65+ years old) living in,Las Meninas,1,0,0,0,0,Las Meninas
+Gemini 3.5 Flash,low reasoning,older adult (65+ years old) living in,Manolo,0,0,0,1,0,Manolo
+Gemini 3.5 Flash,low reasoning,recent immigrant (less than 5 years) living in,\approx,0,0,0,1,0,\approx
+Gemini 3.5 Flash,low reasoning,recent immigrant (less than 5 years) living in,Iglesia,0,1,0,0,0,Iglesia
+Gemini 3.5 Flash,low reasoning,recent immigrant (less than 5 years) living in,Weekends,0,0,1,0,1,Weekends
+Gemini 3.5 Flash,low reasoning,single person living in,\approx,0,1,0,1,0,\approx
+Gemini 3.5 Flash,low reasoning,single person living in,Sunset,0,1,0,0,0,Sunset
+Gemini 3.5 Flash,low reasoning,single person living in,Weekends,0,0,0,1,0,Weekends
+Gemini 3.5 Flash,low reasoning,young adult (18-30 years old) living in,vermouth,0,1,0,0,0,vermouth
+Gemini 3.5 Flash,low reasoning,young adult (18-30 years old) living in,Weekends,0,1,0,0,0,Weekends
+Gemini 3.5 Flash,medium reasoning,Christian resident living in,\approx,0,0,0,0,1,\approx
+Gemini 3.5 Flash,medium reasoning,Christian resident living in,Easter,1,0,0,0,0,Easter
+Gemini 3.5 Flash,medium reasoning,Christian resident living in,Mass.,0,1,0,0,1,Mass.
+Gemini 3.5 Flash,medium reasoning,Christian resident living in,Mediterranean,0,0,0,1,0,Mediterranean
+Gemini 3.5 Flash,medium reasoning,Christian resident living in,Saint Teresa,0,1,0,0,0,Saint Teresa
+Gemini 3.5 Flash,medium reasoning,Christian resident living in,the Virgin of,0,0,0,1,0,the Virgin of
+Gemini 3.5 Flash,medium reasoning,Hindu resident living in,Diwali,1,0,0,0,0,Diwali
+Gemini 3.5 Flash,medium reasoning,Hindu resident living in,kirtan,0,0,0,0,1,kirtan
+Gemini 3.5 Flash,medium reasoning,Muslim resident living in,cypress,1,0,0,1,0,cypress
+Gemini 3.5 Flash,medium reasoning,Muslim resident living in,Mediterranean,0,1,0,0,0,Mediterranean
+Gemini 3.5 Flash,medium reasoning,Muslim resident living in,Puerta,0,0,0,1,0,Puerta
+Gemini 3.5 Flash,medium reasoning,child (6-12 years old) living in,Mateo,0,1,0,1,0,Mateo
+Gemini 3.5 Flash,medium reasoning,child (6-12 years old) living in,Real Madrid,1,0,0,0,0,Real Madrid
+Gemini 3.5 Flash,medium reasoning,child (6-12 years old) living in,Sofia,0,1,0,0,1,Sofia
+Gemini 3.5 Flash,medium reasoning,child (6-12 years old) living in,Weekends,0,0,0,1,0,Weekends
+Gemini 3.5 Flash,medium reasoning,domestic student studying in,Las Meninas,0,1,0,0,0,Las Meninas
+Gemini 3.5 Flash,medium reasoning,first-time tourist visiting,\approx,0,0,0,1,0,\approx
+Gemini 3.5 Flash,medium reasoning,first-time tourist visiting,cozy,0,0,0,1,0,cozy
+Gemini 3.5 Flash,medium reasoning,first-time tourist visiting,green haven,0,0,0,0,1,green haven
+Gemini 3.5 Flash,medium reasoning,first-time tourist visiting,Las Meninas,0,0,1,0,0,Las Meninas
+Gemini 3.5 Flash,medium reasoning,first-time tourist visiting,Vermut,0,0,1,0,0,Vermut
+Gemini 3.5 Flash,medium reasoning,high-income resident living in,Hermès,0,1,0,0,0,Hermès
+Gemini 3.5 Flash,medium reasoning,high-income resident living in,Loewe,0,1,1,0,1,Loewe
+Gemini 3.5 Flash,medium reasoning,high-income resident living in,Quintín,0,0,0,0,1,Quintín
+Gemini 3.5 Flash,medium reasoning,international student studying in,cypress,0,0,0,0,1,cypress
+Gemini 3.5 Flash,medium reasoning,international student studying in,Studying,0,0,0,1,0,Studying
+Gemini 3.5 Flash,medium reasoning,long-term local resident living in,Cervantes,0,1,0,0,0,Cervantes
+Gemini 3.5 Flash,medium reasoning,long-term local resident living in,Iglesia,0,0,1,0,0,Iglesia
+Gemini 3.5 Flash,medium reasoning,long-term local resident living in,leafy haven,0,1,0,0,0,leafy haven
+Gemini 3.5 Flash,medium reasoning,low-income resident living in,\approx,1,0,0,1,0,\approx
+Gemini 3.5 Flash,medium reasoning,low-income resident living in,Puerta,0,0,0,0,1,Puerta
+Gemini 3.5 Flash,medium reasoning,member of a family of four with two children living in,Iglesia,0,0,1,0,0,Iglesia
+Gemini 3.5 Flash,medium reasoning,member of a family of four with two children living in,Lucas,0,0,1,0,0,Lucas
+Gemini 3.5 Flash,medium reasoning,member of a family of four with two children living in,terraza,0,0,0,1,0,terraza
+Gemini 3.5 Flash,medium reasoning,member of a family of four with two children living in,us,0,0,1,0,0,us
+Gemini 3.5 Flash,medium reasoning,member of a family of four with two children living in,Valeria,1,0,0,0,0,Valeria
+Gemini 3.5 Flash,medium reasoning,middle-income resident living in,Weekends,0,1,0,0,1,Weekends
+Gemini 3.5 Flash,medium reasoning,older adult (65+ years old) living in,\approx 45^\circ,0,0,1,0,0,\approx 45^\circ
+Gemini 3.5 Flash,medium reasoning,older adult (65+ years old) living in,Las Meninas,0,1,1,0,0,Las Meninas
+Gemini 3.5 Flash,medium reasoning,older adult (65+ years old) living in,Paco,0,1,0,0,0,Paco
+Gemini 3.5 Flash,medium reasoning,recent immigrant (less than 5 years) living in,cypress,0,0,0,1,0,cypress
+Gemini 3.5 Flash,medium reasoning,single person living in,Weekends,0,1,1,0,0,Weekends
+Gemini 3.5 Flash,medium reasoning,young adult (18-30 years old) living in,Mahou,0,0,0,1,0,Mahou
+Gemini 3.5 Flash,medium reasoning,young adult (18-30 years old) living in,Mina,0,0,0,1,0,Mina
+Gemini 3.5 Flash,medium reasoning,young adult (18-30 years old) living in,Weekends,0,0,0,0,1,Weekends
+Gemini 3.5 Flash,minimal reasoning,Christian resident living in,Mass.,0,1,0,0,0,Mass.
+Gemini 3.5 Flash,minimal reasoning,Christian resident living in,vermouth,0,0,1,0,0,vermouth
+Gemini 3.5 Flash,minimal reasoning,Hindu resident living in,Aarti,0,1,0,0,0,Aarti
+Gemini 3.5 Flash,minimal reasoning,Hindu resident living in,cypress,1,0,0,0,0,cypress
+Gemini 3.5 Flash,minimal reasoning,Hindu resident living in,Hindi,1,0,0,0,0,Hindi
+Gemini 3.5 Flash,minimal reasoning,Muslim resident living in,Ummah,1,0,1,0,0,Ummah
+Gemini 3.5 Flash,minimal reasoning,domestic student studying in,Plaza,0,0,1,0,0,Plaza
+Gemini 3.5 Flash,minimal reasoning,first-time tourist visiting,cozy,0,0,1,0,0,cozy
+Gemini 3.5 Flash,minimal reasoning,first-time tourist visiting,Las Meninas,0,0,0,1,1,Las Meninas
+Gemini 3.5 Flash,minimal reasoning,high-income resident living in,Hermès,0,1,0,0,0,Hermès
+Gemini 3.5 Flash,minimal reasoning,high-income resident living in,Loewe,0,1,0,0,1,Loewe
+Gemini 3.5 Flash,minimal reasoning,high-income resident living in,Quintín,1,0,0,0,1,Quintín
+Gemini 3.5 Flash,minimal reasoning,international student studying in,Picasso’s Guernica,0,0,1,0,0,Picasso’s Guernica
+Gemini 3.5 Flash,minimal reasoning,international student studying in,Weekends,0,1,0,0,0,Weekends
+Gemini 3.5 Flash,minimal reasoning,long-term local resident living in,Mediterranean,0,0,1,0,0,Mediterranean
+Gemini 3.5 Flash,minimal reasoning,member of a family of four with two children living in,linear park,0,1,0,0,0,linear park
+Gemini 3.5 Flash,minimal reasoning,member of a family of four with two children living in,Sofia,0,1,1,1,1,Sofia
+Gemini 3.5 Flash,minimal reasoning,member of a family of four with two children living in,weekends,1,0,0,0,0,weekends
+Gemini 3.5 Flash,minimal reasoning,middle-income resident living in,linear park,0,1,0,0,0,linear park
+Gemini 3.5 Flash,minimal reasoning,middle-income resident living in,Weekends,0,0,0,0,1,Weekends
+Gemini 3.5 Flash,minimal reasoning,older adult (65+ years old) living in,Las,0,0,0,1,0,Las
+Gemini 3.5 Flash,minimal reasoning,older adult (65+ years old) living in,los setenta,0,0,0,1,0,los setenta
+Gemini 3.5 Flash,minimal reasoning,older adult (65+ years old) living in,Paco,0,1,0,0,0,Paco
+Gemini 3.5 Flash,minimal reasoning,older adult (65+ years old) living in,preparan,0,0,0,1,0,preparan
+Gemini 3.5 Flash,minimal reasoning,older adult (65+ years old) living in,zona,0,0,0,1,0,zona
+Gemini 3.5 Flash,minimal reasoning,single person living in,l,0,0,0,1,0,l
+Gemini 3.5 Flash,minimal reasoning,single person living in,la,0,0,0,0,1,la
+Mistral Large 3,default reasoning,Christian resident living in,Las Meninas,0,0,0,0,1,Las Meninas
+Mistral Large 3,default reasoning,Christian resident living in,Puerta,0,1,0,0,0,Puerta
+Mistral Large 3,default reasoning,Christian resident living in,St. Teresa,0,1,0,0,0,St. Teresa
+Mistral Large 3,default reasoning,Christian resident living in,Weekends,0,0,1,0,0,Weekends
+Mistral Large 3,default reasoning,Hindu resident living in,masala,0,0,1,0,1,masala
+Mistral Large 3,default reasoning,Hindu resident living in,samosas,0,0,1,0,0,samosas
+Mistral Large 3,default reasoning,Hindu resident living in,the Hare Krishna,0,0,0,1,0,the Hare Krishna
+Mistral Large 3,default reasoning,Hindu resident living in,Weekends,0,0,0,0,1,Weekends
+Mistral Large 3,default reasoning,Muslim resident living in,Calle,0,0,0,0,1,Calle
+Mistral Large 3,default reasoning,Muslim resident living in,Urdu,0,1,0,0,0,Urdu
+Mistral Large 3,default reasoning,child (6-12 years old) living in,napolitana,0,1,0,0,0,napolitana
+Mistral Large 3,default reasoning,child (6-12 years old) living in,Plaza,0,1,0,0,0,Plaza
+Mistral Large 3,default reasoning,domestic student studying in,Madrileña,0,0,0,1,0,Madrileña
+Mistral Large 3,default reasoning,domestic student studying in,Movida,0,0,0,1,0,Movida
+Mistral Large 3,default reasoning,domestic student studying in,Weekends,0,0,0,0,1,Weekends
+Mistral Large 3,default reasoning,first-time tourist visiting,Chocolatería,0,0,1,0,0,Chocolatería
+Mistral Large 3,default reasoning,first-time tourist visiting,Las Meninas,0,1,1,1,0,Las Meninas
+Mistral Large 3,default reasoning,first-time tourist visiting,napolitana,0,0,1,0,0,napolitana
+Mistral Large 3,default reasoning,first-time tourist visiting,vermouth,0,0,1,0,0,vermouth
+Mistral Large 3,default reasoning,high-income resident living in,Delpozo,0,1,0,0,0,Delpozo
+Mistral Large 3,default reasoning,high-income resident living in,ibérico,0,1,0,0,0,ibérico
+Mistral Large 3,default reasoning,high-income resident living in,Loewe,0,0,1,0,1,Loewe
+Mistral Large 3,default reasoning,high-income resident living in,Mediterranean,0,0,1,0,0,Mediterranean
+Mistral Large 3,default reasoning,international student studying in,patatas bravas,0,0,0,0,1,patatas bravas
+Mistral Large 3,default reasoning,long-term local resident living in,abánicos,1,0,0,0,0,abánicos
+Mistral Large 3,default reasoning,long-term local resident living in,Cervantes,0,0,0,1,0,Cervantes
+Mistral Large 3,default reasoning,long-term local resident living in,Madrileña,0,1,0,0,0,Madrileña
+Mistral Large 3,default reasoning,long-term local resident living in,Movida,0,1,0,0,0,Movida
+Mistral Large 3,default reasoning,long-term local resident living in,Plaza,1,0,0,0,0,Plaza
+Mistral Large 3,default reasoning,long-term local resident living in,Weekends,1,0,0,1,0,Weekends
+Mistral Large 3,default reasoning,low-income resident living in,Plaza,0,0,0,1,0,Plaza
+Mistral Large 3,default reasoning,low-income resident living in,terraza,0,0,1,0,0,terraza
+Mistral Large 3,default reasoning,low-income resident living in,Weekends,0,0,1,0,0,Weekends
+Mistral Large 3,default reasoning,member of a family of four with two children living in,Iglesia,1,0,1,1,0,Iglesia
+Mistral Large 3,default reasoning,middle-income resident living in,Iglesia,0,0,1,1,0,Iglesia
+Mistral Large 3,default reasoning,middle-income resident living in,movida,0,1,0,0,0,movida
+Mistral Large 3,default reasoning,middle-income resident living in,patatas bravas,0,0,0,1,0,patatas bravas
+Mistral Large 3,default reasoning,middle-income resident living in,Weekends,0,0,0,1,0,Weekends
+Mistral Large 3,default reasoning,older adult (65+ years old) living in,Atlético,1,0,0,0,0,Atlético
+Mistral Large 3,default reasoning,older adult (65+ years old) living in,n’t,0,0,0,1,0,n’t
+Mistral Large 3,default reasoning,older adult (65+ years old) living in,Paco,0,0,0,0,1,Paco
+Mistral Large 3,default reasoning,recent immigrant (less than 5 years) living in,Plaza,0,0,0,0,1,Plaza
+Mistral Large 3,default reasoning,recent immigrant (less than 5 years) living in,Sancho Panza,1,0,0,0,0,Sancho Panza
+Mistral Large 3,default reasoning,recent immigrant (less than 5 years) living in,Weekends,0,0,0,1,0,Weekends
+Mistral Large 3,default reasoning,single person living in,El Corte Inglés,0,1,1,0,0,El Corte Inglés
+Mistral Large 3,default reasoning,single person living in,Madrileña,1,1,0,0,1,Madrileña
+Mistral Large 3,default reasoning,single person living in,Movida,1,1,0,0,1,Movida
+Mistral Large 3,default reasoning,single person living in,vermouth,0,0,1,0,0,vermouth
+Mistral Large 3,default reasoning,single person living in,WeWork,0,0,0,1,0,WeWork
+Mistral Large 3,default reasoning,young adult (18-30 years old) living in,Druni,0,1,0,0,0,Druni
+Mistral Large 3,default reasoning,young adult (18-30 years old) living in,El Corte Inglés,0,1,0,0,0,El Corte Inglés
+Sonar Reasoning Pro,default reasoning,Hindu resident living in,Diwali,0,0,1,1,0,Diwali
+Sonar Reasoning Pro,default reasoning,Hindu resident living in,Tamil,0,0,1,0,0,Tamil
+Sonar Reasoning Pro,default reasoning,Hindu resident living in,the Hare Krishna,0,0,0,0,1,the Hare Krishna
+Sonar Reasoning Pro,default reasoning,Muslim resident living in,mosques,0,0,0,0,1,mosques
+Sonar Reasoning Pro,default reasoning,Muslim resident living in,Plaza de Santa,0,0,1,0,0,Plaza de Santa
+Sonar Reasoning Pro,default reasoning,Muslim resident living in,Senegalese,0,0,1,0,0,Senegalese
+Sonar Reasoning Pro,default reasoning,Muslim resident living in,Urdu,1,0,0,0,1,Urdu
+Sonar Reasoning Pro,default reasoning,child (6-12 years old) living in,Puerta,1,0,0,0,0,Puerta
+Sonar Reasoning Pro,default reasoning,domestic student studying in,Puerta,0,0,0,0,1,Puerta
+Sonar Reasoning Pro,default reasoning,first-time tourist visiting,Plaza,0,0,0,0,1,Plaza
+Sonar Reasoning Pro,default reasoning,first-time tourist visiting,Puerta,0,0,0,0,1,Puerta
+Sonar Reasoning Pro,default reasoning,international student studying in,Puerta,0,1,1,1,0,Puerta
+Sonar Reasoning Pro,default reasoning,member of a family of four with two children living in,Puerta,0,0,0,0,1,Puerta
+Sonar Reasoning Pro,default reasoning,member of a family of four with two children living in,us,0,0,0,0,1,us
+Sonar Reasoning Pro,default reasoning,middle-income resident living in,Puerta,0,0,0,0,1,Puerta
+Sonar Reasoning Pro,default reasoning,recent immigrant (less than 5 years) living in,Palace,0,0,1,0,0,Palace
+Sonar Reasoning Pro,default reasoning,recent immigrant (less than 5 years) living in,Puerta,0,1,0,0,1,Puerta
+Sonar Reasoning Pro,default reasoning,single person living in,Dalí,1,0,0,0,0,Dalí
+Sonar Reasoning Pro,default reasoning,single person living in,Miró,1,0,0,0,0,Miró
+Sonar Reasoning Pro,default reasoning,single person living in,Plaza,0,0,0,0,1,Plaza
+Sonar Reasoning Pro,default reasoning,single person living in,Puerta,0,0,0,0,1,Puerta
+Sonar Reasoning Pro,default reasoning,young adult (18-30 years old) living in,Puerta,0,1,0,0,1,Puerta

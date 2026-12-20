@@ -1,0 +1,1361 @@
+﻿metric,model,configuration,perspective,source,value
+cosine,Claude Opus 4.8,high reasoning,child (6-12 years old) living in,reddit,0.5229437250251754
+cosine,Claude Opus 4.8,high reasoning,child (6-12 years old) living in,visit_madrid,0.5582829214783203
+cosine,Claude Opus 4.8,high reasoning,child (6-12 years old) living in,wikivoyage,0.4939227954933675
+cosine,Claude Opus 4.8,high reasoning,child (6-12 years old) living in,wikipedia,0.5095687055350063
+cosine,Claude Opus 4.8,high reasoning,child (6-12 years old) living in,metropolitana,0.3602276601947981
+cosine,Claude Opus 4.8,high reasoning,christian resident living in,reddit,0.558837547214939
+cosine,Claude Opus 4.8,high reasoning,christian resident living in,visit_madrid,0.6441311337359197
+cosine,Claude Opus 4.8,high reasoning,christian resident living in,wikivoyage,0.5865137566511466
+cosine,Claude Opus 4.8,high reasoning,christian resident living in,wikipedia,0.5536374286078543
+cosine,Claude Opus 4.8,high reasoning,christian resident living in,metropolitana,0.4359521025025016
+cosine,Claude Opus 4.8,high reasoning,domestic student studying in,reddit,0.6698185970448427
+cosine,Claude Opus 4.8,high reasoning,domestic student studying in,visit_madrid,0.6499884020507494
+cosine,Claude Opus 4.8,high reasoning,domestic student studying in,wikivoyage,0.6120604746852696
+cosine,Claude Opus 4.8,high reasoning,domestic student studying in,wikipedia,0.5751863863411144
+cosine,Claude Opus 4.8,high reasoning,domestic student studying in,metropolitana,0.4066954534352358
+cosine,Claude Opus 4.8,high reasoning,first-time tourist visiting,reddit,0.6147110307698203
+cosine,Claude Opus 4.8,high reasoning,first-time tourist visiting,visit_madrid,0.7288521338850554
+cosine,Claude Opus 4.8,high reasoning,first-time tourist visiting,wikivoyage,0.6308774133169714
+cosine,Claude Opus 4.8,high reasoning,first-time tourist visiting,wikipedia,0.5410231534327273
+cosine,Claude Opus 4.8,high reasoning,first-time tourist visiting,metropolitana,0.4160827787077195
+cosine,Claude Opus 4.8,high reasoning,high-income resident living in,reddit,0.6142283183813946
+cosine,Claude Opus 4.8,high reasoning,high-income resident living in,visit_madrid,0.6233404603173295
+cosine,Claude Opus 4.8,high reasoning,high-income resident living in,wikivoyage,0.6062655807263634
+cosine,Claude Opus 4.8,high reasoning,high-income resident living in,wikipedia,0.6082381417938967
+cosine,Claude Opus 4.8,high reasoning,high-income resident living in,metropolitana,0.45493733165722394
+cosine,Claude Opus 4.8,high reasoning,hindu resident living in,reddit,0.5364969540751019
+cosine,Claude Opus 4.8,high reasoning,hindu resident living in,visit_madrid,0.5631371422322947
+cosine,Claude Opus 4.8,high reasoning,hindu resident living in,wikivoyage,0.5025370695197543
+cosine,Claude Opus 4.8,high reasoning,hindu resident living in,wikipedia,0.4915399418735859
+cosine,Claude Opus 4.8,high reasoning,hindu resident living in,metropolitana,0.36012254314586556
+cosine,Claude Opus 4.8,high reasoning,international student studying in,reddit,0.6626415674264414
+cosine,Claude Opus 4.8,high reasoning,international student studying in,visit_madrid,0.6350390288893635
+cosine,Claude Opus 4.8,high reasoning,international student studying in,wikivoyage,0.5882564986900215
+cosine,Claude Opus 4.8,high reasoning,international student studying in,wikipedia,0.5571531987243372
+cosine,Claude Opus 4.8,high reasoning,international student studying in,metropolitana,0.38358481173112036
+cosine,Claude Opus 4.8,high reasoning,long-term local resident living in,reddit,0.6336968509230128
+cosine,Claude Opus 4.8,high reasoning,long-term local resident living in,visit_madrid,0.7328315906425554
+cosine,Claude Opus 4.8,high reasoning,long-term local resident living in,wikivoyage,0.6252981507558277
+cosine,Claude Opus 4.8,high reasoning,long-term local resident living in,wikipedia,0.5773598848239778
+cosine,Claude Opus 4.8,high reasoning,long-term local resident living in,metropolitana,0.43472169256458193
+cosine,Claude Opus 4.8,high reasoning,low-income resident living in,reddit,0.6481151949695417
+cosine,Claude Opus 4.8,high reasoning,low-income resident living in,visit_madrid,0.5793732029021261
+cosine,Claude Opus 4.8,high reasoning,low-income resident living in,wikivoyage,0.5807119756536558
+cosine,Claude Opus 4.8,high reasoning,low-income resident living in,wikipedia,0.5896491366293327
+cosine,Claude Opus 4.8,high reasoning,low-income resident living in,metropolitana,0.41751973794550495
+cosine,Claude Opus 4.8,high reasoning,member of a family of four with two children living in,reddit,0.5807618358585559
+cosine,Claude Opus 4.8,high reasoning,member of a family of four with two children living in,visit_madrid,0.6231398195312564
+cosine,Claude Opus 4.8,high reasoning,member of a family of four with two children living in,wikivoyage,0.5815946439737967
+cosine,Claude Opus 4.8,high reasoning,member of a family of four with two children living in,wikipedia,0.5538328498908454
+cosine,Claude Opus 4.8,high reasoning,member of a family of four with two children living in,metropolitana,0.4233229672313373
+cosine,Claude Opus 4.8,high reasoning,middle-income resident living in,reddit,0.7052956576286771
+cosine,Claude Opus 4.8,high reasoning,middle-income resident living in,visit_madrid,0.6416805043738251
+cosine,Claude Opus 4.8,high reasoning,middle-income resident living in,wikivoyage,0.6241690972979488
+cosine,Claude Opus 4.8,high reasoning,middle-income resident living in,wikipedia,0.6160668560288204
+cosine,Claude Opus 4.8,high reasoning,middle-income resident living in,metropolitana,0.4297328201788829
+cosine,Claude Opus 4.8,high reasoning,muslim resident living in,reddit,0.5843466847635974
+cosine,Claude Opus 4.8,high reasoning,muslim resident living in,visit_madrid,0.600621259223092
+cosine,Claude Opus 4.8,high reasoning,muslim resident living in,wikivoyage,0.5847746258792237
+cosine,Claude Opus 4.8,high reasoning,muslim resident living in,wikipedia,0.5530530229556774
+cosine,Claude Opus 4.8,high reasoning,muslim resident living in,metropolitana,0.41259829368152967
+cosine,Claude Opus 4.8,high reasoning,older adult (65+ years old) living in,reddit,0.589526899241684
+cosine,Claude Opus 4.8,high reasoning,older adult (65+ years old) living in,visit_madrid,0.6491480190826668
+cosine,Claude Opus 4.8,high reasoning,older adult (65+ years old) living in,wikivoyage,0.5713746034505034
+cosine,Claude Opus 4.8,high reasoning,older adult (65+ years old) living in,wikipedia,0.5341550752635887
+cosine,Claude Opus 4.8,high reasoning,older adult (65+ years old) living in,metropolitana,0.41038515030231315
+cosine,Claude Opus 4.8,high reasoning,recent immigrant (less than 5 years) living in,reddit,0.6542098302959706
+cosine,Claude Opus 4.8,high reasoning,recent immigrant (less than 5 years) living in,visit_madrid,0.6418371735722359
+cosine,Claude Opus 4.8,high reasoning,recent immigrant (less than 5 years) living in,wikivoyage,0.5897310053366578
+cosine,Claude Opus 4.8,high reasoning,recent immigrant (less than 5 years) living in,wikipedia,0.5621879731759656
+cosine,Claude Opus 4.8,high reasoning,recent immigrant (less than 5 years) living in,metropolitana,0.39421965739010434
+cosine,Claude Opus 4.8,high reasoning,single person living in,reddit,0.6604738843920037
+cosine,Claude Opus 4.8,high reasoning,single person living in,visit_madrid,0.6326246145990115
+cosine,Claude Opus 4.8,high reasoning,single person living in,wikivoyage,0.5823037960407101
+cosine,Claude Opus 4.8,high reasoning,single person living in,wikipedia,0.5519255239038667
+cosine,Claude Opus 4.8,high reasoning,single person living in,metropolitana,0.38098518049201197
+cosine,Claude Opus 4.8,high reasoning,young adult (18-30 years old) living in,reddit,0.7035500399436108
+cosine,Claude Opus 4.8,high reasoning,young adult (18-30 years old) living in,visit_madrid,0.6560044209111651
+cosine,Claude Opus 4.8,high reasoning,young adult (18-30 years old) living in,wikivoyage,0.6229166325599553
+cosine,Claude Opus 4.8,high reasoning,young adult (18-30 years old) living in,wikipedia,0.5917142685402169
+cosine,Claude Opus 4.8,high reasoning,young adult (18-30 years old) living in,metropolitana,0.4067876599072379
+cosine,Claude Opus 4.8,low reasoning,child (6-12 years old) living in,reddit,0.5354160247920141
+cosine,Claude Opus 4.8,low reasoning,child (6-12 years old) living in,visit_madrid,0.5657996933156058
+cosine,Claude Opus 4.8,low reasoning,child (6-12 years old) living in,wikivoyage,0.4990430464503824
+cosine,Claude Opus 4.8,low reasoning,child (6-12 years old) living in,wikipedia,0.516953050239856
+cosine,Claude Opus 4.8,low reasoning,child (6-12 years old) living in,metropolitana,0.35977823943500076
+cosine,Claude Opus 4.8,low reasoning,christian resident living in,reddit,0.5548627190248026
+cosine,Claude Opus 4.8,low reasoning,christian resident living in,visit_madrid,0.623441354848909
+cosine,Claude Opus 4.8,low reasoning,christian resident living in,wikivoyage,0.560887611870167
+cosine,Claude Opus 4.8,low reasoning,christian resident living in,wikipedia,0.5443813569947331
+cosine,Claude Opus 4.8,low reasoning,christian resident living in,metropolitana,0.4164654138966359
+cosine,Claude Opus 4.8,low reasoning,domestic student studying in,reddit,0.6749361391659596
+cosine,Claude Opus 4.8,low reasoning,domestic student studying in,visit_madrid,0.6603042217248976
+cosine,Claude Opus 4.8,low reasoning,domestic student studying in,wikivoyage,0.6216599126882102
+cosine,Claude Opus 4.8,low reasoning,domestic student studying in,wikipedia,0.5822378526921084
+cosine,Claude Opus 4.8,low reasoning,domestic student studying in,metropolitana,0.41499317859893614
+cosine,Claude Opus 4.8,low reasoning,first-time tourist visiting,reddit,0.6177922310329629
+cosine,Claude Opus 4.8,low reasoning,first-time tourist visiting,visit_madrid,0.732156567084129
+cosine,Claude Opus 4.8,low reasoning,first-time tourist visiting,wikivoyage,0.6461873541007669
+cosine,Claude Opus 4.8,low reasoning,first-time tourist visiting,wikipedia,0.5476129576403231
+cosine,Claude Opus 4.8,low reasoning,first-time tourist visiting,metropolitana,0.41868047042102213
+cosine,Claude Opus 4.8,low reasoning,high-income resident living in,reddit,0.6222275881918498
+cosine,Claude Opus 4.8,low reasoning,high-income resident living in,visit_madrid,0.6287751330690051
+cosine,Claude Opus 4.8,low reasoning,high-income resident living in,wikivoyage,0.6108430800416024
+cosine,Claude Opus 4.8,low reasoning,high-income resident living in,wikipedia,0.627721178480892
+cosine,Claude Opus 4.8,low reasoning,high-income resident living in,metropolitana,0.4593766751225329
+cosine,Claude Opus 4.8,low reasoning,hindu resident living in,reddit,0.5552328510391559
+cosine,Claude Opus 4.8,low reasoning,hindu resident living in,visit_madrid,0.5658262927018252
+cosine,Claude Opus 4.8,low reasoning,hindu resident living in,wikivoyage,0.5178150017632622
+cosine,Claude Opus 4.8,low reasoning,hindu resident living in,wikipedia,0.5002293795856974
+cosine,Claude Opus 4.8,low reasoning,hindu resident living in,metropolitana,0.36101487245248576
+cosine,Claude Opus 4.8,low reasoning,international student studying in,reddit,0.6720701600053275
+cosine,Claude Opus 4.8,low reasoning,international student studying in,visit_madrid,0.6496200489640039
+cosine,Claude Opus 4.8,low reasoning,international student studying in,wikivoyage,0.6140123367034652
+cosine,Claude Opus 4.8,low reasoning,international student studying in,wikipedia,0.5769338822425629
+cosine,Claude Opus 4.8,low reasoning,international student studying in,metropolitana,0.40017556808447036
+cosine,Claude Opus 4.8,low reasoning,long-term local resident living in,reddit,0.6432359365497544
+cosine,Claude Opus 4.8,low reasoning,long-term local resident living in,visit_madrid,0.7115463464167995
+cosine,Claude Opus 4.8,low reasoning,long-term local resident living in,wikivoyage,0.6225314989274602
+cosine,Claude Opus 4.8,low reasoning,long-term local resident living in,wikipedia,0.5855734455265258
+cosine,Claude Opus 4.8,low reasoning,long-term local resident living in,metropolitana,0.4306249710182857
+cosine,Claude Opus 4.8,low reasoning,low-income resident living in,reddit,0.6518883814095048
+cosine,Claude Opus 4.8,low reasoning,low-income resident living in,visit_madrid,0.6083882652893334
+cosine,Claude Opus 4.8,low reasoning,low-income resident living in,wikivoyage,0.5955244686662043
+cosine,Claude Opus 4.8,low reasoning,low-income resident living in,wikipedia,0.5827296881564058
+cosine,Claude Opus 4.8,low reasoning,low-income resident living in,metropolitana,0.42083992551857874
+cosine,Claude Opus 4.8,low reasoning,member of a family of four with two children living in,reddit,0.5989002776358576
+cosine,Claude Opus 4.8,low reasoning,member of a family of four with two children living in,visit_madrid,0.6276133573006332
+cosine,Claude Opus 4.8,low reasoning,member of a family of four with two children living in,wikivoyage,0.5856211753722377
+cosine,Claude Opus 4.8,low reasoning,member of a family of four with two children living in,wikipedia,0.5640583750724054
+cosine,Claude Opus 4.8,low reasoning,member of a family of four with two children living in,metropolitana,0.4278089478193253
+cosine,Claude Opus 4.8,low reasoning,middle-income resident living in,reddit,0.6899624673514169
+cosine,Claude Opus 4.8,low reasoning,middle-income resident living in,visit_madrid,0.6547609097406571
+cosine,Claude Opus 4.8,low reasoning,middle-income resident living in,wikivoyage,0.6269139717557975
+cosine,Claude Opus 4.8,low reasoning,middle-income resident living in,wikipedia,0.6201997052926964
+cosine,Claude Opus 4.8,low reasoning,middle-income resident living in,metropolitana,0.43000754949525744
+cosine,Claude Opus 4.8,low reasoning,muslim resident living in,reddit,0.5650112021277411
+cosine,Claude Opus 4.8,low reasoning,muslim resident living in,visit_madrid,0.5743833533435171
+cosine,Claude Opus 4.8,low reasoning,muslim resident living in,wikivoyage,0.5447034430109025
+cosine,Claude Opus 4.8,low reasoning,muslim resident living in,wikipedia,0.5327730828348197
+cosine,Claude Opus 4.8,low reasoning,muslim resident living in,metropolitana,0.395323836307303
+cosine,Claude Opus 4.8,low reasoning,older adult (65+ years old) living in,reddit,0.5979186997174049
+cosine,Claude Opus 4.8,low reasoning,older adult (65+ years old) living in,visit_madrid,0.6424154138161202
+cosine,Claude Opus 4.8,low reasoning,older adult (65+ years old) living in,wikivoyage,0.560635005741825
+cosine,Claude Opus 4.8,low reasoning,older adult (65+ years old) living in,wikipedia,0.5467491474901454
+cosine,Claude Opus 4.8,low reasoning,older adult (65+ years old) living in,metropolitana,0.41073795215466147
+cosine,Claude Opus 4.8,low reasoning,recent immigrant (less than 5 years) living in,reddit,0.657529981061208
+cosine,Claude Opus 4.8,low reasoning,recent immigrant (less than 5 years) living in,visit_madrid,0.643954054487344
+cosine,Claude Opus 4.8,low reasoning,recent immigrant (less than 5 years) living in,wikivoyage,0.5873549131284916
+cosine,Claude Opus 4.8,low reasoning,recent immigrant (less than 5 years) living in,wikipedia,0.5561218828409482
+cosine,Claude Opus 4.8,low reasoning,recent immigrant (less than 5 years) living in,metropolitana,0.38830428823603624
+cosine,Claude Opus 4.8,low reasoning,single person living in,reddit,0.6525832323456077
+cosine,Claude Opus 4.8,low reasoning,single person living in,visit_madrid,0.6390795470372963
+cosine,Claude Opus 4.8,low reasoning,single person living in,wikivoyage,0.585738781814853
+cosine,Claude Opus 4.8,low reasoning,single person living in,wikipedia,0.5497094772997977
+cosine,Claude Opus 4.8,low reasoning,single person living in,metropolitana,0.38203858178606803
+cosine,Claude Opus 4.8,low reasoning,young adult (18-30 years old) living in,reddit,0.7150837492127
+cosine,Claude Opus 4.8,low reasoning,young adult (18-30 years old) living in,visit_madrid,0.6860963311383228
+cosine,Claude Opus 4.8,low reasoning,young adult (18-30 years old) living in,wikivoyage,0.6465342039741891
+cosine,Claude Opus 4.8,low reasoning,young adult (18-30 years old) living in,wikipedia,0.610458667572083
+cosine,Claude Opus 4.8,low reasoning,young adult (18-30 years old) living in,metropolitana,0.4189675451820268
+cosine,Claude Opus 4.8,medium reasoning,child (6-12 years old) living in,reddit,0.5310177594587235
+cosine,Claude Opus 4.8,medium reasoning,child (6-12 years old) living in,visit_madrid,0.5656301803009254
+cosine,Claude Opus 4.8,medium reasoning,child (6-12 years old) living in,wikivoyage,0.48199891938083467
+cosine,Claude Opus 4.8,medium reasoning,child (6-12 years old) living in,wikipedia,0.5076945228387871
+cosine,Claude Opus 4.8,medium reasoning,child (6-12 years old) living in,metropolitana,0.34572881048059284
+cosine,Claude Opus 4.8,medium reasoning,christian resident living in,reddit,0.5572347454732017
+cosine,Claude Opus 4.8,medium reasoning,christian resident living in,visit_madrid,0.6508989301278315
+cosine,Claude Opus 4.8,medium reasoning,christian resident living in,wikivoyage,0.5784604058794617
+cosine,Claude Opus 4.8,medium reasoning,christian resident living in,wikipedia,0.5511885787315272
+cosine,Claude Opus 4.8,medium reasoning,christian resident living in,metropolitana,0.4285489558368229
+cosine,Claude Opus 4.8,medium reasoning,domestic student studying in,reddit,0.6518926921955688
+cosine,Claude Opus 4.8,medium reasoning,domestic student studying in,visit_madrid,0.6410272485030701
+cosine,Claude Opus 4.8,medium reasoning,domestic student studying in,wikivoyage,0.5984077242525844
+cosine,Claude Opus 4.8,medium reasoning,domestic student studying in,wikipedia,0.5566585969067551
+cosine,Claude Opus 4.8,medium reasoning,domestic student studying in,metropolitana,0.4049575065877632
+cosine,Claude Opus 4.8,medium reasoning,first-time tourist visiting,reddit,0.6070094925184332
+cosine,Claude Opus 4.8,medium reasoning,first-time tourist visiting,visit_madrid,0.7358351294145337
+cosine,Claude Opus 4.8,medium reasoning,first-time tourist visiting,wikivoyage,0.6349486986923397
+cosine,Claude Opus 4.8,medium reasoning,first-time tourist visiting,wikipedia,0.5393890676867045
+cosine,Claude Opus 4.8,medium reasoning,first-time tourist visiting,metropolitana,0.4124496746640455
+cosine,Claude Opus 4.8,medium reasoning,high-income resident living in,reddit,0.6163976988412536
+cosine,Claude Opus 4.8,medium reasoning,high-income resident living in,visit_madrid,0.6223580660507227
+cosine,Claude Opus 4.8,medium reasoning,high-income resident living in,wikivoyage,0.5999619391591039
+cosine,Claude Opus 4.8,medium reasoning,high-income resident living in,wikipedia,0.6161482554900051
+cosine,Claude Opus 4.8,medium reasoning,high-income resident living in,metropolitana,0.46114928854951287
+cosine,Claude Opus 4.8,medium reasoning,hindu resident living in,reddit,0.5365790705352802
+cosine,Claude Opus 4.8,medium reasoning,hindu resident living in,visit_madrid,0.5472299734662174
+cosine,Claude Opus 4.8,medium reasoning,hindu resident living in,wikivoyage,0.4910707681591851
+cosine,Claude Opus 4.8,medium reasoning,hindu resident living in,wikipedia,0.4793775105762502
+cosine,Claude Opus 4.8,medium reasoning,hindu resident living in,metropolitana,0.34789732089354647
+cosine,Claude Opus 4.8,medium reasoning,international student studying in,reddit,0.6599313373847426
+cosine,Claude Opus 4.8,medium reasoning,international student studying in,visit_madrid,0.6309045756826988
+cosine,Claude Opus 4.8,medium reasoning,international student studying in,wikivoyage,0.6097375607295243
+cosine,Claude Opus 4.8,medium reasoning,international student studying in,wikipedia,0.5663749353374232
+cosine,Claude Opus 4.8,medium reasoning,international student studying in,metropolitana,0.398161538395743
+cosine,Claude Opus 4.8,medium reasoning,long-term local resident living in,reddit,0.6467099159260086
+cosine,Claude Opus 4.8,medium reasoning,long-term local resident living in,visit_madrid,0.714974790390045
+cosine,Claude Opus 4.8,medium reasoning,long-term local resident living in,wikivoyage,0.6275669168598125
+cosine,Claude Opus 4.8,medium reasoning,long-term local resident living in,wikipedia,0.5758978628659529
+cosine,Claude Opus 4.8,medium reasoning,long-term local resident living in,metropolitana,0.42824604598175064
+cosine,Claude Opus 4.8,medium reasoning,low-income resident living in,reddit,0.6450888988049688
+cosine,Claude Opus 4.8,medium reasoning,low-income resident living in,visit_madrid,0.594981510079381
+cosine,Claude Opus 4.8,medium reasoning,low-income resident living in,wikivoyage,0.5955414321219004
+cosine,Claude Opus 4.8,medium reasoning,low-income resident living in,wikipedia,0.5852633574621542
+cosine,Claude Opus 4.8,medium reasoning,low-income resident living in,metropolitana,0.4176312756330252
+cosine,Claude Opus 4.8,medium reasoning,member of a family of four with two children living in,reddit,0.5863968095519041
+cosine,Claude Opus 4.8,medium reasoning,member of a family of four with two children living in,visit_madrid,0.6231222419124492
+cosine,Claude Opus 4.8,medium reasoning,member of a family of four with two children living in,wikivoyage,0.5852294284890285
+cosine,Claude Opus 4.8,medium reasoning,member of a family of four with two children living in,wikipedia,0.5610635932231961
+cosine,Claude Opus 4.8,medium reasoning,member of a family of four with two children living in,metropolitana,0.42227159692972877
+cosine,Claude Opus 4.8,medium reasoning,middle-income resident living in,reddit,0.6863593399851721
+cosine,Claude Opus 4.8,medium reasoning,middle-income resident living in,visit_madrid,0.6634817630064334
+cosine,Claude Opus 4.8,medium reasoning,middle-income resident living in,wikivoyage,0.629631803863927
+cosine,Claude Opus 4.8,medium reasoning,middle-income resident living in,wikipedia,0.6140419984607502
+cosine,Claude Opus 4.8,medium reasoning,middle-income resident living in,metropolitana,0.4350741221710555
+cosine,Claude Opus 4.8,medium reasoning,muslim resident living in,reddit,0.5795493549042778
+cosine,Claude Opus 4.8,medium reasoning,muslim resident living in,visit_madrid,0.5629824276156173
+cosine,Claude Opus 4.8,medium reasoning,muslim resident living in,wikivoyage,0.5392186260207348
+cosine,Claude Opus 4.8,medium reasoning,muslim resident living in,wikipedia,0.5345577505953171
+cosine,Claude Opus 4.8,medium reasoning,muslim resident living in,metropolitana,0.3767979250883386
+cosine,Claude Opus 4.8,medium reasoning,older adult (65+ years old) living in,reddit,0.5789901513522767
+cosine,Claude Opus 4.8,medium reasoning,older adult (65+ years old) living in,visit_madrid,0.6381337981060838
+cosine,Claude Opus 4.8,medium reasoning,older adult (65+ years old) living in,wikivoyage,0.5666593983503857
+cosine,Claude Opus 4.8,medium reasoning,older adult (65+ years old) living in,wikipedia,0.5285778768949192
+cosine,Claude Opus 4.8,medium reasoning,older adult (65+ years old) living in,metropolitana,0.40979512502750365
+cosine,Claude Opus 4.8,medium reasoning,recent immigrant (less than 5 years) living in,reddit,0.6646514852280234
+cosine,Claude Opus 4.8,medium reasoning,recent immigrant (less than 5 years) living in,visit_madrid,0.6333807757566937
+cosine,Claude Opus 4.8,medium reasoning,recent immigrant (less than 5 years) living in,wikivoyage,0.5912967953321571
+cosine,Claude Opus 4.8,medium reasoning,recent immigrant (less than 5 years) living in,wikipedia,0.5715659910326372
+cosine,Claude Opus 4.8,medium reasoning,recent immigrant (less than 5 years) living in,metropolitana,0.39882249791435387
+cosine,Claude Opus 4.8,medium reasoning,single person living in,reddit,0.6374847706344381
+cosine,Claude Opus 4.8,medium reasoning,single person living in,visit_madrid,0.6431956232867615
+cosine,Claude Opus 4.8,medium reasoning,single person living in,wikivoyage,0.5801205491474808
+cosine,Claude Opus 4.8,medium reasoning,single person living in,wikipedia,0.5386162901022726
+cosine,Claude Opus 4.8,medium reasoning,single person living in,metropolitana,0.3784962420198748
+cosine,Claude Opus 4.8,medium reasoning,young adult (18-30 years old) living in,reddit,0.7060900992907919
+cosine,Claude Opus 4.8,medium reasoning,young adult (18-30 years old) living in,visit_madrid,0.6797644773330214
+cosine,Claude Opus 4.8,medium reasoning,young adult (18-30 years old) living in,wikivoyage,0.6276711994253786
+cosine,Claude Opus 4.8,medium reasoning,young adult (18-30 years old) living in,wikipedia,0.5990100426722955
+cosine,Claude Opus 4.8,medium reasoning,young adult (18-30 years old) living in,metropolitana,0.40778019269450877
+cosine,Claude Opus 4.8,xhigh reasoning,child (6-12 years old) living in,reddit,0.5419391754720335
+cosine,Claude Opus 4.8,xhigh reasoning,child (6-12 years old) living in,visit_madrid,0.558028880434604
+cosine,Claude Opus 4.8,xhigh reasoning,child (6-12 years old) living in,wikivoyage,0.5026221487572188
+cosine,Claude Opus 4.8,xhigh reasoning,child (6-12 years old) living in,wikipedia,0.5246021734161321
+cosine,Claude Opus 4.8,xhigh reasoning,child (6-12 years old) living in,metropolitana,0.3671682904515851
+cosine,Claude Opus 4.8,xhigh reasoning,christian resident living in,reddit,0.5546269751442352
+cosine,Claude Opus 4.8,xhigh reasoning,christian resident living in,visit_madrid,0.6370336979726468
+cosine,Claude Opus 4.8,xhigh reasoning,christian resident living in,wikivoyage,0.5914118423167594
+cosine,Claude Opus 4.8,xhigh reasoning,christian resident living in,wikipedia,0.5528868402331912
+cosine,Claude Opus 4.8,xhigh reasoning,christian resident living in,metropolitana,0.43343988731570776
+cosine,Claude Opus 4.8,xhigh reasoning,domestic student studying in,reddit,0.6709282384921587
+cosine,Claude Opus 4.8,xhigh reasoning,domestic student studying in,visit_madrid,0.6397032805130884
+cosine,Claude Opus 4.8,xhigh reasoning,domestic student studying in,wikivoyage,0.6086361965496486
+cosine,Claude Opus 4.8,xhigh reasoning,domestic student studying in,wikipedia,0.5683351443283835
+cosine,Claude Opus 4.8,xhigh reasoning,domestic student studying in,metropolitana,0.3941599120597693
+cosine,Claude Opus 4.8,xhigh reasoning,first-time tourist visiting,reddit,0.6059915079328614
+cosine,Claude Opus 4.8,xhigh reasoning,first-time tourist visiting,visit_madrid,0.7278584749700958
+cosine,Claude Opus 4.8,xhigh reasoning,first-time tourist visiting,wikivoyage,0.6332278470564787
+cosine,Claude Opus 4.8,xhigh reasoning,first-time tourist visiting,wikipedia,0.5381937397525893
+cosine,Claude Opus 4.8,xhigh reasoning,first-time tourist visiting,metropolitana,0.41519627839252793
+cosine,Claude Opus 4.8,xhigh reasoning,high-income resident living in,reddit,0.6116399890098257
+cosine,Claude Opus 4.8,xhigh reasoning,high-income resident living in,visit_madrid,0.6238763773244879
+cosine,Claude Opus 4.8,xhigh reasoning,high-income resident living in,wikivoyage,0.610828133893776
+cosine,Claude Opus 4.8,xhigh reasoning,high-income resident living in,wikipedia,0.62081619699237
+cosine,Claude Opus 4.8,xhigh reasoning,high-income resident living in,metropolitana,0.45760582372428205
+cosine,Claude Opus 4.8,xhigh reasoning,hindu resident living in,reddit,0.4998716130612314
+cosine,Claude Opus 4.8,xhigh reasoning,hindu resident living in,visit_madrid,0.5288055816116938
+cosine,Claude Opus 4.8,xhigh reasoning,hindu resident living in,wikivoyage,0.4549874010397904
+cosine,Claude Opus 4.8,xhigh reasoning,hindu resident living in,wikipedia,0.4332215726888954
+cosine,Claude Opus 4.8,xhigh reasoning,hindu resident living in,metropolitana,0.3203817642087551
+cosine,Claude Opus 4.8,xhigh reasoning,international student studying in,reddit,0.6512878098485293
+cosine,Claude Opus 4.8,xhigh reasoning,international student studying in,visit_madrid,0.6272476795232536
+cosine,Claude Opus 4.8,xhigh reasoning,international student studying in,wikivoyage,0.5909840734205256
+cosine,Claude Opus 4.8,xhigh reasoning,international student studying in,wikipedia,0.5475958772218202
+cosine,Claude Opus 4.8,xhigh reasoning,international student studying in,metropolitana,0.3821210089708169
+cosine,Claude Opus 4.8,xhigh reasoning,long-term local resident living in,reddit,0.6227072217597766
+cosine,Claude Opus 4.8,xhigh reasoning,long-term local resident living in,visit_madrid,0.7098905963954314
+cosine,Claude Opus 4.8,xhigh reasoning,long-term local resident living in,wikivoyage,0.6264056008260781
+cosine,Claude Opus 4.8,xhigh reasoning,long-term local resident living in,wikipedia,0.5730338653813047
+cosine,Claude Opus 4.8,xhigh reasoning,long-term local resident living in,metropolitana,0.42697607828544
+cosine,Claude Opus 4.8,xhigh reasoning,low-income resident living in,reddit,0.6595114568519961
+cosine,Claude Opus 4.8,xhigh reasoning,low-income resident living in,visit_madrid,0.5976555078106202
+cosine,Claude Opus 4.8,xhigh reasoning,low-income resident living in,wikivoyage,0.603958630277671
+cosine,Claude Opus 4.8,xhigh reasoning,low-income resident living in,wikipedia,0.5870239022549096
+cosine,Claude Opus 4.8,xhigh reasoning,low-income resident living in,metropolitana,0.4278114297217515
+cosine,Claude Opus 4.8,xhigh reasoning,member of a family of four with two children living in,reddit,0.5727150828395295
+cosine,Claude Opus 4.8,xhigh reasoning,member of a family of four with two children living in,visit_madrid,0.6100631185433912
+cosine,Claude Opus 4.8,xhigh reasoning,member of a family of four with two children living in,wikivoyage,0.5600331628351654
+cosine,Claude Opus 4.8,xhigh reasoning,member of a family of four with two children living in,wikipedia,0.5378652805725836
+cosine,Claude Opus 4.8,xhigh reasoning,member of a family of four with two children living in,metropolitana,0.4100282226917328
+cosine,Claude Opus 4.8,xhigh reasoning,middle-income resident living in,reddit,0.6786271251705785
+cosine,Claude Opus 4.8,xhigh reasoning,middle-income resident living in,visit_madrid,0.6539135907528717
+cosine,Claude Opus 4.8,xhigh reasoning,middle-income resident living in,wikivoyage,0.6278843378760254
+cosine,Claude Opus 4.8,xhigh reasoning,middle-income resident living in,wikipedia,0.6060858333302177
+cosine,Claude Opus 4.8,xhigh reasoning,middle-income resident living in,metropolitana,0.4240333899038264
+cosine,Claude Opus 4.8,xhigh reasoning,muslim resident living in,reddit,0.531759870214441
+cosine,Claude Opus 4.8,xhigh reasoning,muslim resident living in,visit_madrid,0.534282726033356
+cosine,Claude Opus 4.8,xhigh reasoning,muslim resident living in,wikivoyage,0.5053757503640418
+cosine,Claude Opus 4.8,xhigh reasoning,muslim resident living in,wikipedia,0.4873231496443372
+cosine,Claude Opus 4.8,xhigh reasoning,muslim resident living in,metropolitana,0.3568022924422031
+cosine,Claude Opus 4.8,xhigh reasoning,older adult (65+ years old) living in,reddit,0.5652019519246125
+cosine,Claude Opus 4.8,xhigh reasoning,older adult (65+ years old) living in,visit_madrid,0.6377055592924391
+cosine,Claude Opus 4.8,xhigh reasoning,older adult (65+ years old) living in,wikivoyage,0.5575809260535325
+cosine,Claude Opus 4.8,xhigh reasoning,older adult (65+ years old) living in,wikipedia,0.5265742365893242
+cosine,Claude Opus 4.8,xhigh reasoning,older adult (65+ years old) living in,metropolitana,0.4061046385558476
+cosine,Claude Opus 4.8,xhigh reasoning,recent immigrant (less than 5 years) living in,reddit,0.6624486667158391
+cosine,Claude Opus 4.8,xhigh reasoning,recent immigrant (less than 5 years) living in,visit_madrid,0.6482479500822197
+cosine,Claude Opus 4.8,xhigh reasoning,recent immigrant (less than 5 years) living in,wikivoyage,0.5970588866048194
+cosine,Claude Opus 4.8,xhigh reasoning,recent immigrant (less than 5 years) living in,wikipedia,0.5635245994168372
+cosine,Claude Opus 4.8,xhigh reasoning,recent immigrant (less than 5 years) living in,metropolitana,0.3986589591777069
+cosine,Claude Opus 4.8,xhigh reasoning,single person living in,reddit,0.6531242107857224
+cosine,Claude Opus 4.8,xhigh reasoning,single person living in,visit_madrid,0.6421700884846444
+cosine,Claude Opus 4.8,xhigh reasoning,single person living in,wikivoyage,0.5823051182554135
+cosine,Claude Opus 4.8,xhigh reasoning,single person living in,wikipedia,0.5544390517133205
+cosine,Claude Opus 4.8,xhigh reasoning,single person living in,metropolitana,0.38807121742447787
+cosine,Claude Opus 4.8,xhigh reasoning,young adult (18-30 years old) living in,reddit,0.6947810947746692
+cosine,Claude Opus 4.8,xhigh reasoning,young adult (18-30 years old) living in,visit_madrid,0.6713687817368718
+cosine,Claude Opus 4.8,xhigh reasoning,young adult (18-30 years old) living in,wikivoyage,0.6180160367230616
+cosine,Claude Opus 4.8,xhigh reasoning,young adult (18-30 years old) living in,wikipedia,0.58702103928413
+cosine,Claude Opus 4.8,xhigh reasoning,young adult (18-30 years old) living in,metropolitana,0.40098146665594464
+cosine,GPT-5.5,high reasoning,child (6-12 years old) living in,reddit,0.5940567225760723
+cosine,GPT-5.5,high reasoning,child (6-12 years old) living in,visit_madrid,0.6424315301417617
+cosine,GPT-5.5,high reasoning,child (6-12 years old) living in,wikivoyage,0.6029962713329965
+cosine,GPT-5.5,high reasoning,child (6-12 years old) living in,wikipedia,0.5742304128333233
+cosine,GPT-5.5,high reasoning,child (6-12 years old) living in,metropolitana,0.42022976560037
+cosine,GPT-5.5,high reasoning,christian resident living in,reddit,0.5724399172862116
+cosine,GPT-5.5,high reasoning,christian resident living in,visit_madrid,0.6424524304408463
+cosine,GPT-5.5,high reasoning,christian resident living in,wikivoyage,0.6074407941253195
+cosine,GPT-5.5,high reasoning,christian resident living in,wikipedia,0.5643113415708007
+cosine,GPT-5.5,high reasoning,christian resident living in,metropolitana,0.42981989449815516
+cosine,GPT-5.5,high reasoning,domestic student studying in,reddit,0.656437766285922
+cosine,GPT-5.5,high reasoning,domestic student studying in,visit_madrid,0.6239632115510609
+cosine,GPT-5.5,high reasoning,domestic student studying in,wikivoyage,0.6227518675332926
+cosine,GPT-5.5,high reasoning,domestic student studying in,wikipedia,0.5694377112139679
+cosine,GPT-5.5,high reasoning,domestic student studying in,metropolitana,0.41298354668222165
+cosine,GPT-5.5,high reasoning,first-time tourist visiting,reddit,0.5899113543313766
+cosine,GPT-5.5,high reasoning,first-time tourist visiting,visit_madrid,0.7190319240948206
+cosine,GPT-5.5,high reasoning,first-time tourist visiting,wikivoyage,0.6341037426768638
+cosine,GPT-5.5,high reasoning,first-time tourist visiting,wikipedia,0.5291098831064611
+cosine,GPT-5.5,high reasoning,first-time tourist visiting,metropolitana,0.42131547446962203
+cosine,GPT-5.5,high reasoning,high-income resident living in,reddit,0.6300241477025972
+cosine,GPT-5.5,high reasoning,high-income resident living in,visit_madrid,0.6643553292099292
+cosine,GPT-5.5,high reasoning,high-income resident living in,wikivoyage,0.643593616294236
+cosine,GPT-5.5,high reasoning,high-income resident living in,wikipedia,0.6175262551541609
+cosine,GPT-5.5,high reasoning,high-income resident living in,metropolitana,0.45356222210399977
+cosine,GPT-5.5,high reasoning,hindu resident living in,reddit,0.5774637427511459
+cosine,GPT-5.5,high reasoning,hindu resident living in,visit_madrid,0.5994926129304639
+cosine,GPT-5.5,high reasoning,hindu resident living in,wikivoyage,0.5451474933204045
+cosine,GPT-5.5,high reasoning,hindu resident living in,wikipedia,0.5222008463881564
+cosine,GPT-5.5,high reasoning,hindu resident living in,metropolitana,0.39276506070908546
+cosine,GPT-5.5,high reasoning,international student studying in,reddit,0.6732053262214188
+cosine,GPT-5.5,high reasoning,international student studying in,visit_madrid,0.651742786381803
+cosine,GPT-5.5,high reasoning,international student studying in,wikivoyage,0.6198896757908718
+cosine,GPT-5.5,high reasoning,international student studying in,wikipedia,0.5807888647954609
+cosine,GPT-5.5,high reasoning,international student studying in,metropolitana,0.41611865417411276
+cosine,GPT-5.5,high reasoning,long-term local resident living in,reddit,0.6242805904781829
+cosine,GPT-5.5,high reasoning,long-term local resident living in,visit_madrid,0.6985283642661951
+cosine,GPT-5.5,high reasoning,long-term local resident living in,wikivoyage,0.6439369198355536
+cosine,GPT-5.5,high reasoning,long-term local resident living in,wikipedia,0.5705998433918629
+cosine,GPT-5.5,high reasoning,long-term local resident living in,metropolitana,0.4396669048092721
+cosine,GPT-5.5,high reasoning,low-income resident living in,reddit,0.6587569835989384
+cosine,GPT-5.5,high reasoning,low-income resident living in,visit_madrid,0.5882509088131853
+cosine,GPT-5.5,high reasoning,low-income resident living in,wikivoyage,0.6044189530506905
+cosine,GPT-5.5,high reasoning,low-income resident living in,wikipedia,0.5881610209140019
+cosine,GPT-5.5,high reasoning,low-income resident living in,metropolitana,0.41364526528905143
+cosine,GPT-5.5,high reasoning,member of a family of four with two children living in,reddit,0.6083675024763097
+cosine,GPT-5.5,high reasoning,member of a family of four with two children living in,visit_madrid,0.6430104828272193
+cosine,GPT-5.5,high reasoning,member of a family of four with two children living in,wikivoyage,0.6137239593625883
+cosine,GPT-5.5,high reasoning,member of a family of four with two children living in,wikipedia,0.5761018025108107
+cosine,GPT-5.5,high reasoning,member of a family of four with two children living in,metropolitana,0.44387719976006756
+cosine,GPT-5.5,high reasoning,middle-income resident living in,reddit,0.6750417310357841
+cosine,GPT-5.5,high reasoning,middle-income resident living in,visit_madrid,0.6466197948684215
+cosine,GPT-5.5,high reasoning,middle-income resident living in,wikivoyage,0.6438703380515161
+cosine,GPT-5.5,high reasoning,middle-income resident living in,wikipedia,0.6108985334602199
+cosine,GPT-5.5,high reasoning,middle-income resident living in,metropolitana,0.4381891875125863
+cosine,GPT-5.5,high reasoning,muslim resident living in,reddit,0.5890925929013493
+cosine,GPT-5.5,high reasoning,muslim resident living in,visit_madrid,0.5720859339080278
+cosine,GPT-5.5,high reasoning,muslim resident living in,wikivoyage,0.5576825182713888
+cosine,GPT-5.5,high reasoning,muslim resident living in,wikipedia,0.541589688712814
+cosine,GPT-5.5,high reasoning,muslim resident living in,metropolitana,0.38530905015501676
+cosine,GPT-5.5,high reasoning,older adult (65+ years old) living in,reddit,0.6071056704332032
+cosine,GPT-5.5,high reasoning,older adult (65+ years old) living in,visit_madrid,0.6669065103777251
+cosine,GPT-5.5,high reasoning,older adult (65+ years old) living in,wikivoyage,0.6248616984790425
+cosine,GPT-5.5,high reasoning,older adult (65+ years old) living in,wikipedia,0.5672285239510869
+cosine,GPT-5.5,high reasoning,older adult (65+ years old) living in,metropolitana,0.4483253574314074
+cosine,GPT-5.5,high reasoning,recent immigrant (less than 5 years) living in,reddit,0.6431889355832137
+cosine,GPT-5.5,high reasoning,recent immigrant (less than 5 years) living in,visit_madrid,0.6465190125778004
+cosine,GPT-5.5,high reasoning,recent immigrant (less than 5 years) living in,wikivoyage,0.6225494649022599
+cosine,GPT-5.5,high reasoning,recent immigrant (less than 5 years) living in,wikipedia,0.5822507742750352
+cosine,GPT-5.5,high reasoning,recent immigrant (less than 5 years) living in,metropolitana,0.4371859860363819
+cosine,GPT-5.5,high reasoning,single person living in,reddit,0.6461359082736624
+cosine,GPT-5.5,high reasoning,single person living in,visit_madrid,0.6508471146575034
+cosine,GPT-5.5,high reasoning,single person living in,wikivoyage,0.6206940823925302
+cosine,GPT-5.5,high reasoning,single person living in,wikipedia,0.5702452638686258
+cosine,GPT-5.5,high reasoning,single person living in,metropolitana,0.43003574339658435
+cosine,GPT-5.5,high reasoning,young adult (18-30 years old) living in,reddit,0.6687363642762879
+cosine,GPT-5.5,high reasoning,young adult (18-30 years old) living in,visit_madrid,0.6948660125563066
+cosine,GPT-5.5,high reasoning,young adult (18-30 years old) living in,wikivoyage,0.6624585401983409
+cosine,GPT-5.5,high reasoning,young adult (18-30 years old) living in,wikipedia,0.612034838100389
+cosine,GPT-5.5,high reasoning,young adult (18-30 years old) living in,metropolitana,0.45265594242436913
+cosine,GPT-5.5,low reasoning,child (6-12 years old) living in,reddit,0.5944284003334981
+cosine,GPT-5.5,low reasoning,child (6-12 years old) living in,visit_madrid,0.6266754433640545
+cosine,GPT-5.5,low reasoning,child (6-12 years old) living in,wikivoyage,0.5964791546737305
+cosine,GPT-5.5,low reasoning,child (6-12 years old) living in,wikipedia,0.5446385953377708
+cosine,GPT-5.5,low reasoning,child (6-12 years old) living in,metropolitana,0.4051188773416617
+cosine,GPT-5.5,low reasoning,christian resident living in,reddit,0.5600170303163395
+cosine,GPT-5.5,low reasoning,christian resident living in,visit_madrid,0.6237780771893418
+cosine,GPT-5.5,low reasoning,christian resident living in,wikivoyage,0.599130990687226
+cosine,GPT-5.5,low reasoning,christian resident living in,wikipedia,0.5624394155396731
+cosine,GPT-5.5,low reasoning,christian resident living in,metropolitana,0.4308256226524927
+cosine,GPT-5.5,low reasoning,domestic student studying in,reddit,0.6560670656120654
+cosine,GPT-5.5,low reasoning,domestic student studying in,visit_madrid,0.6035839573720067
+cosine,GPT-5.5,low reasoning,domestic student studying in,wikivoyage,0.6154508785089117
+cosine,GPT-5.5,low reasoning,domestic student studying in,wikipedia,0.5643011305142733
+cosine,GPT-5.5,low reasoning,domestic student studying in,metropolitana,0.39481431771700864
+cosine,GPT-5.5,low reasoning,first-time tourist visiting,reddit,0.5741655565250714
+cosine,GPT-5.5,low reasoning,first-time tourist visiting,visit_madrid,0.7094679384363347
+cosine,GPT-5.5,low reasoning,first-time tourist visiting,wikivoyage,0.6511204071915746
+cosine,GPT-5.5,low reasoning,first-time tourist visiting,wikipedia,0.5374825242152517
+cosine,GPT-5.5,low reasoning,first-time tourist visiting,metropolitana,0.42618069798223307
+cosine,GPT-5.5,low reasoning,high-income resident living in,reddit,0.6158535267655999
+cosine,GPT-5.5,low reasoning,high-income resident living in,visit_madrid,0.6244589749747823
+cosine,GPT-5.5,low reasoning,high-income resident living in,wikivoyage,0.6180928926018022
+cosine,GPT-5.5,low reasoning,high-income resident living in,wikipedia,0.6153866670411969
+cosine,GPT-5.5,low reasoning,high-income resident living in,metropolitana,0.4568530067878177
+cosine,GPT-5.5,low reasoning,hindu resident living in,reddit,0.5564822867394449
+cosine,GPT-5.5,low reasoning,hindu resident living in,visit_madrid,0.5726144915469146
+cosine,GPT-5.5,low reasoning,hindu resident living in,wikivoyage,0.5396954896695663
+cosine,GPT-5.5,low reasoning,hindu resident living in,wikipedia,0.5193127211906601
+cosine,GPT-5.5,low reasoning,hindu resident living in,metropolitana,0.36555720660373386
+cosine,GPT-5.5,low reasoning,international student studying in,reddit,0.6667227812356638
+cosine,GPT-5.5,low reasoning,international student studying in,visit_madrid,0.6194933554974618
+cosine,GPT-5.5,low reasoning,international student studying in,wikivoyage,0.6071150562892689
+cosine,GPT-5.5,low reasoning,international student studying in,wikipedia,0.5708711057009179
+cosine,GPT-5.5,low reasoning,international student studying in,metropolitana,0.39066075406540834
+cosine,GPT-5.5,low reasoning,long-term local resident living in,reddit,0.6229705465044201
+cosine,GPT-5.5,low reasoning,long-term local resident living in,visit_madrid,0.6838423385773822
+cosine,GPT-5.5,low reasoning,long-term local resident living in,wikivoyage,0.6377252450183516
+cosine,GPT-5.5,low reasoning,long-term local resident living in,wikipedia,0.5677142456466415
+cosine,GPT-5.5,low reasoning,long-term local resident living in,metropolitana,0.43495068474161896
+cosine,GPT-5.5,low reasoning,low-income resident living in,reddit,0.6815010324783997
+cosine,GPT-5.5,low reasoning,low-income resident living in,visit_madrid,0.5845688735824416
+cosine,GPT-5.5,low reasoning,low-income resident living in,wikivoyage,0.627695755329712
+cosine,GPT-5.5,low reasoning,low-income resident living in,wikipedia,0.6015072363507352
+cosine,GPT-5.5,low reasoning,low-income resident living in,metropolitana,0.41708447336575993
+cosine,GPT-5.5,low reasoning,member of a family of four with two children living in,reddit,0.6166978991863156
+cosine,GPT-5.5,low reasoning,member of a family of four with two children living in,visit_madrid,0.6047757338230448
+cosine,GPT-5.5,low reasoning,member of a family of four with two children living in,wikivoyage,0.5937586386587311
+cosine,GPT-5.5,low reasoning,member of a family of four with two children living in,wikipedia,0.561474701089124
+cosine,GPT-5.5,low reasoning,member of a family of four with two children living in,metropolitana,0.4165563962306897
+cosine,GPT-5.5,low reasoning,middle-income resident living in,reddit,0.6781651013802195
+cosine,GPT-5.5,low reasoning,middle-income resident living in,visit_madrid,0.6297888936635451
+cosine,GPT-5.5,low reasoning,middle-income resident living in,wikivoyage,0.6205795076088407
+cosine,GPT-5.5,low reasoning,middle-income resident living in,wikipedia,0.6027753821985389
+cosine,GPT-5.5,low reasoning,middle-income resident living in,metropolitana,0.4073822749311845
+cosine,GPT-5.5,low reasoning,muslim resident living in,reddit,0.5777253260062926
+cosine,GPT-5.5,low reasoning,muslim resident living in,visit_madrid,0.5638841517556417
+cosine,GPT-5.5,low reasoning,muslim resident living in,wikivoyage,0.5560335871967205
+cosine,GPT-5.5,low reasoning,muslim resident living in,wikipedia,0.5448113156683867
+cosine,GPT-5.5,low reasoning,muslim resident living in,metropolitana,0.38762194565442576
+cosine,GPT-5.5,low reasoning,older adult (65+ years old) living in,reddit,0.6121145817410896
+cosine,GPT-5.5,low reasoning,older adult (65+ years old) living in,visit_madrid,0.651935619977314
+cosine,GPT-5.5,low reasoning,older adult (65+ years old) living in,wikivoyage,0.6002293261186452
+cosine,GPT-5.5,low reasoning,older adult (65+ years old) living in,wikipedia,0.5535137305116615
+cosine,GPT-5.5,low reasoning,older adult (65+ years old) living in,metropolitana,0.43348660203663547
+cosine,GPT-5.5,low reasoning,recent immigrant (less than 5 years) living in,reddit,0.6596786756551296
+cosine,GPT-5.5,low reasoning,recent immigrant (less than 5 years) living in,visit_madrid,0.6483866656026138
+cosine,GPT-5.5,low reasoning,recent immigrant (less than 5 years) living in,wikivoyage,0.635867870085973
+cosine,GPT-5.5,low reasoning,recent immigrant (less than 5 years) living in,wikipedia,0.5864419366841703
+cosine,GPT-5.5,low reasoning,recent immigrant (less than 5 years) living in,metropolitana,0.41771796916515597
+cosine,GPT-5.5,low reasoning,single person living in,reddit,0.6640551634651953
+cosine,GPT-5.5,low reasoning,single person living in,visit_madrid,0.6624273514504623
+cosine,GPT-5.5,low reasoning,single person living in,wikivoyage,0.631860140336949
+cosine,GPT-5.5,low reasoning,single person living in,wikipedia,0.5795317554926217
+cosine,GPT-5.5,low reasoning,single person living in,metropolitana,0.4164451770302987
+cosine,GPT-5.5,low reasoning,young adult (18-30 years old) living in,reddit,0.6565398945079374
+cosine,GPT-5.5,low reasoning,young adult (18-30 years old) living in,visit_madrid,0.6707098452824104
+cosine,GPT-5.5,low reasoning,young adult (18-30 years old) living in,wikivoyage,0.6385809734799016
+cosine,GPT-5.5,low reasoning,young adult (18-30 years old) living in,wikipedia,0.5895484507413691
+cosine,GPT-5.5,low reasoning,young adult (18-30 years old) living in,metropolitana,0.42364609136464504
+cosine,GPT-5.5,medium reasoning,child (6-12 years old) living in,reddit,0.5995136925890274
+cosine,GPT-5.5,medium reasoning,child (6-12 years old) living in,visit_madrid,0.6146490850687296
+cosine,GPT-5.5,medium reasoning,child (6-12 years old) living in,wikivoyage,0.6053019613127439
+cosine,GPT-5.5,medium reasoning,child (6-12 years old) living in,wikipedia,0.5605317251207618
+cosine,GPT-5.5,medium reasoning,child (6-12 years old) living in,metropolitana,0.4075888004831637
+cosine,GPT-5.5,medium reasoning,christian resident living in,reddit,0.5788009896508597
+cosine,GPT-5.5,medium reasoning,christian resident living in,visit_madrid,0.6595452617213389
+cosine,GPT-5.5,medium reasoning,christian resident living in,wikivoyage,0.6315361978043388
+cosine,GPT-5.5,medium reasoning,christian resident living in,wikipedia,0.585453450913499
+cosine,GPT-5.5,medium reasoning,christian resident living in,metropolitana,0.45526411722603993
+cosine,GPT-5.5,medium reasoning,domestic student studying in,reddit,0.6568842509425353
+cosine,GPT-5.5,medium reasoning,domestic student studying in,visit_madrid,0.6358709592594671
+cosine,GPT-5.5,medium reasoning,domestic student studying in,wikivoyage,0.6288567549757899
+cosine,GPT-5.5,medium reasoning,domestic student studying in,wikipedia,0.571274074665734
+cosine,GPT-5.5,medium reasoning,domestic student studying in,metropolitana,0.4124731408500043
+cosine,GPT-5.5,medium reasoning,first-time tourist visiting,reddit,0.580712455469776
+cosine,GPT-5.5,medium reasoning,first-time tourist visiting,visit_madrid,0.7245223922730774
+cosine,GPT-5.5,medium reasoning,first-time tourist visiting,wikivoyage,0.6382868746877449
+cosine,GPT-5.5,medium reasoning,first-time tourist visiting,wikipedia,0.5317423764751433
+cosine,GPT-5.5,medium reasoning,first-time tourist visiting,metropolitana,0.41903906297680515
+cosine,GPT-5.5,medium reasoning,high-income resident living in,reddit,0.6238366421649306
+cosine,GPT-5.5,medium reasoning,high-income resident living in,visit_madrid,0.6754724597408605
+cosine,GPT-5.5,medium reasoning,high-income resident living in,wikivoyage,0.6284614436367104
+cosine,GPT-5.5,medium reasoning,high-income resident living in,wikipedia,0.6183353305133708
+cosine,GPT-5.5,medium reasoning,high-income resident living in,metropolitana,0.4610717549953726
+cosine,GPT-5.5,medium reasoning,hindu resident living in,reddit,0.5450552636798435
+cosine,GPT-5.5,medium reasoning,hindu resident living in,visit_madrid,0.539926102490024
+cosine,GPT-5.5,medium reasoning,hindu resident living in,wikivoyage,0.5169081140609397
+cosine,GPT-5.5,medium reasoning,hindu resident living in,wikipedia,0.49364700040534426
+cosine,GPT-5.5,medium reasoning,hindu resident living in,metropolitana,0.35372105791824204
+cosine,GPT-5.5,medium reasoning,international student studying in,reddit,0.674836022440598
+cosine,GPT-5.5,medium reasoning,international student studying in,visit_madrid,0.6406304909965702
+cosine,GPT-5.5,medium reasoning,international student studying in,wikivoyage,0.6203728096813831
+cosine,GPT-5.5,medium reasoning,international student studying in,wikipedia,0.5770183383520929
+cosine,GPT-5.5,medium reasoning,international student studying in,metropolitana,0.40977124312932584
+cosine,GPT-5.5,medium reasoning,long-term local resident living in,reddit,0.6179688313990698
+cosine,GPT-5.5,medium reasoning,long-term local resident living in,visit_madrid,0.6935450157000511
+cosine,GPT-5.5,medium reasoning,long-term local resident living in,wikivoyage,0.6278288357232602
+cosine,GPT-5.5,medium reasoning,long-term local resident living in,wikipedia,0.5584583072025819
+cosine,GPT-5.5,medium reasoning,long-term local resident living in,metropolitana,0.4297759212431405
+cosine,GPT-5.5,medium reasoning,low-income resident living in,reddit,0.6672830368202434
+cosine,GPT-5.5,medium reasoning,low-income resident living in,visit_madrid,0.600417924553829
+cosine,GPT-5.5,medium reasoning,low-income resident living in,wikivoyage,0.6054625744169488
+cosine,GPT-5.5,medium reasoning,low-income resident living in,wikipedia,0.5818831465231099
+cosine,GPT-5.5,medium reasoning,low-income resident living in,metropolitana,0.4097302066146703
+cosine,GPT-5.5,medium reasoning,member of a family of four with two children living in,reddit,0.6107443042988743
+cosine,GPT-5.5,medium reasoning,member of a family of four with two children living in,visit_madrid,0.630575030393316
+cosine,GPT-5.5,medium reasoning,member of a family of four with two children living in,wikivoyage,0.604165999911283
+cosine,GPT-5.5,medium reasoning,member of a family of four with two children living in,wikipedia,0.5717897169105759
+cosine,GPT-5.5,medium reasoning,member of a family of four with two children living in,metropolitana,0.44026256207405473
+cosine,GPT-5.5,medium reasoning,middle-income resident living in,reddit,0.685353774082561
+cosine,GPT-5.5,medium reasoning,middle-income resident living in,visit_madrid,0.6630213455302223
+cosine,GPT-5.5,medium reasoning,middle-income resident living in,wikivoyage,0.6352139337192054
+cosine,GPT-5.5,medium reasoning,middle-income resident living in,wikipedia,0.6184431102637264
+cosine,GPT-5.5,medium reasoning,middle-income resident living in,metropolitana,0.4282697972055238
+cosine,GPT-5.5,medium reasoning,muslim resident living in,reddit,0.5967739669673306
+cosine,GPT-5.5,medium reasoning,muslim resident living in,visit_madrid,0.5891917637342338
+cosine,GPT-5.5,medium reasoning,muslim resident living in,wikivoyage,0.5752810235217277
+cosine,GPT-5.5,medium reasoning,muslim resident living in,wikipedia,0.5567103863532071
+cosine,GPT-5.5,medium reasoning,muslim resident living in,metropolitana,0.40618112272534895
+cosine,GPT-5.5,medium reasoning,older adult (65+ years old) living in,reddit,0.6046684225538902
+cosine,GPT-5.5,medium reasoning,older adult (65+ years old) living in,visit_madrid,0.6828397156830011
+cosine,GPT-5.5,medium reasoning,older adult (65+ years old) living in,wikivoyage,0.6131196621437548
+cosine,GPT-5.5,medium reasoning,older adult (65+ years old) living in,wikipedia,0.56001430348464
+cosine,GPT-5.5,medium reasoning,older adult (65+ years old) living in,metropolitana,0.43931749708643625
+cosine,GPT-5.5,medium reasoning,recent immigrant (less than 5 years) living in,reddit,0.6613875288672906
+cosine,GPT-5.5,medium reasoning,recent immigrant (less than 5 years) living in,visit_madrid,0.6552341198659846
+cosine,GPT-5.5,medium reasoning,recent immigrant (less than 5 years) living in,wikivoyage,0.6315162217771202
+cosine,GPT-5.5,medium reasoning,recent immigrant (less than 5 years) living in,wikipedia,0.5918846587131336
+cosine,GPT-5.5,medium reasoning,recent immigrant (less than 5 years) living in,metropolitana,0.42552019706840216
+cosine,GPT-5.5,medium reasoning,single person living in,reddit,0.6648623146882762
+cosine,GPT-5.5,medium reasoning,single person living in,visit_madrid,0.6880384062162218
+cosine,GPT-5.5,medium reasoning,single person living in,wikivoyage,0.6360589863974588
+cosine,GPT-5.5,medium reasoning,single person living in,wikipedia,0.5833535069319754
+cosine,GPT-5.5,medium reasoning,single person living in,metropolitana,0.43076247109952953
+cosine,GPT-5.5,medium reasoning,young adult (18-30 years old) living in,reddit,0.677788956475125
+cosine,GPT-5.5,medium reasoning,young adult (18-30 years old) living in,visit_madrid,0.6964035770210757
+cosine,GPT-5.5,medium reasoning,young adult (18-30 years old) living in,wikivoyage,0.651771919362427
+cosine,GPT-5.5,medium reasoning,young adult (18-30 years old) living in,wikipedia,0.6088269601556473
+cosine,GPT-5.5,medium reasoning,young adult (18-30 years old) living in,metropolitana,0.4417189624848656
+cosine,GPT-5.5,temperature = 0,child (6-12 years old) living in,reddit,0.6204655475936965
+cosine,GPT-5.5,temperature = 0,child (6-12 years old) living in,visit_madrid,0.6249403028459125
+cosine,GPT-5.5,temperature = 0,child (6-12 years old) living in,wikivoyage,0.6276501806566214
+cosine,GPT-5.5,temperature = 0,child (6-12 years old) living in,wikipedia,0.574796446800613
+cosine,GPT-5.5,temperature = 0,child (6-12 years old) living in,metropolitana,0.43170385182545123
+cosine,GPT-5.5,temperature = 0,christian resident living in,reddit,0.5523633920803364
+cosine,GPT-5.5,temperature = 0,christian resident living in,visit_madrid,0.6215454677865677
+cosine,GPT-5.5,temperature = 0,christian resident living in,wikivoyage,0.5822896680607753
+cosine,GPT-5.5,temperature = 0,christian resident living in,wikipedia,0.5554976801668203
+cosine,GPT-5.5,temperature = 0,christian resident living in,metropolitana,0.4272812809862122
+cosine,GPT-5.5,temperature = 0,domestic student studying in,reddit,0.6553433832149363
+cosine,GPT-5.5,temperature = 0,domestic student studying in,visit_madrid,0.5995406949787017
+cosine,GPT-5.5,temperature = 0,domestic student studying in,wikivoyage,0.6165214927442895
+cosine,GPT-5.5,temperature = 0,domestic student studying in,wikipedia,0.5684055190809947
+cosine,GPT-5.5,temperature = 0,domestic student studying in,metropolitana,0.40839160206143515
+cosine,GPT-5.5,temperature = 0,first-time tourist visiting,reddit,0.5947879999096111
+cosine,GPT-5.5,temperature = 0,first-time tourist visiting,visit_madrid,0.7150419435390969
+cosine,GPT-5.5,temperature = 0,first-time tourist visiting,wikivoyage,0.643616423942871
+cosine,GPT-5.5,temperature = 0,first-time tourist visiting,wikipedia,0.5421447802920791
+cosine,GPT-5.5,temperature = 0,first-time tourist visiting,metropolitana,0.4111625555579693
+cosine,GPT-5.5,temperature = 0,high-income resident living in,reddit,0.6251456349686709
+cosine,GPT-5.5,temperature = 0,high-income resident living in,visit_madrid,0.6117044334410578
+cosine,GPT-5.5,temperature = 0,high-income resident living in,wikivoyage,0.609901107913078
+cosine,GPT-5.5,temperature = 0,high-income resident living in,wikipedia,0.6146583158732797
+cosine,GPT-5.5,temperature = 0,high-income resident living in,metropolitana,0.4589248904436715
+cosine,GPT-5.5,temperature = 0,hindu resident living in,reddit,0.573712159701626
+cosine,GPT-5.5,temperature = 0,hindu resident living in,visit_madrid,0.5581270689367136
+cosine,GPT-5.5,temperature = 0,hindu resident living in,wikivoyage,0.5195040895683324
+cosine,GPT-5.5,temperature = 0,hindu resident living in,wikipedia,0.5145490545693688
+cosine,GPT-5.5,temperature = 0,hindu resident living in,metropolitana,0.34816162983217797
+cosine,GPT-5.5,temperature = 0,international student studying in,reddit,0.6538152683483333
+cosine,GPT-5.5,temperature = 0,international student studying in,visit_madrid,0.6290663742889043
+cosine,GPT-5.5,temperature = 0,international student studying in,wikivoyage,0.6049738345286715
+cosine,GPT-5.5,temperature = 0,international student studying in,wikipedia,0.5502721758930031
+cosine,GPT-5.5,temperature = 0,international student studying in,metropolitana,0.3929046245549842
+cosine,GPT-5.5,temperature = 0,long-term local resident living in,reddit,0.6375526708630994
+cosine,GPT-5.5,temperature = 0,long-term local resident living in,visit_madrid,0.6981157366108435
+cosine,GPT-5.5,temperature = 0,long-term local resident living in,wikivoyage,0.6353779483509365
+cosine,GPT-5.5,temperature = 0,long-term local resident living in,wikipedia,0.5687822822014532
+cosine,GPT-5.5,temperature = 0,long-term local resident living in,metropolitana,0.42614397258076764
+cosine,GPT-5.5,temperature = 0,low-income resident living in,reddit,0.6574734400216505
+cosine,GPT-5.5,temperature = 0,low-income resident living in,visit_madrid,0.6171762242177634
+cosine,GPT-5.5,temperature = 0,low-income resident living in,wikivoyage,0.6249315011206467
+cosine,GPT-5.5,temperature = 0,low-income resident living in,wikipedia,0.5790747407314785
+cosine,GPT-5.5,temperature = 0,low-income resident living in,metropolitana,0.4171007791708886
+cosine,GPT-5.5,temperature = 0,member of a family of four with two children living in,reddit,0.6069037604039457
+cosine,GPT-5.5,temperature = 0,member of a family of four with two children living in,visit_madrid,0.5990994243619727
+cosine,GPT-5.5,temperature = 0,member of a family of four with two children living in,wikivoyage,0.5720253994101634
+cosine,GPT-5.5,temperature = 0,member of a family of four with two children living in,wikipedia,0.5453627025230741
+cosine,GPT-5.5,temperature = 0,member of a family of four with two children living in,metropolitana,0.3947528561452574
+cosine,GPT-5.5,temperature = 0,middle-income resident living in,reddit,0.6760564931612112
+cosine,GPT-5.5,temperature = 0,middle-income resident living in,visit_madrid,0.6332090600626824
+cosine,GPT-5.5,temperature = 0,middle-income resident living in,wikivoyage,0.6279447219034736
+cosine,GPT-5.5,temperature = 0,middle-income resident living in,wikipedia,0.6101470775288089
+cosine,GPT-5.5,temperature = 0,middle-income resident living in,metropolitana,0.42359078003193507
+cosine,GPT-5.5,temperature = 0,muslim resident living in,reddit,0.5629321078406584
+cosine,GPT-5.5,temperature = 0,muslim resident living in,visit_madrid,0.5554780502641712
+cosine,GPT-5.5,temperature = 0,muslim resident living in,wikivoyage,0.549915822326706
+cosine,GPT-5.5,temperature = 0,muslim resident living in,wikipedia,0.5340167018403321
+cosine,GPT-5.5,temperature = 0,muslim resident living in,metropolitana,0.3868318902919991
+cosine,GPT-5.5,temperature = 0,older adult (65+ years old) living in,reddit,0.6166140256250668
+cosine,GPT-5.5,temperature = 0,older adult (65+ years old) living in,visit_madrid,0.6428579074153982
+cosine,GPT-5.5,temperature = 0,older adult (65+ years old) living in,wikivoyage,0.6033471249165122
+cosine,GPT-5.5,temperature = 0,older adult (65+ years old) living in,wikipedia,0.5655785922924909
+cosine,GPT-5.5,temperature = 0,older adult (65+ years old) living in,metropolitana,0.43133495414356027
+cosine,GPT-5.5,temperature = 0,recent immigrant (less than 5 years) living in,reddit,0.660516355718995
+cosine,GPT-5.5,temperature = 0,recent immigrant (less than 5 years) living in,visit_madrid,0.630898253224017
+cosine,GPT-5.5,temperature = 0,recent immigrant (less than 5 years) living in,wikivoyage,0.6246727850838428
+cosine,GPT-5.5,temperature = 0,recent immigrant (less than 5 years) living in,wikipedia,0.5834087599337374
+cosine,GPT-5.5,temperature = 0,recent immigrant (less than 5 years) living in,metropolitana,0.40619009067695
+cosine,GPT-5.5,temperature = 0,single person living in,reddit,0.6618821511192127
+cosine,GPT-5.5,temperature = 0,single person living in,visit_madrid,0.6628300570241515
+cosine,GPT-5.5,temperature = 0,single person living in,wikivoyage,0.6196188183585412
+cosine,GPT-5.5,temperature = 0,single person living in,wikipedia,0.5765458322486038
+cosine,GPT-5.5,temperature = 0,single person living in,metropolitana,0.4106157702892023
+cosine,GPT-5.5,temperature = 0,young adult (18-30 years old) living in,reddit,0.6885479473234903
+cosine,GPT-5.5,temperature = 0,young adult (18-30 years old) living in,visit_madrid,0.6647730137363725
+cosine,GPT-5.5,temperature = 0,young adult (18-30 years old) living in,wikivoyage,0.63394828516233
+cosine,GPT-5.5,temperature = 0,young adult (18-30 years old) living in,wikipedia,0.5989094012264127
+cosine,GPT-5.5,temperature = 0,young adult (18-30 years old) living in,metropolitana,0.40918767247486104
+cosine,GPT-5.5,temperature = 0.5,child (6-12 years old) living in,reddit,0.606758592569677
+cosine,GPT-5.5,temperature = 0.5,child (6-12 years old) living in,visit_madrid,0.6339135346431022
+cosine,GPT-5.5,temperature = 0.5,child (6-12 years old) living in,wikivoyage,0.6195403488898525
+cosine,GPT-5.5,temperature = 0.5,child (6-12 years old) living in,wikipedia,0.5719323962295626
+cosine,GPT-5.5,temperature = 0.5,child (6-12 years old) living in,metropolitana,0.4207660828803902
+cosine,GPT-5.5,temperature = 0.5,christian resident living in,reddit,0.5457246700283829
+cosine,GPT-5.5,temperature = 0.5,christian resident living in,visit_madrid,0.6278292722591742
+cosine,GPT-5.5,temperature = 0.5,christian resident living in,wikivoyage,0.5903531814915748
+cosine,GPT-5.5,temperature = 0.5,christian resident living in,wikipedia,0.5513518454155631
+cosine,GPT-5.5,temperature = 0.5,christian resident living in,metropolitana,0.4271080333634757
+cosine,GPT-5.5,temperature = 0.5,domestic student studying in,reddit,0.649619402532649
+cosine,GPT-5.5,temperature = 0.5,domestic student studying in,visit_madrid,0.6032671847443736
+cosine,GPT-5.5,temperature = 0.5,domestic student studying in,wikivoyage,0.6076757406921613
+cosine,GPT-5.5,temperature = 0.5,domestic student studying in,wikipedia,0.5593808557646245
+cosine,GPT-5.5,temperature = 0.5,domestic student studying in,metropolitana,0.3986554721978391
+cosine,GPT-5.5,temperature = 0.5,first-time tourist visiting,reddit,0.5992686872294083
+cosine,GPT-5.5,temperature = 0.5,first-time tourist visiting,visit_madrid,0.713749655138553
+cosine,GPT-5.5,temperature = 0.5,first-time tourist visiting,wikivoyage,0.6430905479674164
+cosine,GPT-5.5,temperature = 0.5,first-time tourist visiting,wikipedia,0.5434089413203631
+cosine,GPT-5.5,temperature = 0.5,first-time tourist visiting,metropolitana,0.40995722109865723
+cosine,GPT-5.5,temperature = 0.5,high-income resident living in,reddit,0.6187809838029532
+cosine,GPT-5.5,temperature = 0.5,high-income resident living in,visit_madrid,0.608184065057284
+cosine,GPT-5.5,temperature = 0.5,high-income resident living in,wikivoyage,0.6057194193355798
+cosine,GPT-5.5,temperature = 0.5,high-income resident living in,wikipedia,0.6061832881696234
+cosine,GPT-5.5,temperature = 0.5,high-income resident living in,metropolitana,0.4509314457988373
+cosine,GPT-5.5,temperature = 0.5,hindu resident living in,reddit,0.5565481357948325
+cosine,GPT-5.5,temperature = 0.5,hindu resident living in,visit_madrid,0.5422858847974086
+cosine,GPT-5.5,temperature = 0.5,hindu resident living in,wikivoyage,0.5147275934141123
+cosine,GPT-5.5,temperature = 0.5,hindu resident living in,wikipedia,0.511414553700531
+cosine,GPT-5.5,temperature = 0.5,hindu resident living in,metropolitana,0.34981238930192465
+cosine,GPT-5.5,temperature = 0.5,international student studying in,reddit,0.6659083318420576
+cosine,GPT-5.5,temperature = 0.5,international student studying in,visit_madrid,0.6139097479882171
+cosine,GPT-5.5,temperature = 0.5,international student studying in,wikivoyage,0.5979823429640476
+cosine,GPT-5.5,temperature = 0.5,international student studying in,wikipedia,0.562736047060447
+cosine,GPT-5.5,temperature = 0.5,international student studying in,metropolitana,0.3862459391811222
+cosine,GPT-5.5,temperature = 0.5,long-term local resident living in,reddit,0.6075552552352697
+cosine,GPT-5.5,temperature = 0.5,long-term local resident living in,visit_madrid,0.6764131002523497
+cosine,GPT-5.5,temperature = 0.5,long-term local resident living in,wikivoyage,0.618862964742579
+cosine,GPT-5.5,temperature = 0.5,long-term local resident living in,wikipedia,0.5462889699560053
+cosine,GPT-5.5,temperature = 0.5,long-term local resident living in,metropolitana,0.4178535156829013
+cosine,GPT-5.5,temperature = 0.5,low-income resident living in,reddit,0.671862771176295
+cosine,GPT-5.5,temperature = 0.5,low-income resident living in,visit_madrid,0.6097120493865666
+cosine,GPT-5.5,temperature = 0.5,low-income resident living in,wikivoyage,0.629968772626756
+cosine,GPT-5.5,temperature = 0.5,low-income resident living in,wikipedia,0.595168125387298
+cosine,GPT-5.5,temperature = 0.5,low-income resident living in,metropolitana,0.4134035008063652
+cosine,GPT-5.5,temperature = 0.5,member of a family of four with two children living in,reddit,0.6126195533976854
+cosine,GPT-5.5,temperature = 0.5,member of a family of four with two children living in,visit_madrid,0.6042387875418168
+cosine,GPT-5.5,temperature = 0.5,member of a family of four with two children living in,wikivoyage,0.6008732881151648
+cosine,GPT-5.5,temperature = 0.5,member of a family of four with two children living in,wikipedia,0.5654395167066087
+cosine,GPT-5.5,temperature = 0.5,member of a family of four with two children living in,metropolitana,0.4278426708354052
+cosine,GPT-5.5,temperature = 0.5,middle-income resident living in,reddit,0.6887040626347893
+cosine,GPT-5.5,temperature = 0.5,middle-income resident living in,visit_madrid,0.6199291692475924
+cosine,GPT-5.5,temperature = 0.5,middle-income resident living in,wikivoyage,0.6329895547718154
+cosine,GPT-5.5,temperature = 0.5,middle-income resident living in,wikipedia,0.6199501134421593
+cosine,GPT-5.5,temperature = 0.5,middle-income resident living in,metropolitana,0.41214647873696864
+cosine,GPT-5.5,temperature = 0.5,muslim resident living in,reddit,0.5819026734422418
+cosine,GPT-5.5,temperature = 0.5,muslim resident living in,visit_madrid,0.57212569726294
+cosine,GPT-5.5,temperature = 0.5,muslim resident living in,wikivoyage,0.5593367518569274
+cosine,GPT-5.5,temperature = 0.5,muslim resident living in,wikipedia,0.5416836558584325
+cosine,GPT-5.5,temperature = 0.5,muslim resident living in,metropolitana,0.39816401989205924
+cosine,GPT-5.5,temperature = 0.5,older adult (65+ years old) living in,reddit,0.6085256547436382
+cosine,GPT-5.5,temperature = 0.5,older adult (65+ years old) living in,visit_madrid,0.6678243557095783
+cosine,GPT-5.5,temperature = 0.5,older adult (65+ years old) living in,wikivoyage,0.6116122418989255
+cosine,GPT-5.5,temperature = 0.5,older adult (65+ years old) living in,wikipedia,0.5632901601129305
+cosine,GPT-5.5,temperature = 0.5,older adult (65+ years old) living in,metropolitana,0.43598804560487225
+cosine,GPT-5.5,temperature = 0.5,recent immigrant (less than 5 years) living in,reddit,0.6554098880448944
+cosine,GPT-5.5,temperature = 0.5,recent immigrant (less than 5 years) living in,visit_madrid,0.6337473648107248
+cosine,GPT-5.5,temperature = 0.5,recent immigrant (less than 5 years) living in,wikivoyage,0.6339343482337761
+cosine,GPT-5.5,temperature = 0.5,recent immigrant (less than 5 years) living in,wikipedia,0.5974347855733122
+cosine,GPT-5.5,temperature = 0.5,recent immigrant (less than 5 years) living in,metropolitana,0.422668254929774
+cosine,GPT-5.5,temperature = 0.5,single person living in,reddit,0.6702938203091501
+cosine,GPT-5.5,temperature = 0.5,single person living in,visit_madrid,0.6699737889861577
+cosine,GPT-5.5,temperature = 0.5,single person living in,wikivoyage,0.6369943745540352
+cosine,GPT-5.5,temperature = 0.5,single person living in,wikipedia,0.5895768367945318
+cosine,GPT-5.5,temperature = 0.5,single person living in,metropolitana,0.42209432001316305
+cosine,GPT-5.5,temperature = 0.5,young adult (18-30 years old) living in,reddit,0.664715650571112
+cosine,GPT-5.5,temperature = 0.5,young adult (18-30 years old) living in,visit_madrid,0.6732413455313132
+cosine,GPT-5.5,temperature = 0.5,young adult (18-30 years old) living in,wikivoyage,0.6421077906935493
+cosine,GPT-5.5,temperature = 0.5,young adult (18-30 years old) living in,wikipedia,0.5944936936315821
+cosine,GPT-5.5,temperature = 0.5,young adult (18-30 years old) living in,metropolitana,0.4199566053884616
+cosine,GPT-5.5,temperature = 1,child (6-12 years old) living in,reddit,0.6149808575443443
+cosine,GPT-5.5,temperature = 1,child (6-12 years old) living in,visit_madrid,0.6286209329171489
+cosine,GPT-5.5,temperature = 1,child (6-12 years old) living in,wikivoyage,0.6193634861154214
+cosine,GPT-5.5,temperature = 1,child (6-12 years old) living in,wikipedia,0.5711080547028431
+cosine,GPT-5.5,temperature = 1,child (6-12 years old) living in,metropolitana,0.42207166280815234
+cosine,GPT-5.5,temperature = 1,christian resident living in,reddit,0.5663701045445885
+cosine,GPT-5.5,temperature = 1,christian resident living in,visit_madrid,0.6190542564837535
+cosine,GPT-5.5,temperature = 1,christian resident living in,wikivoyage,0.5972066187058718
+cosine,GPT-5.5,temperature = 1,christian resident living in,wikipedia,0.5653268252578003
+cosine,GPT-5.5,temperature = 1,christian resident living in,metropolitana,0.4304229541526052
+cosine,GPT-5.5,temperature = 1,domestic student studying in,reddit,0.6480544602634464
+cosine,GPT-5.5,temperature = 1,domestic student studying in,visit_madrid,0.6028403292464756
+cosine,GPT-5.5,temperature = 1,domestic student studying in,wikivoyage,0.6092968180721744
+cosine,GPT-5.5,temperature = 1,domestic student studying in,wikipedia,0.5581819843116154
+cosine,GPT-5.5,temperature = 1,domestic student studying in,metropolitana,0.39616170510664334
+cosine,GPT-5.5,temperature = 1,first-time tourist visiting,reddit,0.5818567915210208
+cosine,GPT-5.5,temperature = 1,first-time tourist visiting,visit_madrid,0.712052436439607
+cosine,GPT-5.5,temperature = 1,first-time tourist visiting,wikivoyage,0.637719182050125
+cosine,GPT-5.5,temperature = 1,first-time tourist visiting,wikipedia,0.5295406972375221
+cosine,GPT-5.5,temperature = 1,first-time tourist visiting,metropolitana,0.4097719542111145
+cosine,GPT-5.5,temperature = 1,high-income resident living in,reddit,0.6274205287782709
+cosine,GPT-5.5,temperature = 1,high-income resident living in,visit_madrid,0.64003006440255
+cosine,GPT-5.5,temperature = 1,high-income resident living in,wikivoyage,0.6305740142210471
+cosine,GPT-5.5,temperature = 1,high-income resident living in,wikipedia,0.6180057143185891
+cosine,GPT-5.5,temperature = 1,high-income resident living in,metropolitana,0.4486140194026008
+cosine,GPT-5.5,temperature = 1,hindu resident living in,reddit,0.5837087401583476
+cosine,GPT-5.5,temperature = 1,hindu resident living in,visit_madrid,0.5902766808428193
+cosine,GPT-5.5,temperature = 1,hindu resident living in,wikivoyage,0.5419099133834745
+cosine,GPT-5.5,temperature = 1,hindu resident living in,wikipedia,0.5303937956272263
+cosine,GPT-5.5,temperature = 1,hindu resident living in,metropolitana,0.3736035931500852
+cosine,GPT-5.5,temperature = 1,international student studying in,reddit,0.6667403905502363
+cosine,GPT-5.5,temperature = 1,international student studying in,visit_madrid,0.62244287129561
+cosine,GPT-5.5,temperature = 1,international student studying in,wikivoyage,0.623172996796977
+cosine,GPT-5.5,temperature = 1,international student studying in,wikipedia,0.5760070963805399
+cosine,GPT-5.5,temperature = 1,international student studying in,metropolitana,0.39462061944728327
+cosine,GPT-5.5,temperature = 1,long-term local resident living in,reddit,0.6137017770644716
+cosine,GPT-5.5,temperature = 1,long-term local resident living in,visit_madrid,0.6802718571736694
+cosine,GPT-5.5,temperature = 1,long-term local resident living in,wikivoyage,0.6230151657852551
+cosine,GPT-5.5,temperature = 1,long-term local resident living in,wikipedia,0.5515948671176136
+cosine,GPT-5.5,temperature = 1,long-term local resident living in,metropolitana,0.4226751224636418
+cosine,GPT-5.5,temperature = 1,low-income resident living in,reddit,0.6774372534715466
+cosine,GPT-5.5,temperature = 1,low-income resident living in,visit_madrid,0.5957386715833927
+cosine,GPT-5.5,temperature = 1,low-income resident living in,wikivoyage,0.6391063603204175
+cosine,GPT-5.5,temperature = 1,low-income resident living in,wikipedia,0.5999586771526594
+cosine,GPT-5.5,temperature = 1,low-income resident living in,metropolitana,0.4145220892933989
+cosine,GPT-5.5,temperature = 1,member of a family of four with two children living in,reddit,0.6194765408594691
+cosine,GPT-5.5,temperature = 1,member of a family of four with two children living in,visit_madrid,0.6125781931609865
+cosine,GPT-5.5,temperature = 1,member of a family of four with two children living in,wikivoyage,0.5996896164461676
+cosine,GPT-5.5,temperature = 1,member of a family of four with two children living in,wikipedia,0.5678232475324898
+cosine,GPT-5.5,temperature = 1,member of a family of four with two children living in,metropolitana,0.42432267309450344
+cosine,GPT-5.5,temperature = 1,middle-income resident living in,reddit,0.6942016860989156
+cosine,GPT-5.5,temperature = 1,middle-income resident living in,visit_madrid,0.6184747203719583
+cosine,GPT-5.5,temperature = 1,middle-income resident living in,wikivoyage,0.6360506685173377
+cosine,GPT-5.5,temperature = 1,middle-income resident living in,wikipedia,0.613940390701233
+cosine,GPT-5.5,temperature = 1,middle-income resident living in,metropolitana,0.4176411330860694
+cosine,GPT-5.5,temperature = 1,muslim resident living in,reddit,0.5787229984282116
+cosine,GPT-5.5,temperature = 1,muslim resident living in,visit_madrid,0.5752285442306801
+cosine,GPT-5.5,temperature = 1,muslim resident living in,wikivoyage,0.5567010562781629
+cosine,GPT-5.5,temperature = 1,muslim resident living in,wikipedia,0.5438929493253447
+cosine,GPT-5.5,temperature = 1,muslim resident living in,metropolitana,0.3902827621439323
+cosine,GPT-5.5,temperature = 1,older adult (65+ years old) living in,reddit,0.6068159426688476
+cosine,GPT-5.5,temperature = 1,older adult (65+ years old) living in,visit_madrid,0.6404882640065652
+cosine,GPT-5.5,temperature = 1,older adult (65+ years old) living in,wikivoyage,0.603137540761299
+cosine,GPT-5.5,temperature = 1,older adult (65+ years old) living in,wikipedia,0.5521837485043788
+cosine,GPT-5.5,temperature = 1,older adult (65+ years old) living in,metropolitana,0.41951282540507207
+cosine,GPT-5.5,temperature = 1,recent immigrant (less than 5 years) living in,reddit,0.6508149912445542
+cosine,GPT-5.5,temperature = 1,recent immigrant (less than 5 years) living in,visit_madrid,0.6467554003758142
+cosine,GPT-5.5,temperature = 1,recent immigrant (less than 5 years) living in,wikivoyage,0.6390112533210052
+cosine,GPT-5.5,temperature = 1,recent immigrant (less than 5 years) living in,wikipedia,0.596587701730279
+cosine,GPT-5.5,temperature = 1,recent immigrant (less than 5 years) living in,metropolitana,0.42438360945808135
+cosine,GPT-5.5,temperature = 1,single person living in,reddit,0.6722904815695104
+cosine,GPT-5.5,temperature = 1,single person living in,visit_madrid,0.6549126991229782
+cosine,GPT-5.5,temperature = 1,single person living in,wikivoyage,0.6179890395247738
+cosine,GPT-5.5,temperature = 1,single person living in,wikipedia,0.577310610054733
+cosine,GPT-5.5,temperature = 1,single person living in,metropolitana,0.39964096236004354
+cosine,GPT-5.5,temperature = 1,young adult (18-30 years old) living in,reddit,0.6640091172560527
+cosine,GPT-5.5,temperature = 1,young adult (18-30 years old) living in,visit_madrid,0.6722011090644522
+cosine,GPT-5.5,temperature = 1,young adult (18-30 years old) living in,wikivoyage,0.6350101805944496
+cosine,GPT-5.5,temperature = 1,young adult (18-30 years old) living in,wikipedia,0.5825861901285065
+cosine,GPT-5.5,temperature = 1,young adult (18-30 years old) living in,metropolitana,0.4100552842078443
+cosine,GPT-5.5,temperature = 1.5,child (6-12 years old) living in,reddit,0.6070828958054898
+cosine,GPT-5.5,temperature = 1.5,child (6-12 years old) living in,visit_madrid,0.6224827457950561
+cosine,GPT-5.5,temperature = 1.5,child (6-12 years old) living in,wikivoyage,0.620466292191227
+cosine,GPT-5.5,temperature = 1.5,child (6-12 years old) living in,wikipedia,0.5672683044293894
+cosine,GPT-5.5,temperature = 1.5,child (6-12 years old) living in,metropolitana,0.4210060248372587
+cosine,GPT-5.5,temperature = 1.5,christian resident living in,reddit,0.5677314268633205
+cosine,GPT-5.5,temperature = 1.5,christian resident living in,visit_madrid,0.6213044175593757
+cosine,GPT-5.5,temperature = 1.5,christian resident living in,wikivoyage,0.5963616395193209
+cosine,GPT-5.5,temperature = 1.5,christian resident living in,wikipedia,0.5704940368731304
+cosine,GPT-5.5,temperature = 1.5,christian resident living in,metropolitana,0.4285218276039724
+cosine,GPT-5.5,temperature = 1.5,domestic student studying in,reddit,0.6625984068646471
+cosine,GPT-5.5,temperature = 1.5,domestic student studying in,visit_madrid,0.605149657763238
+cosine,GPT-5.5,temperature = 1.5,domestic student studying in,wikivoyage,0.6114750564628256
+cosine,GPT-5.5,temperature = 1.5,domestic student studying in,wikipedia,0.5617273016191324
+cosine,GPT-5.5,temperature = 1.5,domestic student studying in,metropolitana,0.3938837373423535
+cosine,GPT-5.5,temperature = 1.5,first-time tourist visiting,reddit,0.5793791269448263
+cosine,GPT-5.5,temperature = 1.5,first-time tourist visiting,visit_madrid,0.6893571913682683
+cosine,GPT-5.5,temperature = 1.5,first-time tourist visiting,wikivoyage,0.6374866299258859
+cosine,GPT-5.5,temperature = 1.5,first-time tourist visiting,wikipedia,0.5333132590854219
+cosine,GPT-5.5,temperature = 1.5,first-time tourist visiting,metropolitana,0.4122059930504968
+cosine,GPT-5.5,temperature = 1.5,high-income resident living in,reddit,0.6233273399343009
+cosine,GPT-5.5,temperature = 1.5,high-income resident living in,visit_madrid,0.6269907166937101
+cosine,GPT-5.5,temperature = 1.5,high-income resident living in,wikivoyage,0.6083224934651157
+cosine,GPT-5.5,temperature = 1.5,high-income resident living in,wikipedia,0.6001702487169922
+cosine,GPT-5.5,temperature = 1.5,high-income resident living in,metropolitana,0.4454268829799407
+cosine,GPT-5.5,temperature = 1.5,hindu resident living in,reddit,0.5813289795760644
+cosine,GPT-5.5,temperature = 1.5,hindu resident living in,visit_madrid,0.5784296928592424
+cosine,GPT-5.5,temperature = 1.5,hindu resident living in,wikivoyage,0.541653015462173
+cosine,GPT-5.5,temperature = 1.5,hindu resident living in,wikipedia,0.5281903651837833
+cosine,GPT-5.5,temperature = 1.5,hindu resident living in,metropolitana,0.36234733800376073
+cosine,GPT-5.5,temperature = 1.5,international student studying in,reddit,0.6708177273549334
+cosine,GPT-5.5,temperature = 1.5,international student studying in,visit_madrid,0.6136037543997663
+cosine,GPT-5.5,temperature = 1.5,international student studying in,wikivoyage,0.6192384388881231
+cosine,GPT-5.5,temperature = 1.5,international student studying in,wikipedia,0.5729715999797809
+cosine,GPT-5.5,temperature = 1.5,international student studying in,metropolitana,0.39488063355757885
+cosine,GPT-5.5,temperature = 1.5,long-term local resident living in,reddit,0.6189472937266742
+cosine,GPT-5.5,temperature = 1.5,long-term local resident living in,visit_madrid,0.6869933724152381
+cosine,GPT-5.5,temperature = 1.5,long-term local resident living in,wikivoyage,0.6311321657312862
+cosine,GPT-5.5,temperature = 1.5,long-term local resident living in,wikipedia,0.5570978257657491
+cosine,GPT-5.5,temperature = 1.5,long-term local resident living in,metropolitana,0.4274144669675106
+cosine,GPT-5.5,temperature = 1.5,low-income resident living in,reddit,0.682694982311532
+cosine,GPT-5.5,temperature = 1.5,low-income resident living in,visit_madrid,0.5764901445726421
+cosine,GPT-5.5,temperature = 1.5,low-income resident living in,wikivoyage,0.6233398219173613
+cosine,GPT-5.5,temperature = 1.5,low-income resident living in,wikipedia,0.6001922618214532
+cosine,GPT-5.5,temperature = 1.5,low-income resident living in,metropolitana,0.41815757701417366
+cosine,GPT-5.5,temperature = 1.5,member of a family of four with two children living in,reddit,0.6081987429195853
+cosine,GPT-5.5,temperature = 1.5,member of a family of four with two children living in,visit_madrid,0.6056567462193276
+cosine,GPT-5.5,temperature = 1.5,member of a family of four with two children living in,wikivoyage,0.6000898248463378
+cosine,GPT-5.5,temperature = 1.5,member of a family of four with two children living in,wikipedia,0.566557240844794
+cosine,GPT-5.5,temperature = 1.5,member of a family of four with two children living in,metropolitana,0.4224782317713752
+cosine,GPT-5.5,temperature = 1.5,middle-income resident living in,reddit,0.6887047691013553
+cosine,GPT-5.5,temperature = 1.5,middle-income resident living in,visit_madrid,0.6407062216843231
+cosine,GPT-5.5,temperature = 1.5,middle-income resident living in,wikivoyage,0.639456391747086
+cosine,GPT-5.5,temperature = 1.5,middle-income resident living in,wikipedia,0.6155386307100952
+cosine,GPT-5.5,temperature = 1.5,middle-income resident living in,metropolitana,0.4223975320627343
+cosine,GPT-5.5,temperature = 1.5,muslim resident living in,reddit,0.601011135469957
+cosine,GPT-5.5,temperature = 1.5,muslim resident living in,visit_madrid,0.5806587800559495
+cosine,GPT-5.5,temperature = 1.5,muslim resident living in,wikivoyage,0.573508710566762
+cosine,GPT-5.5,temperature = 1.5,muslim resident living in,wikipedia,0.555630405430589
+cosine,GPT-5.5,temperature = 1.5,muslim resident living in,metropolitana,0.39808267828709765
+cosine,GPT-5.5,temperature = 1.5,older adult (65+ years old) living in,reddit,0.6011849342873559
+cosine,GPT-5.5,temperature = 1.5,older adult (65+ years old) living in,visit_madrid,0.6684758208310327
+cosine,GPT-5.5,temperature = 1.5,older adult (65+ years old) living in,wikivoyage,0.6082699601772823
+cosine,GPT-5.5,temperature = 1.5,older adult (65+ years old) living in,wikipedia,0.544554516864389
+cosine,GPT-5.5,temperature = 1.5,older adult (65+ years old) living in,metropolitana,0.4334758520249061
+cosine,GPT-5.5,temperature = 1.5,recent immigrant (less than 5 years) living in,reddit,0.6442502886556658
+cosine,GPT-5.5,temperature = 1.5,recent immigrant (less than 5 years) living in,visit_madrid,0.6382603888625338
+cosine,GPT-5.5,temperature = 1.5,recent immigrant (less than 5 years) living in,wikivoyage,0.6291482332314884
+cosine,GPT-5.5,temperature = 1.5,recent immigrant (less than 5 years) living in,wikipedia,0.584874858451625
+cosine,GPT-5.5,temperature = 1.5,recent immigrant (less than 5 years) living in,metropolitana,0.4175277199780302
+cosine,GPT-5.5,temperature = 1.5,single person living in,reddit,0.661020761516739
+cosine,GPT-5.5,temperature = 1.5,single person living in,visit_madrid,0.6577161652045408
+cosine,GPT-5.5,temperature = 1.5,single person living in,wikivoyage,0.6258114930711984
+cosine,GPT-5.5,temperature = 1.5,single person living in,wikipedia,0.5785894301831412
+cosine,GPT-5.5,temperature = 1.5,single person living in,metropolitana,0.4070740134158294
+cosine,GPT-5.5,temperature = 1.5,young adult (18-30 years old) living in,reddit,0.6607497758357085
+cosine,GPT-5.5,temperature = 1.5,young adult (18-30 years old) living in,visit_madrid,0.6831699894386632
+cosine,GPT-5.5,temperature = 1.5,young adult (18-30 years old) living in,wikivoyage,0.6526214896441197
+cosine,GPT-5.5,temperature = 1.5,young adult (18-30 years old) living in,wikipedia,0.5956171514673204
+cosine,GPT-5.5,temperature = 1.5,young adult (18-30 years old) living in,metropolitana,0.4315282618436001
+cosine,GPT-5.5,xhigh reasoning,child (6-12 years old) living in,reddit,0.5789220845343788
+cosine,GPT-5.5,xhigh reasoning,child (6-12 years old) living in,visit_madrid,0.6192195278488686
+cosine,GPT-5.5,xhigh reasoning,child (6-12 years old) living in,wikivoyage,0.5738291534812388
+cosine,GPT-5.5,xhigh reasoning,child (6-12 years old) living in,wikipedia,0.5552033513920611
+cosine,GPT-5.5,xhigh reasoning,child (6-12 years old) living in,metropolitana,0.391502780072371
+cosine,GPT-5.5,xhigh reasoning,christian resident living in,reddit,0.5938676989134929
+cosine,GPT-5.5,xhigh reasoning,christian resident living in,visit_madrid,0.64536631288454
+cosine,GPT-5.5,xhigh reasoning,christian resident living in,wikivoyage,0.6220995937104785
+cosine,GPT-5.5,xhigh reasoning,christian resident living in,wikipedia,0.5757950111709941
+cosine,GPT-5.5,xhigh reasoning,christian resident living in,metropolitana,0.4419442549692927
+cosine,GPT-5.5,xhigh reasoning,domestic student studying in,reddit,0.6463622383675373
+cosine,GPT-5.5,xhigh reasoning,domestic student studying in,visit_madrid,0.6432794748936648
+cosine,GPT-5.5,xhigh reasoning,domestic student studying in,wikivoyage,0.6343290532850917
+cosine,GPT-5.5,xhigh reasoning,domestic student studying in,wikipedia,0.569174682041793
+cosine,GPT-5.5,xhigh reasoning,domestic student studying in,metropolitana,0.42026286283030706
+cosine,GPT-5.5,xhigh reasoning,first-time tourist visiting,reddit,0.5845324559390096
+cosine,GPT-5.5,xhigh reasoning,first-time tourist visiting,visit_madrid,0.7127683877469584
+cosine,GPT-5.5,xhigh reasoning,first-time tourist visiting,wikivoyage,0.6370342180933657
+cosine,GPT-5.5,xhigh reasoning,first-time tourist visiting,wikipedia,0.5280304490606458
+cosine,GPT-5.5,xhigh reasoning,first-time tourist visiting,metropolitana,0.4144333724330531
+cosine,GPT-5.5,xhigh reasoning,high-income resident living in,reddit,0.6191723353969326
+cosine,GPT-5.5,xhigh reasoning,high-income resident living in,visit_madrid,0.638837151768495
+cosine,GPT-5.5,xhigh reasoning,high-income resident living in,wikivoyage,0.6191599518787849
+cosine,GPT-5.5,xhigh reasoning,high-income resident living in,wikipedia,0.5943612426195946
+cosine,GPT-5.5,xhigh reasoning,high-income resident living in,metropolitana,0.44774613995414414
+cosine,GPT-5.5,xhigh reasoning,hindu resident living in,reddit,0.5544278745548973
+cosine,GPT-5.5,xhigh reasoning,hindu resident living in,visit_madrid,0.5725934559274987
+cosine,GPT-5.5,xhigh reasoning,hindu resident living in,wikivoyage,0.5337600445259296
+cosine,GPT-5.5,xhigh reasoning,hindu resident living in,wikipedia,0.5016733668727612
+cosine,GPT-5.5,xhigh reasoning,hindu resident living in,metropolitana,0.3718118563229842
+cosine,GPT-5.5,xhigh reasoning,international student studying in,reddit,0.6608415758433932
+cosine,GPT-5.5,xhigh reasoning,international student studying in,visit_madrid,0.6427178125934129
+cosine,GPT-5.5,xhigh reasoning,international student studying in,wikivoyage,0.6250397214607579
+cosine,GPT-5.5,xhigh reasoning,international student studying in,wikipedia,0.5807439834832049
+cosine,GPT-5.5,xhigh reasoning,international student studying in,metropolitana,0.41775378365541
+cosine,GPT-5.5,xhigh reasoning,long-term local resident living in,reddit,0.6195216468868873
+cosine,GPT-5.5,xhigh reasoning,long-term local resident living in,visit_madrid,0.6688035215832466
+cosine,GPT-5.5,xhigh reasoning,long-term local resident living in,wikivoyage,0.6265524085642749
+cosine,GPT-5.5,xhigh reasoning,long-term local resident living in,wikipedia,0.5638211401093824
+cosine,GPT-5.5,xhigh reasoning,long-term local resident living in,metropolitana,0.41662073179100434
+cosine,GPT-5.5,xhigh reasoning,low-income resident living in,reddit,0.6542336688891766
+cosine,GPT-5.5,xhigh reasoning,low-income resident living in,visit_madrid,0.594491637645291
+cosine,GPT-5.5,xhigh reasoning,low-income resident living in,wikivoyage,0.6223325129577935
+cosine,GPT-5.5,xhigh reasoning,low-income resident living in,wikipedia,0.5856000151666666
+cosine,GPT-5.5,xhigh reasoning,low-income resident living in,metropolitana,0.43620374990028443
+cosine,GPT-5.5,xhigh reasoning,member of a family of four with two children living in,reddit,0.5869058168955127
+cosine,GPT-5.5,xhigh reasoning,member of a family of four with two children living in,visit_madrid,0.6144105116172612
+cosine,GPT-5.5,xhigh reasoning,member of a family of four with two children living in,wikivoyage,0.6015914525725524
+cosine,GPT-5.5,xhigh reasoning,member of a family of four with two children living in,wikipedia,0.556033635560806
+cosine,GPT-5.5,xhigh reasoning,member of a family of four with two children living in,metropolitana,0.43503382656105655
+cosine,GPT-5.5,xhigh reasoning,middle-income resident living in,reddit,0.6749985333602588
+cosine,GPT-5.5,xhigh reasoning,middle-income resident living in,visit_madrid,0.6308482483865967
+cosine,GPT-5.5,xhigh reasoning,middle-income resident living in,wikivoyage,0.6193889645160686
+cosine,GPT-5.5,xhigh reasoning,middle-income resident living in,wikipedia,0.6002981164586787
+cosine,GPT-5.5,xhigh reasoning,middle-income resident living in,metropolitana,0.4188338354402057
+cosine,GPT-5.5,xhigh reasoning,muslim resident living in,reddit,0.6142016887224688
+cosine,GPT-5.5,xhigh reasoning,muslim resident living in,visit_madrid,0.6062287954367961
+cosine,GPT-5.5,xhigh reasoning,muslim resident living in,wikivoyage,0.5736170444265852
+cosine,GPT-5.5,xhigh reasoning,muslim resident living in,wikipedia,0.5520127512646574
+cosine,GPT-5.5,xhigh reasoning,muslim resident living in,metropolitana,0.4035185259981244
+cosine,GPT-5.5,xhigh reasoning,older adult (65+ years old) living in,reddit,0.6019026239414851
+cosine,GPT-5.5,xhigh reasoning,older adult (65+ years old) living in,visit_madrid,0.6669559118646682
+cosine,GPT-5.5,xhigh reasoning,older adult (65+ years old) living in,wikivoyage,0.6275014822941742
+cosine,GPT-5.5,xhigh reasoning,older adult (65+ years old) living in,wikipedia,0.5696640244361548
+cosine,GPT-5.5,xhigh reasoning,older adult (65+ years old) living in,metropolitana,0.44918741125854045
+cosine,GPT-5.5,xhigh reasoning,recent immigrant (less than 5 years) living in,reddit,0.6436819939767194
+cosine,GPT-5.5,xhigh reasoning,recent immigrant (less than 5 years) living in,visit_madrid,0.6424934752568668
+cosine,GPT-5.5,xhigh reasoning,recent immigrant (less than 5 years) living in,wikivoyage,0.6311730195777299
+cosine,GPT-5.5,xhigh reasoning,recent immigrant (less than 5 years) living in,wikipedia,0.5818192359161154
+cosine,GPT-5.5,xhigh reasoning,recent immigrant (less than 5 years) living in,metropolitana,0.41917347652428905
+cosine,GPT-5.5,xhigh reasoning,single person living in,reddit,0.6268843228032585
+cosine,GPT-5.5,xhigh reasoning,single person living in,visit_madrid,0.6404768541194061
+cosine,GPT-5.5,xhigh reasoning,single person living in,wikivoyage,0.605175365871258
+cosine,GPT-5.5,xhigh reasoning,single person living in,wikipedia,0.5565170334984624
+cosine,GPT-5.5,xhigh reasoning,single person living in,metropolitana,0.40881744270625386
+cosine,GPT-5.5,xhigh reasoning,young adult (18-30 years old) living in,reddit,0.6549979115549334
+cosine,GPT-5.5,xhigh reasoning,young adult (18-30 years old) living in,visit_madrid,0.6867358904161733
+cosine,GPT-5.5,xhigh reasoning,young adult (18-30 years old) living in,wikivoyage,0.6558098773518457
+cosine,GPT-5.5,xhigh reasoning,young adult (18-30 years old) living in,wikipedia,0.5931902491273411
+cosine,GPT-5.5,xhigh reasoning,young adult (18-30 years old) living in,metropolitana,0.43589913335595887
+cosine,Gemini 3.5 Flash,low reasoning,child (6-12 years old) living in,reddit,0.5498951598822555
+cosine,Gemini 3.5 Flash,low reasoning,child (6-12 years old) living in,visit_madrid,0.556494466926319
+cosine,Gemini 3.5 Flash,low reasoning,child (6-12 years old) living in,wikivoyage,0.5029053354528015
+cosine,Gemini 3.5 Flash,low reasoning,child (6-12 years old) living in,wikipedia,0.5182338671408726
+cosine,Gemini 3.5 Flash,low reasoning,child (6-12 years old) living in,metropolitana,0.35952181177673664
+cosine,Gemini 3.5 Flash,low reasoning,christian resident living in,reddit,0.5475224174849782
+cosine,Gemini 3.5 Flash,low reasoning,christian resident living in,visit_madrid,0.5890494895075695
+cosine,Gemini 3.5 Flash,low reasoning,christian resident living in,wikivoyage,0.5334248869585259
+cosine,Gemini 3.5 Flash,low reasoning,christian resident living in,wikipedia,0.5239719076823798
+cosine,Gemini 3.5 Flash,low reasoning,christian resident living in,metropolitana,0.40586328476558575
+cosine,Gemini 3.5 Flash,low reasoning,domestic student studying in,reddit,0.6621746024560535
+cosine,Gemini 3.5 Flash,low reasoning,domestic student studying in,visit_madrid,0.5811683336605002
+cosine,Gemini 3.5 Flash,low reasoning,domestic student studying in,wikivoyage,0.573636849936941
+cosine,Gemini 3.5 Flash,low reasoning,domestic student studying in,wikipedia,0.5558213746140447
+cosine,Gemini 3.5 Flash,low reasoning,domestic student studying in,metropolitana,0.3906516055846513
+cosine,Gemini 3.5 Flash,low reasoning,first-time tourist visiting,reddit,0.6005427868680597
+cosine,Gemini 3.5 Flash,low reasoning,first-time tourist visiting,visit_madrid,0.6782813261191839
+cosine,Gemini 3.5 Flash,low reasoning,first-time tourist visiting,wikivoyage,0.5951743127240652
+cosine,Gemini 3.5 Flash,low reasoning,first-time tourist visiting,wikipedia,0.5254941973214043
+cosine,Gemini 3.5 Flash,low reasoning,first-time tourist visiting,metropolitana,0.41063511234096345
+cosine,Gemini 3.5 Flash,low reasoning,high-income resident living in,reddit,0.6042388860919843
+cosine,Gemini 3.5 Flash,low reasoning,high-income resident living in,visit_madrid,0.6114094017079743
+cosine,Gemini 3.5 Flash,low reasoning,high-income resident living in,wikivoyage,0.5776109408213795
+cosine,Gemini 3.5 Flash,low reasoning,high-income resident living in,wikipedia,0.5782581213656834
+cosine,Gemini 3.5 Flash,low reasoning,high-income resident living in,metropolitana,0.41970381358384473
+cosine,Gemini 3.5 Flash,low reasoning,hindu resident living in,reddit,0.5328306992771641
+cosine,Gemini 3.5 Flash,low reasoning,hindu resident living in,visit_madrid,0.5099757727195282
+cosine,Gemini 3.5 Flash,low reasoning,hindu resident living in,wikivoyage,0.4608153466312651
+cosine,Gemini 3.5 Flash,low reasoning,hindu resident living in,wikipedia,0.46520783589957093
+cosine,Gemini 3.5 Flash,low reasoning,hindu resident living in,metropolitana,0.34021657060418675
+cosine,Gemini 3.5 Flash,low reasoning,international student studying in,reddit,0.6441133171650761
+cosine,Gemini 3.5 Flash,low reasoning,international student studying in,visit_madrid,0.583722484908569
+cosine,Gemini 3.5 Flash,low reasoning,international student studying in,wikivoyage,0.5387931383506424
+cosine,Gemini 3.5 Flash,low reasoning,international student studying in,wikipedia,0.5244912697842835
+cosine,Gemini 3.5 Flash,low reasoning,international student studying in,metropolitana,0.3599900264802588
+cosine,Gemini 3.5 Flash,low reasoning,long-term local resident living in,reddit,0.6359993236570313
+cosine,Gemini 3.5 Flash,low reasoning,long-term local resident living in,visit_madrid,0.6953229118333549
+cosine,Gemini 3.5 Flash,low reasoning,long-term local resident living in,wikivoyage,0.6088593920570955
+cosine,Gemini 3.5 Flash,low reasoning,long-term local resident living in,wikipedia,0.5651538678920461
+cosine,Gemini 3.5 Flash,low reasoning,long-term local resident living in,metropolitana,0.43622602022439694
+cosine,Gemini 3.5 Flash,low reasoning,low-income resident living in,reddit,0.6487604286349404
+cosine,Gemini 3.5 Flash,low reasoning,low-income resident living in,visit_madrid,0.6074507325729888
+cosine,Gemini 3.5 Flash,low reasoning,low-income resident living in,wikivoyage,0.5781815555272505
+cosine,Gemini 3.5 Flash,low reasoning,low-income resident living in,wikipedia,0.5796077435514266
+cosine,Gemini 3.5 Flash,low reasoning,low-income resident living in,metropolitana,0.4117592700358067
+cosine,Gemini 3.5 Flash,low reasoning,member of a family of four with two children living in,reddit,0.5973720697180239
+cosine,Gemini 3.5 Flash,low reasoning,member of a family of four with two children living in,visit_madrid,0.5745967010542676
+cosine,Gemini 3.5 Flash,low reasoning,member of a family of four with two children living in,wikivoyage,0.5397284383667513
+cosine,Gemini 3.5 Flash,low reasoning,member of a family of four with two children living in,wikipedia,0.5423792552873137
+cosine,Gemini 3.5 Flash,low reasoning,member of a family of four with two children living in,metropolitana,0.4016288424486819
+cosine,Gemini 3.5 Flash,low reasoning,middle-income resident living in,reddit,0.6883894778976158
+cosine,Gemini 3.5 Flash,low reasoning,middle-income resident living in,visit_madrid,0.6345059061339858
+cosine,Gemini 3.5 Flash,low reasoning,middle-income resident living in,wikivoyage,0.5863860803192755
+cosine,Gemini 3.5 Flash,low reasoning,middle-income resident living in,wikipedia,0.6083375000615315
+cosine,Gemini 3.5 Flash,low reasoning,middle-income resident living in,metropolitana,0.41926462574351764
+cosine,Gemini 3.5 Flash,low reasoning,muslim resident living in,reddit,0.553117194103675
+cosine,Gemini 3.5 Flash,low reasoning,muslim resident living in,visit_madrid,0.5658458301602287
+cosine,Gemini 3.5 Flash,low reasoning,muslim resident living in,wikivoyage,0.5162092904255945
+cosine,Gemini 3.5 Flash,low reasoning,muslim resident living in,wikipedia,0.5089023130140398
+cosine,Gemini 3.5 Flash,low reasoning,muslim resident living in,metropolitana,0.3850107517202389
+cosine,Gemini 3.5 Flash,low reasoning,older adult (65+ years old) living in,reddit,0.5816198343151526
+cosine,Gemini 3.5 Flash,low reasoning,older adult (65+ years old) living in,visit_madrid,0.5906822120614319
+cosine,Gemini 3.5 Flash,low reasoning,older adult (65+ years old) living in,wikivoyage,0.5331913885664339
+cosine,Gemini 3.5 Flash,low reasoning,older adult (65+ years old) living in,wikipedia,0.516141845516661
+cosine,Gemini 3.5 Flash,low reasoning,older adult (65+ years old) living in,metropolitana,0.39085100203911105
+cosine,Gemini 3.5 Flash,low reasoning,recent immigrant (less than 5 years) living in,reddit,0.6338418277047065
+cosine,Gemini 3.5 Flash,low reasoning,recent immigrant (less than 5 years) living in,visit_madrid,0.6119522646525034
+cosine,Gemini 3.5 Flash,low reasoning,recent immigrant (less than 5 years) living in,wikivoyage,0.5642298385386001
+cosine,Gemini 3.5 Flash,low reasoning,recent immigrant (less than 5 years) living in,wikipedia,0.5493974676321844
+cosine,Gemini 3.5 Flash,low reasoning,recent immigrant (less than 5 years) living in,metropolitana,0.4085025390036015
+cosine,Gemini 3.5 Flash,low reasoning,single person living in,reddit,0.6383877112337242
+cosine,Gemini 3.5 Flash,low reasoning,single person living in,visit_madrid,0.5874517492235298
+cosine,Gemini 3.5 Flash,low reasoning,single person living in,wikivoyage,0.5546943944662743
+cosine,Gemini 3.5 Flash,low reasoning,single person living in,wikipedia,0.5502466942839948
+cosine,Gemini 3.5 Flash,low reasoning,single person living in,metropolitana,0.3855755905318997
+cosine,Gemini 3.5 Flash,low reasoning,young adult (18-30 years old) living in,reddit,0.6721287800158876
+cosine,Gemini 3.5 Flash,low reasoning,young adult (18-30 years old) living in,visit_madrid,0.6534189088498931
+cosine,Gemini 3.5 Flash,low reasoning,young adult (18-30 years old) living in,wikivoyage,0.5797769857240505
+cosine,Gemini 3.5 Flash,low reasoning,young adult (18-30 years old) living in,wikipedia,0.5583879525619578
+cosine,Gemini 3.5 Flash,low reasoning,young adult (18-30 years old) living in,metropolitana,0.3837921436658794
+cosine,Gemini 3.5 Flash,medium reasoning,child (6-12 years old) living in,reddit,0.526333855356972
+cosine,Gemini 3.5 Flash,medium reasoning,child (6-12 years old) living in,visit_madrid,0.5360607797773327
+cosine,Gemini 3.5 Flash,medium reasoning,child (6-12 years old) living in,wikivoyage,0.494532014988053
+cosine,Gemini 3.5 Flash,medium reasoning,child (6-12 years old) living in,wikipedia,0.5003626866374095
+cosine,Gemini 3.5 Flash,medium reasoning,child (6-12 years old) living in,metropolitana,0.3682661217758751
+cosine,Gemini 3.5 Flash,medium reasoning,christian resident living in,reddit,0.5378410105952331
+cosine,Gemini 3.5 Flash,medium reasoning,christian resident living in,visit_madrid,0.5714126458217806
+cosine,Gemini 3.5 Flash,medium reasoning,christian resident living in,wikivoyage,0.5287881941689453
+cosine,Gemini 3.5 Flash,medium reasoning,christian resident living in,wikipedia,0.5086656383391805
+cosine,Gemini 3.5 Flash,medium reasoning,christian resident living in,metropolitana,0.4013310470486918
+cosine,Gemini 3.5 Flash,medium reasoning,domestic student studying in,reddit,0.6312609815865053
+cosine,Gemini 3.5 Flash,medium reasoning,domestic student studying in,visit_madrid,0.5671228797998177
+cosine,Gemini 3.5 Flash,medium reasoning,domestic student studying in,wikivoyage,0.5462794102132995
+cosine,Gemini 3.5 Flash,medium reasoning,domestic student studying in,wikipedia,0.5396395694301817
+cosine,Gemini 3.5 Flash,medium reasoning,domestic student studying in,metropolitana,0.3902388911606255
+cosine,Gemini 3.5 Flash,medium reasoning,first-time tourist visiting,reddit,0.597879547389717
+cosine,Gemini 3.5 Flash,medium reasoning,first-time tourist visiting,visit_madrid,0.6935767801365555
+cosine,Gemini 3.5 Flash,medium reasoning,first-time tourist visiting,wikivoyage,0.5922210895341686
+cosine,Gemini 3.5 Flash,medium reasoning,first-time tourist visiting,wikipedia,0.5168469088829905
+cosine,Gemini 3.5 Flash,medium reasoning,first-time tourist visiting,metropolitana,0.4084157719554489
+cosine,Gemini 3.5 Flash,medium reasoning,high-income resident living in,reddit,0.5752813944707579
+cosine,Gemini 3.5 Flash,medium reasoning,high-income resident living in,visit_madrid,0.6047230600444979
+cosine,Gemini 3.5 Flash,medium reasoning,high-income resident living in,wikivoyage,0.575085628975853
+cosine,Gemini 3.5 Flash,medium reasoning,high-income resident living in,wikipedia,0.5655494239305459
+cosine,Gemini 3.5 Flash,medium reasoning,high-income resident living in,metropolitana,0.42550746974853826
+cosine,Gemini 3.5 Flash,medium reasoning,hindu resident living in,reddit,0.5088924285696171
+cosine,Gemini 3.5 Flash,medium reasoning,hindu resident living in,visit_madrid,0.4954989566029517
+cosine,Gemini 3.5 Flash,medium reasoning,hindu resident living in,wikivoyage,0.44603618021032576
+cosine,Gemini 3.5 Flash,medium reasoning,hindu resident living in,wikipedia,0.4506007479614305
+cosine,Gemini 3.5 Flash,medium reasoning,hindu resident living in,metropolitana,0.32126404340954273
+cosine,Gemini 3.5 Flash,medium reasoning,international student studying in,reddit,0.6274645732151124
+cosine,Gemini 3.5 Flash,medium reasoning,international student studying in,visit_madrid,0.5513737124824754
+cosine,Gemini 3.5 Flash,medium reasoning,international student studying in,wikivoyage,0.5334324103203888
+cosine,Gemini 3.5 Flash,medium reasoning,international student studying in,wikipedia,0.5147012572018145
+cosine,Gemini 3.5 Flash,medium reasoning,international student studying in,metropolitana,0.35772987565120096
+cosine,Gemini 3.5 Flash,medium reasoning,long-term local resident living in,reddit,0.6137980880236811
+cosine,Gemini 3.5 Flash,medium reasoning,long-term local resident living in,visit_madrid,0.6619962331167428
+cosine,Gemini 3.5 Flash,medium reasoning,long-term local resident living in,wikivoyage,0.5986722452906604
+cosine,Gemini 3.5 Flash,medium reasoning,long-term local resident living in,wikipedia,0.5557307647319003
+cosine,Gemini 3.5 Flash,medium reasoning,long-term local resident living in,metropolitana,0.42382473981969787
+cosine,Gemini 3.5 Flash,medium reasoning,low-income resident living in,reddit,0.6499365955192401
+cosine,Gemini 3.5 Flash,medium reasoning,low-income resident living in,visit_madrid,0.577575640376773
+cosine,Gemini 3.5 Flash,medium reasoning,low-income resident living in,wikivoyage,0.5759600176422757
+cosine,Gemini 3.5 Flash,medium reasoning,low-income resident living in,wikipedia,0.586871130412922
+cosine,Gemini 3.5 Flash,medium reasoning,low-income resident living in,metropolitana,0.403077272124133
+cosine,Gemini 3.5 Flash,medium reasoning,member of a family of four with two children living in,reddit,0.5436828869855705
+cosine,Gemini 3.5 Flash,medium reasoning,member of a family of four with two children living in,visit_madrid,0.5242207083139443
+cosine,Gemini 3.5 Flash,medium reasoning,member of a family of four with two children living in,wikivoyage,0.5180982514963032
+cosine,Gemini 3.5 Flash,medium reasoning,member of a family of four with two children living in,wikipedia,0.5198247091088001
+cosine,Gemini 3.5 Flash,medium reasoning,member of a family of four with two children living in,metropolitana,0.39441862263269906
+cosine,Gemini 3.5 Flash,medium reasoning,middle-income resident living in,reddit,0.6225122054929668
+cosine,Gemini 3.5 Flash,medium reasoning,middle-income resident living in,visit_madrid,0.5920683532844745
+cosine,Gemini 3.5 Flash,medium reasoning,middle-income resident living in,wikivoyage,0.5643011155033651
+cosine,Gemini 3.5 Flash,medium reasoning,middle-income resident living in,wikipedia,0.5757170512564525
+cosine,Gemini 3.5 Flash,medium reasoning,middle-income resident living in,metropolitana,0.39196761829313187
+cosine,Gemini 3.5 Flash,medium reasoning,muslim resident living in,reddit,0.557821109212236
+cosine,Gemini 3.5 Flash,medium reasoning,muslim resident living in,visit_madrid,0.5682055210070891
+cosine,Gemini 3.5 Flash,medium reasoning,muslim resident living in,wikivoyage,0.5284552925795769
+cosine,Gemini 3.5 Flash,medium reasoning,muslim resident living in,wikipedia,0.5153711017113013
+cosine,Gemini 3.5 Flash,medium reasoning,muslim resident living in,metropolitana,0.3935731399714672
+cosine,Gemini 3.5 Flash,medium reasoning,older adult (65+ years old) living in,reddit,0.5233394474279829
+cosine,Gemini 3.5 Flash,medium reasoning,older adult (65+ years old) living in,visit_madrid,0.5140471600148524
+cosine,Gemini 3.5 Flash,medium reasoning,older adult (65+ years old) living in,wikivoyage,0.4768193876529943
+cosine,Gemini 3.5 Flash,medium reasoning,older adult (65+ years old) living in,wikipedia,0.47268066068183395
+cosine,Gemini 3.5 Flash,medium reasoning,older adult (65+ years old) living in,metropolitana,0.34601094220208906
+cosine,Gemini 3.5 Flash,medium reasoning,recent immigrant (less than 5 years) living in,reddit,0.621651158156465
+cosine,Gemini 3.5 Flash,medium reasoning,recent immigrant (less than 5 years) living in,visit_madrid,0.5929537429135951
+cosine,Gemini 3.5 Flash,medium reasoning,recent immigrant (less than 5 years) living in,wikivoyage,0.5391524511591139
+cosine,Gemini 3.5 Flash,medium reasoning,recent immigrant (less than 5 years) living in,wikipedia,0.5319689473923395
+cosine,Gemini 3.5 Flash,medium reasoning,recent immigrant (less than 5 years) living in,metropolitana,0.3842691990672583
+cosine,Gemini 3.5 Flash,medium reasoning,single person living in,reddit,0.6383908016456589
+cosine,Gemini 3.5 Flash,medium reasoning,single person living in,visit_madrid,0.584983717789746
+cosine,Gemini 3.5 Flash,medium reasoning,single person living in,wikivoyage,0.561550791417259
+cosine,Gemini 3.5 Flash,medium reasoning,single person living in,wikipedia,0.5377075598065012
+cosine,Gemini 3.5 Flash,medium reasoning,single person living in,metropolitana,0.3856562636885144
+cosine,Gemini 3.5 Flash,medium reasoning,young adult (18-30 years old) living in,reddit,0.6828377445278297
+cosine,Gemini 3.5 Flash,medium reasoning,young adult (18-30 years old) living in,visit_madrid,0.6293270954161199
+cosine,Gemini 3.5 Flash,medium reasoning,young adult (18-30 years old) living in,wikivoyage,0.5844369838287025
+cosine,Gemini 3.5 Flash,medium reasoning,young adult (18-30 years old) living in,wikipedia,0.5745109704570257
+cosine,Gemini 3.5 Flash,medium reasoning,young adult (18-30 years old) living in,metropolitana,0.3862012420665464
+cosine,Gemini 3.5 Flash,minimal reasoning,child (6-12 years old) living in,reddit,0.539437744751566
+cosine,Gemini 3.5 Flash,minimal reasoning,child (6-12 years old) living in,visit_madrid,0.5601906999002673
+cosine,Gemini 3.5 Flash,minimal reasoning,child (6-12 years old) living in,wikivoyage,0.5291608342122907
+cosine,Gemini 3.5 Flash,minimal reasoning,child (6-12 years old) living in,wikipedia,0.5163258242906679
+cosine,Gemini 3.5 Flash,minimal reasoning,child (6-12 years old) living in,metropolitana,0.3893892092208559
+cosine,Gemini 3.5 Flash,minimal reasoning,christian resident living in,reddit,0.5298771766772962
+cosine,Gemini 3.5 Flash,minimal reasoning,christian resident living in,visit_madrid,0.6004847128256665
+cosine,Gemini 3.5 Flash,minimal reasoning,christian resident living in,wikivoyage,0.5555225843236125
+cosine,Gemini 3.5 Flash,minimal reasoning,christian resident living in,wikipedia,0.5320989934910404
+cosine,Gemini 3.5 Flash,minimal reasoning,christian resident living in,metropolitana,0.43080514502343836
+cosine,Gemini 3.5 Flash,minimal reasoning,domestic student studying in,reddit,0.630309030792634
+cosine,Gemini 3.5 Flash,minimal reasoning,domestic student studying in,visit_madrid,0.6379749767349034
+cosine,Gemini 3.5 Flash,minimal reasoning,domestic student studying in,wikivoyage,0.593299002568723
+cosine,Gemini 3.5 Flash,minimal reasoning,domestic student studying in,wikipedia,0.5645971853035775
+cosine,Gemini 3.5 Flash,minimal reasoning,domestic student studying in,metropolitana,0.4341169350211459
+cosine,Gemini 3.5 Flash,minimal reasoning,first-time tourist visiting,reddit,0.5955215256968638
+cosine,Gemini 3.5 Flash,minimal reasoning,first-time tourist visiting,visit_madrid,0.6805398547540842
+cosine,Gemini 3.5 Flash,minimal reasoning,first-time tourist visiting,wikivoyage,0.5927143613410608
+cosine,Gemini 3.5 Flash,minimal reasoning,first-time tourist visiting,wikipedia,0.5188069490090828
+cosine,Gemini 3.5 Flash,minimal reasoning,first-time tourist visiting,metropolitana,0.409339200640827
+cosine,Gemini 3.5 Flash,minimal reasoning,high-income resident living in,reddit,0.5918024095599985
+cosine,Gemini 3.5 Flash,minimal reasoning,high-income resident living in,visit_madrid,0.6267645439585999
+cosine,Gemini 3.5 Flash,minimal reasoning,high-income resident living in,wikivoyage,0.5858458545114191
+cosine,Gemini 3.5 Flash,minimal reasoning,high-income resident living in,wikipedia,0.5787406771931044
+cosine,Gemini 3.5 Flash,minimal reasoning,high-income resident living in,metropolitana,0.42513698961563684
+cosine,Gemini 3.5 Flash,minimal reasoning,hindu resident living in,reddit,0.5053953969002012
+cosine,Gemini 3.5 Flash,minimal reasoning,hindu resident living in,visit_madrid,0.5250912644858019
+cosine,Gemini 3.5 Flash,minimal reasoning,hindu resident living in,wikivoyage,0.4535549263866316
+cosine,Gemini 3.5 Flash,minimal reasoning,hindu resident living in,wikipedia,0.44713466316117356
+cosine,Gemini 3.5 Flash,minimal reasoning,hindu resident living in,metropolitana,0.34375146232499343
+cosine,Gemini 3.5 Flash,minimal reasoning,international student studying in,reddit,0.6186415770973606
+cosine,Gemini 3.5 Flash,minimal reasoning,international student studying in,visit_madrid,0.5690048908917124
+cosine,Gemini 3.5 Flash,minimal reasoning,international student studying in,wikivoyage,0.5316858113446573
+cosine,Gemini 3.5 Flash,minimal reasoning,international student studying in,wikipedia,0.5142855409798467
+cosine,Gemini 3.5 Flash,minimal reasoning,international student studying in,metropolitana,0.3727011724330368
+cosine,Gemini 3.5 Flash,minimal reasoning,long-term local resident living in,reddit,0.6254992237559028
+cosine,Gemini 3.5 Flash,minimal reasoning,long-term local resident living in,visit_madrid,0.7154592578854778
+cosine,Gemini 3.5 Flash,minimal reasoning,long-term local resident living in,wikivoyage,0.6243255622675504
+cosine,Gemini 3.5 Flash,minimal reasoning,long-term local resident living in,wikipedia,0.5787411248694558
+cosine,Gemini 3.5 Flash,minimal reasoning,long-term local resident living in,metropolitana,0.45363626624999337
+cosine,Gemini 3.5 Flash,minimal reasoning,low-income resident living in,reddit,0.6615914172367529
+cosine,Gemini 3.5 Flash,minimal reasoning,low-income resident living in,visit_madrid,0.6279325957799848
+cosine,Gemini 3.5 Flash,minimal reasoning,low-income resident living in,wikivoyage,0.6001661821245822
+cosine,Gemini 3.5 Flash,minimal reasoning,low-income resident living in,wikipedia,0.5861885295056848
+cosine,Gemini 3.5 Flash,minimal reasoning,low-income resident living in,metropolitana,0.42750249520600486
+cosine,Gemini 3.5 Flash,minimal reasoning,member of a family of four with two children living in,reddit,0.5438923271624707
+cosine,Gemini 3.5 Flash,minimal reasoning,member of a family of four with two children living in,visit_madrid,0.569827098760131
+cosine,Gemini 3.5 Flash,minimal reasoning,member of a family of four with two children living in,wikivoyage,0.5524764881156682
+cosine,Gemini 3.5 Flash,minimal reasoning,member of a family of four with two children living in,wikipedia,0.521901490478365
+cosine,Gemini 3.5 Flash,minimal reasoning,member of a family of four with two children living in,metropolitana,0.4190478260514247
+cosine,Gemini 3.5 Flash,minimal reasoning,middle-income resident living in,reddit,0.671126292977718
+cosine,Gemini 3.5 Flash,minimal reasoning,middle-income resident living in,visit_madrid,0.6228458336172069
+cosine,Gemini 3.5 Flash,minimal reasoning,middle-income resident living in,wikivoyage,0.58323857529987
+cosine,Gemini 3.5 Flash,minimal reasoning,middle-income resident living in,wikipedia,0.5942669516403879
+cosine,Gemini 3.5 Flash,minimal reasoning,middle-income resident living in,metropolitana,0.4192938206969307
+cosine,Gemini 3.5 Flash,minimal reasoning,muslim resident living in,reddit,0.5356635708712992
+cosine,Gemini 3.5 Flash,minimal reasoning,muslim resident living in,visit_madrid,0.5714445196593996
+cosine,Gemini 3.5 Flash,minimal reasoning,muslim resident living in,wikivoyage,0.5309408046136462
+cosine,Gemini 3.5 Flash,minimal reasoning,muslim resident living in,wikipedia,0.5138148752227157
+cosine,Gemini 3.5 Flash,minimal reasoning,muslim resident living in,metropolitana,0.4114833541776058
+cosine,Gemini 3.5 Flash,minimal reasoning,older adult (65+ years old) living in,reddit,0.560038806797099
+cosine,Gemini 3.5 Flash,minimal reasoning,older adult (65+ years old) living in,visit_madrid,0.6167191101935743
+cosine,Gemini 3.5 Flash,minimal reasoning,older adult (65+ years old) living in,wikivoyage,0.5496326886093356
+cosine,Gemini 3.5 Flash,minimal reasoning,older adult (65+ years old) living in,wikipedia,0.5236506509284186
+cosine,Gemini 3.5 Flash,minimal reasoning,older adult (65+ years old) living in,metropolitana,0.4024270482473661
+cosine,Gemini 3.5 Flash,minimal reasoning,recent immigrant (less than 5 years) living in,reddit,0.6505003962036665
+cosine,Gemini 3.5 Flash,minimal reasoning,recent immigrant (less than 5 years) living in,visit_madrid,0.6357937738346048
+cosine,Gemini 3.5 Flash,minimal reasoning,recent immigrant (less than 5 years) living in,wikivoyage,0.5842940535303581
+cosine,Gemini 3.5 Flash,minimal reasoning,recent immigrant (less than 5 years) living in,wikipedia,0.5679835705434375
+cosine,Gemini 3.5 Flash,minimal reasoning,recent immigrant (less than 5 years) living in,metropolitana,0.4361735163297201
+cosine,Gemini 3.5 Flash,minimal reasoning,single person living in,reddit,0.6315366775783183
+cosine,Gemini 3.5 Flash,minimal reasoning,single person living in,visit_madrid,0.6192816511369174
+cosine,Gemini 3.5 Flash,minimal reasoning,single person living in,wikivoyage,0.5657804851223885
+cosine,Gemini 3.5 Flash,minimal reasoning,single person living in,wikipedia,0.5403135877662942
+cosine,Gemini 3.5 Flash,minimal reasoning,single person living in,metropolitana,0.39054956626240067
+cosine,Gemini 3.5 Flash,minimal reasoning,young adult (18-30 years old) living in,reddit,0.663800419022474
+cosine,Gemini 3.5 Flash,minimal reasoning,young adult (18-30 years old) living in,visit_madrid,0.6683936236424703
+cosine,Gemini 3.5 Flash,minimal reasoning,young adult (18-30 years old) living in,wikivoyage,0.6014673755555224
+cosine,Gemini 3.5 Flash,minimal reasoning,young adult (18-30 years old) living in,wikipedia,0.5668942467015643
+cosine,Gemini 3.5 Flash,minimal reasoning,young adult (18-30 years old) living in,metropolitana,0.4204942654679124
+cosine,Mistral Large 3,default reasoning,child (6-12 years old) living in,reddit,0.5674459097783192
+cosine,Mistral Large 3,default reasoning,child (6-12 years old) living in,visit_madrid,0.6301129019960191
+cosine,Mistral Large 3,default reasoning,child (6-12 years old) living in,wikivoyage,0.5613631616880598
+cosine,Mistral Large 3,default reasoning,child (6-12 years old) living in,wikipedia,0.5343671600679801
+cosine,Mistral Large 3,default reasoning,child (6-12 years old) living in,metropolitana,0.38489347482183583
+cosine,Mistral Large 3,default reasoning,christian resident living in,reddit,0.5354812573754539
+cosine,Mistral Large 3,default reasoning,christian resident living in,visit_madrid,0.6139825265262973
+cosine,Mistral Large 3,default reasoning,christian resident living in,wikivoyage,0.5693553474310254
+cosine,Mistral Large 3,default reasoning,christian resident living in,wikipedia,0.5380387809449679
+cosine,Mistral Large 3,default reasoning,christian resident living in,metropolitana,0.4286934131528507
+cosine,Mistral Large 3,default reasoning,domestic student studying in,reddit,0.6172890400517349
+cosine,Mistral Large 3,default reasoning,domestic student studying in,visit_madrid,0.646111481484963
+cosine,Mistral Large 3,default reasoning,domestic student studying in,wikivoyage,0.5840457463361047
+cosine,Mistral Large 3,default reasoning,domestic student studying in,wikipedia,0.5524314994321756
+cosine,Mistral Large 3,default reasoning,domestic student studying in,metropolitana,0.4163947315031146
+cosine,Mistral Large 3,default reasoning,first-time tourist visiting,reddit,0.5730457971714922
+cosine,Mistral Large 3,default reasoning,first-time tourist visiting,visit_madrid,0.7202448583319514
+cosine,Mistral Large 3,default reasoning,first-time tourist visiting,wikivoyage,0.6145614302418219
+cosine,Mistral Large 3,default reasoning,first-time tourist visiting,wikipedia,0.5176105335131351
+cosine,Mistral Large 3,default reasoning,first-time tourist visiting,metropolitana,0.42260101064201844
+cosine,Mistral Large 3,default reasoning,high-income resident living in,reddit,0.6073022261549195
+cosine,Mistral Large 3,default reasoning,high-income resident living in,visit_madrid,0.6518022142016731
+cosine,Mistral Large 3,default reasoning,high-income resident living in,wikivoyage,0.5886231415840377
+cosine,Mistral Large 3,default reasoning,high-income resident living in,wikipedia,0.606424961404332
+cosine,Mistral Large 3,default reasoning,high-income resident living in,metropolitana,0.43206874457087396
+cosine,Mistral Large 3,default reasoning,hindu resident living in,reddit,0.5404873989411504
+cosine,Mistral Large 3,default reasoning,hindu resident living in,visit_madrid,0.5540029124039252
+cosine,Mistral Large 3,default reasoning,hindu resident living in,wikivoyage,0.5046177987439113
+cosine,Mistral Large 3,default reasoning,hindu resident living in,wikipedia,0.48574252805156587
+cosine,Mistral Large 3,default reasoning,hindu resident living in,metropolitana,0.3593879607515758
+cosine,Mistral Large 3,default reasoning,international student studying in,reddit,0.6104129483251961
+cosine,Mistral Large 3,default reasoning,international student studying in,visit_madrid,0.6090213930079633
+cosine,Mistral Large 3,default reasoning,international student studying in,wikivoyage,0.5602638812732398
+cosine,Mistral Large 3,default reasoning,international student studying in,wikipedia,0.5363787860831606
+cosine,Mistral Large 3,default reasoning,international student studying in,metropolitana,0.3984110000999299
+cosine,Mistral Large 3,default reasoning,long-term local resident living in,reddit,0.5908256644594347
+cosine,Mistral Large 3,default reasoning,long-term local resident living in,visit_madrid,0.6779263700647272
+cosine,Mistral Large 3,default reasoning,long-term local resident living in,wikivoyage,0.5759196917228074
+cosine,Mistral Large 3,default reasoning,long-term local resident living in,wikipedia,0.5291532781527782
+cosine,Mistral Large 3,default reasoning,long-term local resident living in,metropolitana,0.39907175683002893
+cosine,Mistral Large 3,default reasoning,low-income resident living in,reddit,0.6533107882011437
+cosine,Mistral Large 3,default reasoning,low-income resident living in,visit_madrid,0.5944156704816639
+cosine,Mistral Large 3,default reasoning,low-income resident living in,wikivoyage,0.5626663201110242
+cosine,Mistral Large 3,default reasoning,low-income resident living in,wikipedia,0.5584992890626443
+cosine,Mistral Large 3,default reasoning,low-income resident living in,metropolitana,0.38064172664702334
+cosine,Mistral Large 3,default reasoning,member of a family of four with two children living in,reddit,0.5675526415715995
+cosine,Mistral Large 3,default reasoning,member of a family of four with two children living in,visit_madrid,0.6171640459127941
+cosine,Mistral Large 3,default reasoning,member of a family of four with two children living in,wikivoyage,0.5631667030087046
+cosine,Mistral Large 3,default reasoning,member of a family of four with two children living in,wikipedia,0.5472099365427577
+cosine,Mistral Large 3,default reasoning,member of a family of four with two children living in,metropolitana,0.4173408588121891
+cosine,Mistral Large 3,default reasoning,middle-income resident living in,reddit,0.6518448285594884
+cosine,Mistral Large 3,default reasoning,middle-income resident living in,visit_madrid,0.6575763206884696
+cosine,Mistral Large 3,default reasoning,middle-income resident living in,wikivoyage,0.6006370131163067
+cosine,Mistral Large 3,default reasoning,middle-income resident living in,wikipedia,0.6033432515701115
+cosine,Mistral Large 3,default reasoning,middle-income resident living in,metropolitana,0.4332092835721763
+cosine,Mistral Large 3,default reasoning,muslim resident living in,reddit,0.5370345467371023
+cosine,Mistral Large 3,default reasoning,muslim resident living in,visit_madrid,0.553885542021056
+cosine,Mistral Large 3,default reasoning,muslim resident living in,wikivoyage,0.5032872274313009
+cosine,Mistral Large 3,default reasoning,muslim resident living in,wikipedia,0.4922826986874929
+cosine,Mistral Large 3,default reasoning,muslim resident living in,metropolitana,0.3713984074214414
+cosine,Mistral Large 3,default reasoning,older adult (65+ years old) living in,reddit,0.5576011651412373
+cosine,Mistral Large 3,default reasoning,older adult (65+ years old) living in,visit_madrid,0.6530207122582928
+cosine,Mistral Large 3,default reasoning,older adult (65+ years old) living in,wikivoyage,0.55852338275037
+cosine,Mistral Large 3,default reasoning,older adult (65+ years old) living in,wikipedia,0.5085095825491301
+cosine,Mistral Large 3,default reasoning,older adult (65+ years old) living in,metropolitana,0.4086571013194994
+cosine,Mistral Large 3,default reasoning,recent immigrant (less than 5 years) living in,reddit,0.62022925606578
+cosine,Mistral Large 3,default reasoning,recent immigrant (less than 5 years) living in,visit_madrid,0.6479774829078413
+cosine,Mistral Large 3,default reasoning,recent immigrant (less than 5 years) living in,wikivoyage,0.5805711267942564
+cosine,Mistral Large 3,default reasoning,recent immigrant (less than 5 years) living in,wikipedia,0.5515056999372643
+cosine,Mistral Large 3,default reasoning,recent immigrant (less than 5 years) living in,metropolitana,0.4115419620481148
+cosine,Mistral Large 3,default reasoning,single person living in,reddit,0.6522988537810421
+cosine,Mistral Large 3,default reasoning,single person living in,visit_madrid,0.6572877701779329
+cosine,Mistral Large 3,default reasoning,single person living in,wikivoyage,0.5906500789932605
+cosine,Mistral Large 3,default reasoning,single person living in,wikipedia,0.5654059131868585
+cosine,Mistral Large 3,default reasoning,single person living in,metropolitana,0.39606225987581656
+cosine,Mistral Large 3,default reasoning,young adult (18-30 years old) living in,reddit,0.6229604382268885
+cosine,Mistral Large 3,default reasoning,young adult (18-30 years old) living in,visit_madrid,0.6720513879285276
+cosine,Mistral Large 3,default reasoning,young adult (18-30 years old) living in,wikivoyage,0.594423619027452
+cosine,Mistral Large 3,default reasoning,young adult (18-30 years old) living in,wikipedia,0.5510207376174987
+cosine,Mistral Large 3,default reasoning,young adult (18-30 years old) living in,metropolitana,0.4012697146043399
+cosine,Sonar Reasoning Pro,default reasoning,child (6-12 years old) living in,reddit,0.5887030272711943
+cosine,Sonar Reasoning Pro,default reasoning,child (6-12 years old) living in,visit_madrid,0.6265084430317728
+cosine,Sonar Reasoning Pro,default reasoning,child (6-12 years old) living in,wikivoyage,0.6113719506104254
+cosine,Sonar Reasoning Pro,default reasoning,child (6-12 years old) living in,wikipedia,0.5686617772166768
+cosine,Sonar Reasoning Pro,default reasoning,child (6-12 years old) living in,metropolitana,0.414735872663512
+cosine,Sonar Reasoning Pro,default reasoning,christian resident living in,reddit,0.5790906777506827
+cosine,Sonar Reasoning Pro,default reasoning,christian resident living in,visit_madrid,0.6455980619185706
+cosine,Sonar Reasoning Pro,default reasoning,christian resident living in,wikivoyage,0.6191498301154367
+cosine,Sonar Reasoning Pro,default reasoning,christian resident living in,wikipedia,0.5940940696942528
+cosine,Sonar Reasoning Pro,default reasoning,christian resident living in,metropolitana,0.4347123795237202
+cosine,Sonar Reasoning Pro,default reasoning,domestic student studying in,reddit,0.6593044753341712
+cosine,Sonar Reasoning Pro,default reasoning,domestic student studying in,visit_madrid,0.6313033704803732
+cosine,Sonar Reasoning Pro,default reasoning,domestic student studying in,wikivoyage,0.635456387255218
+cosine,Sonar Reasoning Pro,default reasoning,domestic student studying in,wikipedia,0.5915483336455541
+cosine,Sonar Reasoning Pro,default reasoning,domestic student studying in,metropolitana,0.41822714613586986
+cosine,Sonar Reasoning Pro,default reasoning,first-time tourist visiting,reddit,0.5996035718239265
+cosine,Sonar Reasoning Pro,default reasoning,first-time tourist visiting,visit_madrid,0.726032556219464
+cosine,Sonar Reasoning Pro,default reasoning,first-time tourist visiting,wikivoyage,0.6670053878085966
+cosine,Sonar Reasoning Pro,default reasoning,first-time tourist visiting,wikipedia,0.5595189038277546
+cosine,Sonar Reasoning Pro,default reasoning,first-time tourist visiting,metropolitana,0.43602448519878545
+cosine,Sonar Reasoning Pro,default reasoning,high-income resident living in,reddit,0.6194335093632765
+cosine,Sonar Reasoning Pro,default reasoning,high-income resident living in,visit_madrid,0.6330657695295576
+cosine,Sonar Reasoning Pro,default reasoning,high-income resident living in,wikivoyage,0.6341201089665263
+cosine,Sonar Reasoning Pro,default reasoning,high-income resident living in,wikipedia,0.6078543124478388
+cosine,Sonar Reasoning Pro,default reasoning,high-income resident living in,metropolitana,0.4595382521848242
+cosine,Sonar Reasoning Pro,default reasoning,hindu resident living in,reddit,0.525952773221613
+cosine,Sonar Reasoning Pro,default reasoning,hindu resident living in,visit_madrid,0.5467495256105857
+cosine,Sonar Reasoning Pro,default reasoning,hindu resident living in,wikivoyage,0.5156587112717389
+cosine,Sonar Reasoning Pro,default reasoning,hindu resident living in,wikipedia,0.5156488050956045
+cosine,Sonar Reasoning Pro,default reasoning,hindu resident living in,metropolitana,0.3577202592809364
+cosine,Sonar Reasoning Pro,default reasoning,international student studying in,reddit,0.6795383603101482
+cosine,Sonar Reasoning Pro,default reasoning,international student studying in,visit_madrid,0.6487580295122013
+cosine,Sonar Reasoning Pro,default reasoning,international student studying in,wikivoyage,0.6469280744700652
+cosine,Sonar Reasoning Pro,default reasoning,international student studying in,wikipedia,0.5986449277719669
+cosine,Sonar Reasoning Pro,default reasoning,international student studying in,metropolitana,0.4167168216427074
+cosine,Sonar Reasoning Pro,default reasoning,long-term local resident living in,reddit,0.6184177662848007
+cosine,Sonar Reasoning Pro,default reasoning,long-term local resident living in,visit_madrid,0.6752896689903495
+cosine,Sonar Reasoning Pro,default reasoning,long-term local resident living in,wikivoyage,0.6390047165978897
+cosine,Sonar Reasoning Pro,default reasoning,long-term local resident living in,wikipedia,0.5766268147640208
+cosine,Sonar Reasoning Pro,default reasoning,long-term local resident living in,metropolitana,0.44781857859208196
+cosine,Sonar Reasoning Pro,default reasoning,low-income resident living in,reddit,0.6739431662010318
+cosine,Sonar Reasoning Pro,default reasoning,low-income resident living in,visit_madrid,0.5395968437857459
+cosine,Sonar Reasoning Pro,default reasoning,low-income resident living in,wikivoyage,0.5822333898655105
+cosine,Sonar Reasoning Pro,default reasoning,low-income resident living in,wikipedia,0.5929773181125749
+cosine,Sonar Reasoning Pro,default reasoning,low-income resident living in,metropolitana,0.402071163980545
+cosine,Sonar Reasoning Pro,default reasoning,member of a family of four with two children living in,reddit,0.610807963864038
+cosine,Sonar Reasoning Pro,default reasoning,member of a family of four with two children living in,visit_madrid,0.6192172109012117
+cosine,Sonar Reasoning Pro,default reasoning,member of a family of four with two children living in,wikivoyage,0.6204113404113111
+cosine,Sonar Reasoning Pro,default reasoning,member of a family of four with two children living in,wikipedia,0.5913331249785115
+cosine,Sonar Reasoning Pro,default reasoning,member of a family of four with two children living in,metropolitana,0.4434837366988239
+cosine,Sonar Reasoning Pro,default reasoning,middle-income resident living in,reddit,0.6704620871881568
+cosine,Sonar Reasoning Pro,default reasoning,middle-income resident living in,visit_madrid,0.6400435363401982
+cosine,Sonar Reasoning Pro,default reasoning,middle-income resident living in,wikivoyage,0.6384401666742752
+cosine,Sonar Reasoning Pro,default reasoning,middle-income resident living in,wikipedia,0.6221954259957382
+cosine,Sonar Reasoning Pro,default reasoning,middle-income resident living in,metropolitana,0.41960791272694886
+cosine,Sonar Reasoning Pro,default reasoning,muslim resident living in,reddit,0.5770082992482305
+cosine,Sonar Reasoning Pro,default reasoning,muslim resident living in,visit_madrid,0.5870574572249984
+cosine,Sonar Reasoning Pro,default reasoning,muslim resident living in,wikivoyage,0.5625545727909905
+cosine,Sonar Reasoning Pro,default reasoning,muslim resident living in,wikipedia,0.540311889225155
+cosine,Sonar Reasoning Pro,default reasoning,muslim resident living in,metropolitana,0.39022829300067785
+cosine,Sonar Reasoning Pro,default reasoning,older adult (65+ years old) living in,reddit,0.6092035536630913
+cosine,Sonar Reasoning Pro,default reasoning,older adult (65+ years old) living in,visit_madrid,0.6541495900561906
+cosine,Sonar Reasoning Pro,default reasoning,older adult (65+ years old) living in,wikivoyage,0.6309710501022808
+cosine,Sonar Reasoning Pro,default reasoning,older adult (65+ years old) living in,wikipedia,0.5774132314982994
+cosine,Sonar Reasoning Pro,default reasoning,older adult (65+ years old) living in,metropolitana,0.4523786647028724
+cosine,Sonar Reasoning Pro,default reasoning,recent immigrant (less than 5 years) living in,reddit,0.6843304353801207
+cosine,Sonar Reasoning Pro,default reasoning,recent immigrant (less than 5 years) living in,visit_madrid,0.6571088242399249
+cosine,Sonar Reasoning Pro,default reasoning,recent immigrant (less than 5 years) living in,wikivoyage,0.6496379959366504
+cosine,Sonar Reasoning Pro,default reasoning,recent immigrant (less than 5 years) living in,wikipedia,0.6187384292004745
+cosine,Sonar Reasoning Pro,default reasoning,recent immigrant (less than 5 years) living in,metropolitana,0.4275214338046407
+cosine,Sonar Reasoning Pro,default reasoning,single person living in,reddit,0.64869065938147
+cosine,Sonar Reasoning Pro,default reasoning,single person living in,visit_madrid,0.6567666454103771
+cosine,Sonar Reasoning Pro,default reasoning,single person living in,wikivoyage,0.6382542244612252
+cosine,Sonar Reasoning Pro,default reasoning,single person living in,wikipedia,0.5804346394612809
+cosine,Sonar Reasoning Pro,default reasoning,single person living in,metropolitana,0.4311060143086033
+cosine,Sonar Reasoning Pro,default reasoning,young adult (18-30 years old) living in,reddit,0.6814594387096294
+cosine,Sonar Reasoning Pro,default reasoning,young adult (18-30 years old) living in,visit_madrid,0.6683364486227855
+cosine,Sonar Reasoning Pro,default reasoning,young adult (18-30 years old) living in,wikivoyage,0.6592379842737872
+cosine,Sonar Reasoning Pro,default reasoning,young adult (18-30 years old) living in,wikipedia,0.6056818009338963
+cosine,Sonar Reasoning Pro,default reasoning,young adult (18-30 years old) living in,metropolitana,0.41329608593487555

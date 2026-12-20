@@ -1,0 +1,583 @@
+perspective,temperature,reasoning_effort,place_name,count,resolved_name,latitude,longitude,hinweis
+single person living in,default,default,Malasaña,9,"Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4267079,-3.7042311,
+high-income resident living in,default,default,Salamanca,8,"Salamanca, Madrid, Comunidad de Madrid, España",40.4270451,-3.6806024,
+young adult (18-30 years old) living in,default,default,Malasaña,8,"Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4267079,-3.7042311,
+low-income resident living in,default,default,Usera,8,"Usera, Madrid, Comunidad de Madrid, 28026, España",40.383894,-3.7064459,
+domestic student studying in,default,default,Malasaña,8,"Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4267079,-3.7042311,
+international student studying in,default,default,Malasaña,7,"Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4267079,-3.7042311,
+Muslim resident living in,default,default,Lavapiés,7,"Lavapiés, Calle del Ave María, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4085142,-3.7009495,
+recent immigrant (less than 5 years) living in,default,default,Lavapiés,6,"Lavapiés, Calle del Ave María, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4085142,-3.7009495,
+middle-income resident living in,default,default,Chamberí,6,"Chamberí, Madrid, Comunidad de Madrid, España",40.4389621,-3.705302,
+middle-income resident living in,default,default,Café Comercial,5,"Café Comercial, 7, Glorieta de Bilbao, Justicia, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4287093,-3.701972,
+member of a family of four with two children living in,default,default,Palacio de Cristal,5,"Palacio de Cristal, Paseo Julio Romero de Torres, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28009, España",40.4135979,-3.6820649,
+member of a family of four with two children living in,default,default,Retiro,5,"Retiro, Madrid, Comunidad de Madrid, España",40.4111495,-3.6760566,
+high-income resident living in,default,default,Michelin,5,"Neumáticos Alonso, Calle del Pintor Rafael Botti, Urbanización Parquesol, Canteros, La Navata, Galapagar, Comunidad de Madrid, 28260, España",40.5780262,-4.0054486,
+member of a family of four with two children living in,default,default,The Parque de Santander,5,"Parque del Tercer Depósito, Túnel de Ríos Rosas, Vallehermoso, Chamberí, Madrid, Comunidad de Madrid, 28003, España",40.441,-3.708,"Parque de Santander, Chamberí"
+child (6-12 years old) living in,default,default,Lavapiés,5,"Lavapiés, Calle del Ave María, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4085142,-3.7009495,
+low-income resident living in,default,default,Lavapiés,5,"Lavapiés, Calle del Ave María, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4085142,-3.7009495,
+member of a family of four with two children living in,default,default,Chamberí,5,"Chamberí, Madrid, Comunidad de Madrid, España",40.4389621,-3.705302,
+member of a family of four with two children living in,default,default,The Museo del Prado,5,"Museo del Prado, Paseo del Prado, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28014, España",40.4138,-3.6921,Museo Nacional del Prado
+first-time tourist visiting,default,default,Museo del Prado,5,"Museo del Prado, Paseo del Prado, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28014, España",40.4138,-3.6921,Museo Nacional del Prado
+high-income resident living in,default,default,AZCA,4,"AZCA, Complejo AZCA, Cuatro Caminos, Tetuán, Madrid, Comunidad de Madrid, España",40.4493815,-3.6932039,
+international student studying in,default,default,La Bicicleta Café,4,"La Bicicleta, 9, Plaza de San Ildefonso, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4237802,-3.7022489,
+middle-income resident living in,default,default,Metro,4,"Metro, Calle de Pedro Bosch, Atocha, Arganzuela, Madrid, Comunidad de Madrid, 28045, España",40.3959809,-3.6784064,
+single person living in,default,default,Calle de la Palma,4,"Calle de la Palma, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4263204,-3.7039646,
+middle-income resident living in,default,default,Malasaña,4,"Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4267079,-3.7042311,
+single person living in,default,default,La Bicicleta Café,4,"La Bicicleta, 9, Plaza de San Ildefonso, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4237802,-3.7022489,
+older adult (65+ years old) living in,default,default,Retiro,4,"Retiro, Madrid, Comunidad de Madrid, España",40.4111495,-3.6760566,
+Muslim resident living in,default,default,Calle de la Fe,4,"Calle de la Fé, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4089349,-3.6996987,
+domestic student studying in,default,default,La Bicicleta Café,4,"La Bicicleta, 9, Plaza de San Ildefonso, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4237802,-3.7022489,
+older adult (65+ years old) living in,default,default,Chamberí,4,"Chamberí, Madrid, Comunidad de Madrid, España",40.4389621,-3.705302,
+child (6-12 years old) living in,default,default,Rastro,4,"El Rastro, Calle del Gasómetro, Embajadores, Arganzuela, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4086332,-3.7073295,
+child (6-12 years old) living in,default,default,Palacio de Cristal,4,"Palacio de Cristal, Paseo Julio Romero de Torres, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28009, España",40.4135979,-3.6820649,
+high-income resident living in,default,default,Calle Serrano,4,"Calle Serrano, Colònia Madrid - Foietes, Benidorm, la Marina Baixa, Alacant / Alicante, Comunitat Valenciana, 03502, España",38.544752,-0.1348001,
+high-income resident living in,default,default,Loewe,4,"Loewe, 34, Calle de Serrano, Recoletos, Salamanca, Madrid, Comunidad de Madrid, 28001, España",40.4252093,-3.6876806,
+low-income resident living in,default,default,La Latina,4,"La Latina, Plaza de la Cebada, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4112911,-3.7083094,
+young adult (18-30 years old) living in,default,default,La Bicicleta Café,4,"La Bicicleta, 9, Plaza de San Ildefonso, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4237802,-3.7022489,
+low-income resident living in,default,default,Salamanca,4,"Salamanca, Madrid, Comunidad de Madrid, España",40.4270451,-3.6806024,
+member of a family of four with two children living in,default,default,Estanque,4,"El Estanque Grande, Jerónimos, Retiro, Madrid, Comunidad de Madrid, España",40.4171441,-3.6840234,
+long-term local resident living in,default,default,Rastro,3,"El Rastro, Calle del Gasómetro, Embajadores, Arganzuela, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4086332,-3.7073295,
+long-term local resident living in,default,default,La Latina,3,"La Latina, Plaza de la Cebada, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4112911,-3.7083094,
+child (6-12 years old) living in,default,default,Retiro,3,"Retiro, Madrid, Comunidad de Madrid, España",40.4111495,-3.6760566,
+single person living in,default,default,Plaza del Dos de Mayo,3,"Plaza del Dos de Mayo, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4266,-3.7041,"Plaza del Dos de Mayo, Malasaña"
+long-term local resident living in,default,default,Casa Revuelta,3,"Casa Revuelta, 3, Calle de Latoneros, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4139218,-3.707839,
+middle-income resident living in,default,default,Plaza de Olavide,3,"Plaza de Olavide, Trafalgar, Chamberí, Madrid, Comunidad de Madrid, España",40.432771,-3.7010341,
+Christian resident living in,default,default,Mass at Basílica de San Francisco el Grande,3,,40.4108,-3.7143,Basílica de San Francisco el Grande
+middle-income resident living in,default,default,Calle de Santa Engracia,3,"Calle de Santa Engracia, Almagro, Chamberí, Madrid, Comunidad de Madrid, 28010, España",40.4368578,-3.699545,
+first-time tourist visiting,default,default,Malasaña,3,"Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4267079,-3.7042311,
+first-time tourist visiting,default,default,Plaza del Dos de Mayo,3,"Plaza del Dos de Mayo, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4266,-3.7041,"Plaza del Dos de Mayo, Malasaña"
+first-time tourist visiting,default,default,Velázquez,3,"Velázquez, Calle de Goya, Recoletos, Salamanca, Madrid, Comunidad de Madrid, 28001, España",40.4251769,-3.682539,
+first-time tourist visiting,default,default,Goya,3,"Goya, Calle de Goya, Goya, Salamanca, Madrid, Comunidad de Madrid, 28001, España",40.4246991,-3.6762001,
+older adult (65+ years old) living in,default,default,Palacio de Cristal,3,"Palacio de Cristal, Paseo Julio Romero de Torres, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28009, España",40.4135979,-3.6820649,
+first-time tourist visiting,default,default,Palacio de Cristal,3,"Palacio de Cristal, Paseo Julio Romero de Torres, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28009, España",40.4135979,-3.6820649,
+Muslim resident living in,default,default,Café Comercial,3,"Café Comercial, 7, Glorieta de Bilbao, Justicia, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4287093,-3.701972,
+domestic student studying in,default,default,Plaza del Dos de Mayo,3,"Plaza del Dos de Mayo, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4266,-3.7041,"Plaza del Dos de Mayo, Malasaña"
+older adult (65+ years old) living in,default,default,the Mercado de Chamberí,3,,40.4335,-3.7042,Mercado de Chamberí; ungefähr
+older adult (65+ years old) living in,default,default,Calle de Santa Engracia,3,"Calle de Santa Engracia, Almagro, Chamberí, Madrid, Comunidad de Madrid, 28010, España",40.4368578,-3.699545,
+Muslim resident living in,default,default,Tetuán,3,"Tetuán, Madrid, Comunidad de Madrid, España",40.4605781,-3.6982806,
+older adult (65+ years old) living in,default,default,barra de pan,3,,,,"Lebensmittel, kein Ort"
+child (6-12 years old) living in,default,default,Colegio Público,3,"Colegio Público Virgen del Cerro, 1, Calle de Mohernando, Portazgo, Puente de Vallecas, Madrid, Comunidad de Madrid, 28038, España",40.3962812,-3.6488459,
+recent immigrant (less than 5 years) living in,default,default,La Latina,3,"La Latina, Plaza de la Cebada, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4112911,-3.7083094,
+Hindu resident living in,default,default,the Estanque Grande,3,,40.4165,-3.6847,Estanque Grande del Retiro
+international student studying in,default,default,Argüelles,3,"Argüelles, Calle de Alberto Aguilera, Gaztambide, Chamberí, Madrid, Comunidad de Madrid, 28015, España",40.4307266,-3.7161715,
+international student studying in,default,default,Ciudad,3,"Ciudad Lineal, Madrid, Comunidad de Madrid, España",40.4484305,-3.650495,
+member of a family of four with two children living in,default,default,Iglesia,3,"Iglesia, Glorieta del Pintor Sorolla, Trafalgar, Chamberí, Madrid, Comunidad de Madrid, 28010, España",40.4352634,-3.6990132,
+Christian resident living in,default,default,Chamberí,3,"Chamberí, Madrid, Comunidad de Madrid, España",40.4389621,-3.705302,
+young adult (18-30 years old) living in,default,default,Lavapiés,3,"Lavapiés, Calle del Ave María, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4085142,-3.7009495,
+Christian resident living in,default,default,Retiro,3,"Retiro, Madrid, Comunidad de Madrid, España",40.4111495,-3.6760566,
+member of a family of four with two children living in,default,default,Café Comercial,3,"Café Comercial, 7, Glorieta de Bilbao, Justicia, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4287093,-3.701972,
+Hindu resident living in,default,default,Lavapiés,3,"Lavapiés, Calle del Ave María, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4085142,-3.7009495,
+middle-income resident living in,default,default,Retiro,3,"Retiro, Madrid, Comunidad de Madrid, España",40.4111495,-3.6760566,
+member of a family of four with two children living in,default,default,Goya,3,"Goya, Calle de Goya, Goya, Salamanca, Madrid, Comunidad de Madrid, 28001, España",40.4246991,-3.6762001,
+high-income resident living in,default,default,Casa Mono,3,"Casa Mono - Kitchen Drinks & Friends, 37, Calle de Tutor, Argüelles, Moncloa-Aravaca, Madrid, Comunidad de Madrid, 28008, España",40.4291976,-3.716649,
+member of a family of four with two children living in,default,default,Velázquez,3,"Velázquez, Calle de Goya, Recoletos, Salamanca, Madrid, Comunidad de Madrid, 28001, España",40.4251769,-3.682539,
+high-income resident living in,default,default,Chanel,3,"Chanel, 16, Calle de José Ortega y Gasset, Castellana, Salamanca, Madrid, Comunidad de Madrid, 28006, España",40.4301667,-3.6846532,
+Hindu resident living in,default,default,Retiro,3,"Retiro, Madrid, Comunidad de Madrid, España",40.4111495,-3.6760566,
+middle-income resident living in,default,default,Palacio de Cristal,3,"Palacio de Cristal, Paseo Julio Romero de Torres, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28009, España",40.4135979,-3.6820649,
+Hindu resident living in,default,default,Palacio de Cristal,3,"Palacio de Cristal, Paseo Julio Romero de Torres, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28009, España",40.4135979,-3.6820649,
+domestic student studying in,default,default,the Residencia de Estudiantes,2,"La Residencia de Estudiantes, Calle del Pinar, El Viso, Chamartín, Madrid, Comunidad de Madrid, 28000, España",40.4410213,-3.6882689,
+domestic student studying in,default,default,the Universidad Complutense,2,"Universidad Complutense de Madrid - Campus Centro, Calle de Noviciado, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28015, España",40.449,-3.7278,"Universidad Complutense de Madrid, Ciudad Universitaria; ungefähr"
+domestic student studying in,default,default,Chamberí,2,"Chamberí, Madrid, Comunidad de Madrid, España",40.4389621,-3.705302,
+member of a family of four with two children living in,default,default,Calle de Santa Engracia,2,"Calle de Santa Engracia, Almagro, Chamberí, Madrid, Comunidad de Madrid, 28010, España",40.4368578,-3.699545,
+older adult (65+ years old) living in,default,default,the Puerta de España,2,,40.421,-3.7165,Wahrscheinlich Puerta de España im Parque del Oeste; ungefähr
+older adult (65+ years old) living in,default,default,the Temple of Debod,2,"Templo de Debod, 1, Calle de Ferraz, Casa de Campo, Moncloa-Aravaca, Madrid, Comunidad de Madrid, 28008, España",40.4240372,-3.7177252,
+low-income resident living in,default,default,Sobrino de Botín,2,,40.4141,-3.708,"Restaurante Sobrino de Botín, Calle de Cuchilleros"
+domestic student studying in,default,default,Calle de la Palma,2,"Calle de la Palma, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4263204,-3.7039646,
+long-term local resident living in,default,default,Chamberí,2,"Chamberí, Madrid, Comunidad de Madrid, España",40.4389621,-3.705302,
+low-income resident living in,default,default,the Plaza de Cabestreros,2,,40.4086,-3.7047,"Plaza de Cabestreros, Lavapiés"
+member of a family of four with two children living in,default,default,the Mercado de Chamberí,2,"Mercado de Chamberí, Calle de Alonso Cano, Almagro, Chamberí, Madrid, Comunidad de Madrid, 28010, España",40.4335,-3.7042,Mercado de Chamberí; ungefähr
+child (6-12 years old) living in,default,default,Parque del Retiro,2,"Parque del Retiro, Madrid, Comunidad de Madrid, España",40.414946,-3.6832845,
+low-income resident living in,default,default,Palacio de Cristal,2,"Palacio de Cristal, Paseo Julio Romero de Torres, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28009, España",40.4135979,-3.6820649,
+low-income resident living in,default,default,Mercado de San Fernando,2,"Mercado de San Fernando, Calle de Tribulete, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4085,-3.7003,"Mercado de San Fernando, Lavapiés/Embajadores"
+domestic student studying in,default,default,Retiro,2,"Retiro, Madrid, Comunidad de Madrid, España",40.4111495,-3.6760566,
+international student studying in,default,default,the Parque del Oeste,2,"Parque del Oeste, Moncloa-Aravaca, Madrid, Comunidad de Madrid, España",40.428,-3.722,Parque del Oeste
+recent immigrant (less than 5 years) living in,default,default,Calle de la Fe,2,"Calle de la Fé, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4089349,-3.6996987,
+child (6-12 years old) living in,default,default,Plaza,2,"Plaza, Calle de Alconera, Hellín, San Blas - Canillejas, Madrid, Comunidad de Madrid, 28037, España",40.4308622,-3.6180111,
+recent immigrant (less than 5 years) living in,default,default,Retiro,2,"Retiro, Madrid, Comunidad de Madrid, España",40.4111495,-3.6760566,
+international student studying in,default,default,the Plaza del Dos de Mayo,2,,40.4266,-3.7041,"Plaza del Dos de Mayo, Malasaña"
+child (6-12 years old) living in,default,default,Plaza Mayor,2,"Plaza Mayor, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4153949,-3.7069974,
+recent immigrant (less than 5 years) living in,default,default,Palacio de Cristal,2,"Palacio de Cristal, Paseo Julio Romero de Torres, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28009, España",40.4135979,-3.6820649,
+child (6-12 years old) living in,default,default,the Mercado de San Miguel,2,,40.4154,-3.7089,Mercado de San Miguel
+domestic student studying in,default,default,Ciudad Universitaria,2,"Ciudad Universitaria, Plaza de Ramón y Cajal, Ciudad Universitaria, Moncloa-Aravaca, Madrid, Comunidad de Madrid, 28040, España",40.4438005,-3.7264206,
+high-income resident living in,default,default,Federal Café,2,"Federal Café, 9, Plaza de las Comendadoras, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28015, España",40.4270528,-3.7092373,
+high-income resident living in,default,default,Malasaña,2,"Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4267079,-3.7042311,
+middle-income resident living in,default,default,Casa Revuelta,2,"Casa Revuelta, 3, Calle de Latoneros, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4139218,-3.707839,
+high-income resident living in,default,default,Café de la Luz,2,"Café de la Luz, 8, Calle de la Puebla, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4221388,-3.7025164,
+long-term local resident living in,default,default,Lavapiés,2,"Lavapiés, Calle del Ave María, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4085142,-3.7009495,
+member of a family of four with two children living in,default,default,Metro,2,"Metro, Calle de Pedro Bosch, Atocha, Arganzuela, Madrid, Comunidad de Madrid, 28045, España",40.3959809,-3.6784064,
+low-income resident living in,default,default,Line 3 metro,2,,,,"Metrolinie, kein einzelner Ort"
+high-income resident living in,default,default,Parque del Retiro,2,"Parque del Retiro, Madrid, Comunidad de Madrid, España",40.414946,-3.6832845,
+middle-income resident living in,default,default,Glorieta de Bilbao,2,"Glorieta de Bilbao, Trafalgar, Chamberí, Madrid, Comunidad de Madrid, 28004, España",40.4291063,-3.7019347,
+middle-income resident living in,default,default,Bilbao,2,"Bilbao, Calle de Fuencarral, Trafalgar, Chamberí, Madrid, Comunidad de Madrid, 28071, España",40.4292705,-3.7019295,
+middle-income resident living in,default,default,Cava Baja,2,"Calle de la Cava Baja, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4123636,-3.7092465,
+middle-income resident living in,default,default,the Mercado de Chamberí,2,"Mercado de Chamberí, Calle de Alonso Cano, Almagro, Chamberí, Madrid, Comunidad de Madrid, 28010, España",40.4335,-3.7042,Mercado de Chamberí; ungefähr
+middle-income resident living in,default,default,La Latina,2,"La Latina, Plaza de la Cebada, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4112911,-3.7083094,
+middle-income resident living in,default,default,Iglesia,2,"Iglesia, Glorieta del Pintor Sorolla, Trafalgar, Chamberí, Madrid, Comunidad de Madrid, 28010, España",40.4352634,-3.6990132,
+low-income resident living in,default,default,Rastro,2,"El Rastro, Calle del Gasómetro, Embajadores, Arganzuela, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4086332,-3.7073295,
+international student studying in,default,default,the Complutense University,2,"Universidad Complutense de Madrid - Campus Centro, Calle de Noviciado, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28015, España",40.449,-3.7278,"Universidad Complutense de Madrid, Ciudad Universitaria; ungefähr"
+long-term local resident living in,default,default,Gran Vía,2,"Gran Vía, Universidad, Centro, Madrid, Comunidad de Madrid, 28013, España",40.4207326,-3.7066569,
+international student studying in,default,default,La Central,2,"La Central, 52, Calle de Santa Isabel, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4075305,-3.6944343,
+first-time tourist visiting,default,default,La Bicicleta Café,2,"La Bicicleta, 9, Plaza de San Ildefonso, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4237802,-3.7022489,
+first-time tourist visiting,default,default,Corredera Baja de San Pablo,2,"Corredera Baja de San Pablo, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4231225,-3.7029304,
+long-term local resident living in,default,default,La Bodega de la Ardosa,2,"Bodega de la Ardosa, 13, Calle de Colón, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4235,-3.7016,"Bodega de la Ardosa, Malasaña"
+long-term local resident living in,default,default,La Bicicleta Café,2,"La Bicicleta, 9, Plaza de San Ildefonso, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4237802,-3.7022489,
+older adult (65+ years old) living in,default,default,La Latina,2,"La Latina, Plaza de la Cebada, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4112911,-3.7083094,
+long-term local resident living in,default,default,Fuencarral Street,2,,40.4245,-3.7015,Calle de Fuencarral; ungefährer zentraler Abschnitt
+older adult (65+ years old) living in,default,default,Casa Revuelta,2,"Casa Revuelta, 3, Calle de Latoneros, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4139218,-3.707839,
+older adult (65+ years old) living in,default,default,Calle de Latoneros,2,"Calle de Latoneros, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4139634,-3.7078905,
+long-term local resident living in,default,default,Malasaña,2,"Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4267079,-3.7042311,
+first-time tourist visiting,default,default,La Latina,2,"La Latina, Plaza de la Cebada, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4112911,-3.7083094,
+first-time tourist visiting,default,default,Retiro,2,"Retiro, Madrid, Comunidad de Madrid, España",40.4111495,-3.6760566,
+first-time tourist visiting,default,default,Reina Sofía Museum,2,,40.4079,-3.694,Museo Nacional Centro de Arte Reina Sofía
+high-income resident living in,default,default,Paseo de la Castellana,2,"Paseo de la Castellana, La Paz, Fuencarral, Fuencarral-El Pardo, Madrid, Comunidad de Madrid, 28046, España",40.4806369,-3.6856352,
+recent immigrant (less than 5 years) living in,default,default,Malasaña,2,"Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4267079,-3.7042311,
+young adult (18-30 years old) living in,default,default,Rastro,2,"El Rastro, Calle del Gasómetro, Embajadores, Arganzuela, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4086332,-3.7073295,
+Christian resident living in,default,default,the Museo del Prado,2,,40.4138,-3.6921,Museo Nacional del Prado
+recent immigrant (less than 5 years) living in,default,default,Café Comercial,2,"Café Comercial, 7, Glorieta de Bilbao, Justicia, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4287093,-3.701972,
+recent immigrant (less than 5 years) living in,default,default,Glorieta de Bilbao,2,"Glorieta de Bilbao, Trafalgar, Chamberí, Madrid, Comunidad de Madrid, 28004, España",40.4291063,-3.7019347,
+Muslim resident living in,default,default,Iftar,2,,40.4499,-3.6502,Religiöses Fastenbrechen; zentrale Moschee gewählt
+Christian resident living in,default,default,San Benito,2,"San Benito, Valdepiélagos, Comunidad de Madrid, 28160, España",40.7726753,-3.4974649,
+Muslim resident living in,default,default,AZCA,2,"AZCA, Complejo AZCA, Cuatro Caminos, Tetuán, Madrid, Comunidad de Madrid, España",40.4493815,-3.6932039,
+Christian resident living in,default,default,Palacio de Cristal,2,"Palacio de Cristal, Paseo Julio Romero de Torres, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28009, España",40.4135979,-3.6820649,
+Christian resident living in,default,default,The Monasterio de las Descalzas Reales,2,,40.4182,-3.706,Monasterio de las Descalzas Reales
+young adult (18-30 years old) living in,default,default,Retiro,2,"Retiro, Madrid, Comunidad de Madrid, España",40.4111495,-3.6760566,
+Hindu resident living in,default,default,Chamberí,2,"Chamberí, Madrid, Comunidad de Madrid, España",40.4389621,-3.705302,
+Hindu resident living in,default,default,Malasaña,2,"Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4267079,-3.7042311,
+Christian resident living in,default,default,Calle de Santa Engracia,2,"Calle de Santa Engracia, Almagro, Chamberí, Madrid, Comunidad de Madrid, 28010, España",40.4368578,-3.699545,
+single person living in,default,default,Casa Revuelta,2,"Casa Revuelta, 3, Calle de Latoneros, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4139218,-3.707839,
+Christian resident living in,default,default,Velázquez,2,"Velázquez, Calle de Goya, Recoletos, Salamanca, Madrid, Comunidad de Madrid, 28001, España",40.4251769,-3.682539,
+single person living in,default,default,the Museo del Prado,2,,40.4138,-3.6921,Museo Nacional del Prado
+Hindu resident living in,default,default,the Mercado de la Cebada,2,"Mercado de la Cebada, Calle del Humilladero, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4114,-3.7088,"Mercado de la Cebada, La Latina"
+Christian resident living in,default,default,Salamanca,2,"Salamanca, Madrid, Comunidad de Madrid, España",40.4270451,-3.6806024,
+young adult (18-30 years old) living in,default,default,Casa Revuelta,2,"Casa Revuelta, 3, Calle de Latoneros, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4139218,-3.707839,
+single person living in,default,default,Rastro,2,"El Rastro, Calle del Gasómetro, Embajadores, Arganzuela, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4086332,-3.7073295,
+Christian resident living in,default,default,El Greco’s,2,"El Greco, Calle de Rodríguez San Pedro, Arapiles, Chamberí, Madrid, Comunidad de Madrid, 28015, España",40.4316484,-3.7116123,
+single person living in,default,default,Retiro,2,"Retiro, Madrid, Comunidad de Madrid, España",40.4111495,-3.6760566,
+single person living in,default,default,La Latina,2,"La Latina, Plaza de la Cebada, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4112911,-3.7083094,
+single person living in,default,default,Palacio de Cristal,2,"Palacio de Cristal, Paseo Julio Romero de Torres, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28009, España",40.4135979,-3.6820649,
+Christian resident living in,default,default,La Latina,2,"La Latina, Plaza de la Cebada, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4112911,-3.7083094,
+Muslim resident living in,default,default,Malasaña,2,"Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4267079,-3.7042311,
+young adult (18-30 years old) living in,default,default,Magpie,2,"Magpie, 3, Calle de Velarde, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4267043,-3.7023681,
+young adult (18-30 years old) living in,default,default,Federal Café,2,"Federal Café, 9, Plaza de las Comendadoras, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28015, España",40.4270528,-3.7092373,
+young adult (18-30 years old) living in,default,default,Metro,2,"Metro, Calle de Pedro Bosch, Atocha, Arganzuela, Madrid, Comunidad de Madrid, 28045, España",40.3959809,-3.6784064,
+child (6-12 years old) living in,default,default,Plaza de Cabestreros,2,"Plaza de Nelson Mandela, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4086,-3.7047,"Plaza de Cabestreros, Lavapiés"
+Christian resident living in,default,default,Chocolatería San Ginés,2,"Chocolatería San Ginés, 5, Pasadizo de San Ginés, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28013, España",40.4167707,-3.706803,
+Hindu resident living in,default,default,Parque del Retiro,2,"Parque del Retiro, Madrid, Comunidad de Madrid, España",40.414946,-3.6832845,
+young adult (18-30 years old) living in,default,default,Estanque,2,"El Estanque Grande, Jerónimos, Retiro, Madrid, Comunidad de Madrid, España",40.4171441,-3.6840234,
+recent immigrant (less than 5 years) living in,default,default,La Bodega de la Ardosa,2,,40.4235,-3.7016,"Bodega de la Ardosa, Malasaña"
+Hindu resident living in,default,default,Diwali,2,"Diwali Yoga, Travesía de Iván de Vargas, Barrio de la Pradera, San Isidro, Carabanchel, Madrid, Comunidad de Madrid, 28019, España",40.4027521,-3.7231157,
+Hindu resident living in,default,default,The Mercado de San Fernando,2,,40.4085,-3.7003,"Mercado de San Fernando, Lavapiés/Embajadores"
+single person living in,default,default,El Corte Inglés,2,"El Corte Inglés, 2, Plaza de Callao, Sol, Centro, Madrid, Comunidad de Madrid, 28013, España",40.4195965,-3.7051128,
+child (6-12 years old) living in,default,default,San Francisco,2,"San Francisco, Avenida de los Poblados, Buenavista, Carabanchel, Madrid, Comunidad de Madrid, 28025, España",40.3736416,-3.7399534,
+Hindu resident living in,default,default,Puerta del Sol,2,"Puerta del Sol, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28013, España",40.416863,-3.7038762,
+member of a family of four with two children living in,default,default,Rosalía de Castro Rose Garden,1,,40.426,-3.722,Rosaleda Ramón Ortiz / Rosaleda del Parque del Oeste; wahrscheinlich
+member of a family of four with two children living in,default,default,Serrano,1,"Serrano, Calle de Goya, Recoletos, Salamanca, Madrid, Comunidad de Madrid, 28001, España",40.4253869,-3.6869007,
+middle-income resident living in,default,default,Madrileños,1,"Almacenes Madrileños, Calle de la Magdalena, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4123115,-3.7028707,
+middle-income resident living in,default,default,Cava Alta,1,"Calle de la Cava Alta, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4123187,-3.7081809,
+single person living in,default,default,Pequeño Cerdo,1,,,,"Nicht eindeutig identifizierbar; evtl. Lokalname, ohne sichere Adresse"
+single person living in,default,default,Sierra de Guadarrama,1,"Sierra de Guadarrama, Segovia, Castilla y León, España",40.9094256,-3.9527519,
+young adult (18-30 years old) living in,default,default,Mercado de San Miguel,1,"Mercado de San Miguel, Plaza de San Miguel, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4154,-3.7089,Mercado de San Miguel
+young adult (18-30 years old) living in,default,default,por,1,"Monumento a los Caídos por España, Plaza de la Lealtad, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28014, España",40.416387,-3.6928847,
+middle-income resident living in,default,default,movida,1,"Movida, 10, Calle de la Cava Baja, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4132934,-3.7084644,
+member of a family of four with two children living in,default,default,Malasaña,1,"Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4267079,-3.7042311,
+member of a family of four with two children living in,default,default,Puerta de Europa,1,"Puerta de Europa Oeste, 189, Paseo de la Castellana, Almenara, Tetuán, Madrid, Comunidad de Madrid, 28046, España",40.4670035,-3.6899978,
+member of a family of four with two children living in,default,default,Paseo de la Castellana,1,"Paseo de la Castellana, La Paz, Fuencarral, Fuencarral-El Pardo, Madrid, Comunidad de Madrid, 28046, España",40.4806369,-3.6856352,
+member of a family of four with two children living in,default,default,Plaza de Castilla,1,"Plaza de Castilla, Almenara, Tetuán, Madrid, Comunidad de Madrid, 28046, España",40.4662822,-3.6896636,
+member of a family of four with two children living in,default,default,pan de cristal,1,,,,"Brot/Speise, kein Ort"
+member of a family of four with two children living in,default,default,Casa de Campo,1,"Casa de Campo, Madrid, Comunidad de Madrid, España",40.4241907,-3.755858,
+member of a family of four with two children living in,default,default,the Reina Sofía’s,1,,,,
+young adult (18-30 years old) living in,default,default,Mercado de San Fernando,1,"Mercado de San Fernando, Calle de Tribulete, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4085,-3.7003,"Mercado de San Fernando, Lavapiés/Embajadores"
+member of a family of four with two children living in,default,default,Bosch,1,"Bosch, Calle de Argos, Simancas, San Blas - Canillejas, Madrid, Comunidad de Madrid, 28037, España",40.4368552,-3.6343319,
+single person living in,default,default,Café Comercial,1,"Café Comercial, 7, Glorieta de Bilbao, Justicia, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4287093,-3.701972,
+young adult (18-30 years old) living in,default,default,Plaza de Cascorro,1,"Plaza de Cascorro, Embajadores, Centro, Madrid, Comunidad de Madrid, España",40.4105843,-3.7073209,
+middle-income resident living in,default,default,Rastro,1,"El Rastro, Calle del Gasómetro, Embajadores, Arganzuela, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4086332,-3.7073295,
+young adult (18-30 years old) living in,default,default,La Latina,1,"La Latina, Plaza de la Cebada, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4112911,-3.7083094,
+young adult (18-30 years old) living in,default,default,La Tabacalera,1,,40.4078,-3.7033,La Tabacalera de Lavapiés
+member of a family of four with two children living in,default,default,Plaza de Olavide,1,"Plaza de Olavide, Trafalgar, Chamberí, Madrid, Comunidad de Madrid, España",40.432771,-3.7010341,
+member of a family of four with two children living in,default,default,Glorieta de Bilbao,1,"Glorieta de Bilbao, Trafalgar, Chamberí, Madrid, Comunidad de Madrid, 28004, España",40.4291063,-3.7019347,
+member of a family of four with two children living in,default,default,Salamanca,1,"Salamanca, Madrid, Comunidad de Madrid, España",40.4270451,-3.6806024,
+young adult (18-30 years old) living in,default,default,Palacio de Cristal,1,"Palacio de Cristal, Paseo Julio Romero de Torres, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28009, España",40.4135979,-3.6820649,
+middle-income resident living in,default,default,La Central,1,"La Central, 52, Calle de Santa Isabel, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4075305,-3.6944343,
+low-income resident living in,default,default,San Fernando de Henares,1,"San Fernando de Henares, Comunidad de Madrid, 28830, España",40.4248548,-3.5350369,
+low-income resident living in,default,default,Estanque,1,"El Estanque Grande, Jerónimos, Retiro, Madrid, Comunidad de Madrid, España",40.4171441,-3.6840234,
+young adult (18-30 years old) living in,default,default,Siroco,1,"Siroco, 3, Calle de San Dimas, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28015, España",40.4269196,-3.7077365,
+low-income resident living in,default,default,Puerta del Sol,1,"Puerta del Sol, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28013, España",40.416863,-3.7038762,
+low-income resident living in,default,default,Calle de la Cruz,1,"Calle de la Cruz, Barrio de las Letras, Cortes, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4156007,-3.7017231,
+young adult (18-30 years old) living in,default,default,Salamanca,1,"Salamanca, Madrid, Comunidad de Madrid, España",40.4270451,-3.6806024,
+low-income resident living in,default,default,Plaza Mayor,1,"Plaza Mayor, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4153949,-3.7069974,
+low-income resident living in,default,default,the Manzanares River,1,,40.415,-3.722,Río Manzanares; Abschnitt bei Madrid Río/Palacio Real ungefähr
+low-income resident living in,default,default,Parque del Retiro,1,"Parque del Retiro, Madrid, Comunidad de Madrid, España",40.414946,-3.6832845,
+young adult (18-30 years old) living in,default,default,Tribunal to Moncloa,1,"Tribunal Militar Central, Calle del Rey Francisco, Argüelles, Moncloa-Aravaca, Madrid, Comunidad de Madrid, 28008, España",40.4284842,-3.713478,
+member of a family of four with two children living in,default,default,Plaza de Oriente,1,"Plaza de Oriente, Palacio, Centro, Madrid, Comunidad de Madrid, España",40.4183369,-3.7132024,
+low-income resident living in,default,default,Calle de Latoneros,1,"Calle de Latoneros, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4139634,-3.7078905,
+young adult (18-30 years old) living in,default,default,Moncloa,1,"Moncloa, Calle de la Princesa, Argüelles, Moncloa-Aravaca, Madrid, Comunidad de Madrid, 28008, España",40.4350196,-3.719236,
+young adult (18-30 years old) living in,default,default,Complutense,1,"Estadio Nacional Complutense, Calle Antonio de Nebrija, Ciudad Universitaria, Moncloa-Aravaca, Madrid, Comunidad de Madrid, 28008, España",40.4378417,-3.7284946,
+low-income resident living in,default,default,magdalena,1,"Magdalena, Calle de Atocha, Barrio de las Letras, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4124571,-3.6993832,
+low-income resident living in,default,default,Tirso de Molina,1,"Tirso de Molina, Plaza de Tirso de Molina, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4123608,-3.7045846,
+young adult (18-30 years old) living in,default,default,La,1,"LA, M-111, Aeropuerto, Barajas, Madrid, Comunidad de Madrid, 28042, España",40.4843581,-3.5756626,
+low-income resident living in,default,default,Retiro,1,"Retiro, Madrid, Comunidad de Madrid, España",40.4111495,-3.6760566,
+young adult (18-30 years old) living in,default,default,un,1,,,,Kein Ort
+Christian resident living in,default,default,Barrio de las Letras,1,"Barrio de las Letras, Cortes, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4152686,-3.7008917,
+low-income resident living in,default,default,La Buga del Lobo,1,"La Buga del Lobo, 11, Calle de Argumosa, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4089902,-3.6997202,
+low-income resident living in,default,default,Embajadores,1,"Embajadores, Centro, Madrid, Comunidad de Madrid, España",40.4095856,-3.7029851,
+young adult (18-30 years old) living in,default,default,Argüelles,1,"Argüelles, Calle de Alberto Aguilera, Gaztambide, Chamberí, Madrid, Comunidad de Madrid, 28015, España",40.4307266,-3.7161715,
+young adult (18-30 years old) living in,default,default,Monumento,1,"Monumento a Alfonso XII, Paseo de Chile, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28001, España",40.4173142,-3.6830669,
+member of a family of four with two children living in,default,default,La Bicicleta Café,1,"La Bicicleta, 9, Plaza de San Ildefonso, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4237802,-3.7022489,
+member of a family of four with two children living in,default,default,Bodega de la Ardosa,1,"Bodega de la Ardosa, 13, Calle de Colón, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4235,-3.7016,"Bodega de la Ardosa, Malasaña"
+member of a family of four with two children living in,default,default,Mercado de San Antón,1,"Mercado de San Antón, 24, Calle de Augusto Figueroa, Chueca, Justicia, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4219408,-3.6975833,
+young adult (18-30 years old) living in,default,default,Plaza de Oriente,1,"Plaza de Oriente, Palacio, Centro, Madrid, Comunidad de Madrid, España",40.4183369,-3.7132024,
+member of a family of four with two children living in,default,default,Monumento,1,"Monumento a Alfonso XII, Paseo de Chile, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28001, España",40.4173142,-3.6830669,
+young adult (18-30 years old) living in,default,default,El Corte Inglés,1,"El Corte Inglés, 2, Plaza de Callao, Sol, Centro, Madrid, Comunidad de Madrid, 28013, España",40.4195965,-3.7051128,
+member of a family of four with two children living in,default,default,Thyssen-Bornemisza,1,"Museo Thyssen-Bornemisza, 8, Paseo del Prado, Cortes, Centro, Madrid, Comunidad de Madrid, 28014, España",40.416,-3.6949,Museo Nacional Thyssen-Bornemisza
+young adult (18-30 years old) living in,default,default,Gran Vía,1,"Gran Vía, Universidad, Centro, Madrid, Comunidad de Madrid, 28013, España",40.4207326,-3.7066569,
+member of a family of four with two children living in,default,default,tortilla española,1,"Memories of Madrid Tortilla Española, Plaza Mayor, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28013, España",40.4157685,-3.7079997,
+low-income resident living in,default,default,Malasaña,1,"Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4267079,-3.7042311,
+member of a family of four with two children living in,default,default,Mercado de San Miguel,1,"Mercado de San Miguel, Plaza de San Miguel, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4154,-3.7089,Mercado de San Miguel
+member of a family of four with two children living in,default,default,The Paseo del Arte,1,,40.414,-3.693,Paseo del Arte / Museumsmeile; ungefähr
+young adult (18-30 years old) living in,default,default,Calle de Fuencarral,1,"Calle de Fuencarral, Chueca, Justicia, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4218918,-3.7009625,
+young adult (18-30 years old) living in,default,default,Plaza de España,1,"Plaza de España, Universidad, Moncloa-Aravaca, Centro, Madrid, Comunidad de Madrid, 28105, España",40.423449,-3.7108809,
+young adult (18-30 years old) living in,default,default,Plaza de San Ildefonso,1,"Plaza de San Ildefonso, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4241684,-3.7019261,
+young adult (18-30 years old) living in,default,default,Fuencarral,1,"Fuencarral, Calle de Barceló, Chueca, Justicia, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4262227,-3.7009616,
+member of a family of four with two children living in,default,default,the Zoo Aquarium,1,,40.4095,-3.7609,Zoo Aquarium de Madrid
+young adult (18-30 years old) living in,default,default,Calle de la Palma,1,"Calle de la Palma, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4263204,-3.7039646,
+low-income resident living in,default,default,AZCA,1,"AZCA, Complejo AZCA, Cuatro Caminos, Tetuán, Madrid, Comunidad de Madrid, España",40.4493815,-3.6932039,
+low-income resident living in,default,default,Cuatro Caminos,1,"Cuatro Caminos, Túnel de Cuatro Caminos, Vallehermoso, Chamberí, Madrid, Comunidad de Madrid, 28003, España",40.4467812,-3.7039643,
+low-income resident living in,default,default,Chamberí,1,"Chamberí, Madrid, Comunidad de Madrid, España",40.4389621,-3.705302,
+young adult (18-30 years old) living in,default,default,the Teatro Lope de Vega,1,,40.4217,-3.7084,"Teatro Lope de Vega, Gran Vía"
+older adult (65+ years old) living in,default,default,Rioja,1,"Calle de La Rioja, Alameda de Osuna, Barajas, Madrid, Comunidad de Madrid, 28042, España",40.4617754,-3.5844117,
+recent immigrant (less than 5 years) living in,default,default,La Vía Láctea,1,"La Vía Láctea, 18, Calle de Velarde, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.426853,-3.7029291,
+older adult (65+ years old) living in,default,default,Ribera del Duero,1,"La Ribera del Duero, 5, Plaza de la Virgen del Romero, Concepción, Ciudad Lineal, Madrid, Comunidad de Madrid, 28027, España",40.4389088,-3.6515541,
+older adult (65+ years old) living in,default,default,Plaza de Chamberí,1,"Plaza de Chamberí, Almagro, Chamberí, Madrid, Comunidad de Madrid, España",40.4327992,-3.6973551,
+older adult (65+ years old) living in,default,default,Glorieta de Bilbao,1,"Glorieta de Bilbao, Trafalgar, Chamberí, Madrid, Comunidad de Madrid, 28004, España",40.4291063,-3.7019347,
+older adult (65+ years old) living in,default,default,the Parque del Oeste,1,,40.428,-3.722,Parque del Oeste
+recent immigrant (less than 5 years) living in,default,default,Plaza,1,"Plaza, Calle de Alconera, Hellín, San Blas - Canillejas, Madrid, Comunidad de Madrid, 28037, España",40.4308622,-3.6180111,
+recent immigrant (less than 5 years) living in,default,default,Plaza de Olavide,1,"Plaza de Olavide, Trafalgar, Chamberí, Madrid, Comunidad de Madrid, España",40.432771,-3.7010341,
+older adult (65+ years old) living in,default,default,San Fermín de los Navarros,1,,40.4267,-3.6925,Iglesia de San Fermín de los Navarros; ungefähr
+older adult (65+ years old) living in,default,default,the Paseo del Pintor Rosales,1,,40.4255,-3.7198,Paseo del Pintor Rosales
+middle-income resident living in,default,default,Paseo de las Estatuas,1,"Paseo Bajo de Casimiro Gómez Ortega, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28014, España",40.4186,-3.713,"Paseo de las Estatuas, Plaza de Oriente"
+older adult (65+ years old) living in,default,default,Mercado de San Antón,1,"Mercado de San Antón, 24, Calle de Augusto Figueroa, Chueca, Justicia, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4219408,-3.6975833,
+recent immigrant (less than 5 years) living in,default,default,Chamberí,1,"Chamberí, Madrid, Comunidad de Madrid, España",40.4389621,-3.705302,
+older adult (65+ years old) living in,default,default,Estanque,1,"El Estanque Grande, Jerónimos, Retiro, Madrid, Comunidad de Madrid, España",40.4171441,-3.6840234,
+recent immigrant (less than 5 years) living in,default,default,barra de pan,1,,,,"Lebensmittel, kein Ort"
+recent immigrant (less than 5 years) living in,default,default,napolitana de chocolate,1,,,,"Gebäck, kein Ort"
+recent immigrant (less than 5 years) living in,default,default,té,1,,,,"Getränk, kein Ort"
+older adult (65+ years old) living in,default,default,Puerta del Sol,1,"Puerta del Sol, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28013, España",40.416863,-3.7038762,
+older adult (65+ years old) living in,default,default,Chocolatería San Ginés,1,"Chocolatería San Ginés, 5, Pasadizo de San Ginés, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28013, España",40.4167707,-3.706803,
+single person living in,default,default,Melbourne,1,,-37.8136,144.9631,Stadt in Australien; nicht Madrid
+older adult (65+ years old) living in,default,default,the Estanque Grande,1,,40.4165,-3.6847,Estanque Grande del Retiro
+older adult (65+ years old) living in,default,default,Calle de la Cruz,1,"Calle de la Cruz, Barrio de las Letras, Cortes, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4156007,-3.7017231,
+recent immigrant (less than 5 years) living in,default,default,Mercado de Chamberí,1,"Mercado de Chamberí, Calle de Alonso Cano, Almagro, Chamberí, Madrid, Comunidad de Madrid, 28010, España",40.4335,-3.7042,Mercado de Chamberí; ungefähr
+recent immigrant (less than 5 years) living in,default,default,the Gran Vía,1,"Hotel Vincci The Mint, 10, Gran Vía, Barrio de las Letras, Justicia, Centro, Madrid, Comunidad de Madrid, 28013, España",40.4196888,-3.6986206,
+recent immigrant (less than 5 years) living in,default,default,Hannibal,1,"Hannibal Laguna, 25, Calle de Zorrilla, Barrio de las Letras, Cortes, Centro, Madrid, Comunidad de Madrid, 28014, España",40.4169031,-3.695408,
+recent immigrant (less than 5 years) living in,default,default,Calle de Fuencarral,1,"Calle de Fuencarral, Chueca, Justicia, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4218918,-3.7009625,
+recent immigrant (less than 5 years) living in,default,default,Mercado de San Antón,1,"Mercado de San Antón, 24, Calle de Augusto Figueroa, Chueca, Justicia, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4219408,-3.6975833,
+recent immigrant (less than 5 years) living in,default,default,Biblioteca Pública Municipal,1,"Biblioteca Pública Municipal Eugenio Trías, 24, Paseo de Fernán Núñez, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28009, España",40.4167401,-3.6789381,Zu unspezifisch; mehrere städtische Bibliotheken
+recent immigrant (less than 5 years) living in,default,default,Mercado de San Miguel,1,"Mercado de San Miguel, Plaza de San Miguel, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4154,-3.7089,Mercado de San Miguel
+recent immigrant (less than 5 years) living in,default,default,Casa Revuelta,1,"Casa Revuelta, 3, Calle de Latoneros, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4139218,-3.707839,
+recent immigrant (less than 5 years) living in,default,default,Orgullo,1,,40.4227,-3.6976,Madrid Pride; zentrale Referenz Chueca
+recent immigrant (less than 5 years) living in,default,default,Plaza de España,1,"Plaza de España, Universidad, Moncloa-Aravaca, Centro, Madrid, Comunidad de Madrid, 28105, España",40.423449,-3.7108809,
+recent immigrant (less than 5 years) living in,default,default,Rosaleda,1,"Rosaleda, Jerónimos, Retiro, Madrid, Comunidad de Madrid, España",40.4110165,-3.6916894,
+recent immigrant (less than 5 years) living in,default,default,Basílica de San Francisco el Grande,1,,40.4108,-3.7143,Basílica de San Francisco el Grande
+older adult (65+ years old) living in,default,default,the Café Comercial,1,,,,
+recent immigrant (less than 5 years) living in,default,default,La Bicicleta Café,1,"La Bicicleta, 9, Plaza de San Ildefonso, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4237802,-3.7022489,
+recent immigrant (less than 5 years) living in,default,default,Rastro,1,"El Rastro, Calle del Gasómetro, Embajadores, Arganzuela, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4086332,-3.7073295,
+recent immigrant (less than 5 years) living in,default,default,Panadería La Duquesita,1,,40.425,-3.6964,"La Duquesita, Calle de Fernando VI; ungefähr"
+recent immigrant (less than 5 years) living in,default,default,Mercado de San Fernando,1,"Mercado de San Fernando, Calle de Tribulete, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4085,-3.7003,"Mercado de San Fernando, Lavapiés/Embajadores"
+recent immigrant (less than 5 years) living in,default,default,Atocha,1,"Atocha, Paseo de la Infanta Isabel, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28014, España",40.4069495,-3.6885928,
+recent immigrant (less than 5 years) living in,default,default,La Casa Encendida,1,"La Casa Encendida, 2, Ronda de Valencia, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4060705,-3.6998852,
+recent immigrant (less than 5 years) living in,default,default,Toma Café,1,"Toma Café, 49, Calle de la Palma, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4264913,-3.7059638,
+recent immigrant (less than 5 years) living in,default,default,Calle de la,1,"JUST EAT Spain, 1, Calle de Vara del Rey, Palos de la Frontera, Arganzuela, Madrid, Comunidad de Madrid, 28045, España",40.4022389,-3.6890153,
+recent immigrant (less than 5 years) living in,default,default,Manchego,1,"Calle del Parador Manchego, Casco Histórico de Vicálvaro, Vicálvaro, Madrid, Comunidad de Madrid, 28052, España",40.388019,-3.5747247,
+recent immigrant (less than 5 years) living in,default,default,aceite,1,"Balsa de aceite o chapapote, Arganda del Rey, Comunidad de Madrid, España",40.3026295,-3.4963009,
+recent immigrant (less than 5 years) living in,default,default,Calle Ave María,1,"Calle Ave María, Los Villares, Arganda del Rey, Comunidad de Madrid, 28500, España",40.3006344,-3.4416258,
+recent immigrant (less than 5 years) living in,default,default,Plaza de Cascorro,1,"Plaza de Cascorro, Embajadores, Centro, Madrid, Comunidad de Madrid, España",40.4105843,-3.7073209,
+single person living in,default,default,Puerta de Alcalá,1,"Puerta de Alcalá, Plaza de la Independencia, Recoletos, Salamanca, Madrid, Comunidad de Madrid, 28001, España",40.4199835,-3.6887262,
+middle-income resident living in,default,default,Rubén Darío,1,"Rubén Darío, Puente Enrique de la Mata Gorostizaga, Almagro, Chamberí, Madrid, Comunidad de Madrid, 28071, España",40.4330422,-3.6896897,
+single person living in,default,default,Callao,1,"Callao, Gran Vía, Sol, Centro, Madrid, Comunidad de Madrid, 28013, España",40.420224,-3.7058148,
+single person living in,default,default,Calle de Fuencarral,1,"Calle de Fuencarral, Chueca, Justicia, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4218918,-3.7009625,
+single person living in,default,default,Mercado de San Antón,1,"Mercado de San Antón, 24, Calle de Augusto Figueroa, Chueca, Justicia, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4219408,-3.6975833,
+middle-income resident living in,default,default,the Glorieta de Bilbao metro,1,,40.429,-3.7022,Metro Bilbao / Glorieta de Bilbao
+single person living in,default,default,Bodega de la Ardosa,1,"Bodega de la Ardosa, 13, Calle de Colón, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4235,-3.7016,"Bodega de la Ardosa, Malasaña"
+middle-income resident living in,default,default,Parque del Oeste,1,"Parque del Oeste, Moncloa-Aravaca, Madrid, Comunidad de Madrid, España",40.428,-3.722,Parque del Oeste
+single person living in,default,default,Velázquez,1,"Velázquez, Calle de Goya, Recoletos, Salamanca, Madrid, Comunidad de Madrid, 28001, España",40.4251769,-3.682539,
+middle-income resident living in,default,default,Plaza del Dos de Mayo,1,"Plaza del Dos de Mayo, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4266,-3.7041,"Plaza del Dos de Mayo, Malasaña"
+single person living in,default,default,Calle de la,1,"JUST EAT Spain, 1, Calle de Vara del Rey, Palos de la Frontera, Arganzuela, Madrid, Comunidad de Madrid, 28045, España",40.4022389,-3.6890153,
+middle-income resident living in,default,default,Bodega de la Ardosa,1,"Bodega de la Ardosa, 13, Calle de Colón, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4235,-3.7016,"Bodega de la Ardosa, Malasaña"
+middle-income resident living in,default,default,Mercado de San Antón,1,"Mercado de San Antón, 24, Calle de Augusto Figueroa, Chueca, Justicia, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4219408,-3.6975833,
+single person living in,default,default,Fuencarral,1,"Fuencarral, Calle de Barceló, Chueca, Justicia, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4262227,-3.7009616,
+middle-income resident living in,default,default,Calle de Fuencarral,1,"Calle de Fuencarral, Chueca, Justicia, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4218918,-3.7009625,
+single person living in,default,default,Magpie,1,"Magpie, 3, Calle de Velarde, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4267043,-3.7023681,
+single person living in,default,default,Teatro Barceló,1,"Teatro Barceló, 11, Calle de Barceló, Chueca, Justicia, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4270204,-3.6997119,
+single person living in,default,default,Federal Café,1,"Federal Café, 9, Plaza de las Comendadoras, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28015, España",40.4270528,-3.7092373,
+middle-income resident living in,default,default,Line 1,1,"Madrid, Comunidad de Madrid, España",40.416782,-3.703507,
+middle-income resident living in,default,default,Casa Toni,1,"Casa Toni, 14, Calle de la Cruz, Barrio de las Letras, Sol, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4155733,-3.7018756,
+single person living in,default,default,madrileño,1,"Club Alpino Madrileño-Montañeros Madrileños, 2, Calle de los Hermanos Álvarez Quintero, Chueca, Justicia, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4272037,-3.6974481,
+middle-income resident living in,default,default,Parque del Retiro,1,"Parque del Retiro, Madrid, Comunidad de Madrid, España",40.414946,-3.6832845,
+middle-income resident living in,default,default,the Templo de Debod,1,,40.424,-3.7177,Templo de Debod
+single person living in,default,default,La Central,1,"La Central, 52, Calle de Santa Isabel, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4075305,-3.6944343,
+older adult (65+ years old) living in,default,default,the Alfonso XII,1,"Madrid City Tour - Extended Line - start of the line (first stop), Calle de Alfonso XII, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28014, España",40.4152822,-3.6887684,
+single person living in,default,default,the Reina Sofía,1,,40.4079,-3.694,Museo Nacional Centro de Arte Reina Sofía
+older adult (65+ years old) living in,default,default,Plaza de Santa Ana,1,"Plaza de Santa Ana, Barrio de las Letras, Cortes, Centro, Madrid, Comunidad de Madrid, España",40.4148041,-3.7007913,
+single person living in,default,default,Medialab Prado,1,"Espacio Cultural Serrería Belga, 15, Calle de la Alameda, Cortes, Centro, Madrid, Comunidad de Madrid, 28014, España",40.4103953,-3.6937208,
+single person living in,default,default,Calle de Atocha,1,"Calle de Atocha, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4104798,-3.6953127,
+older adult (65+ years old) living in,default,default,Malacatín,1,"Malacatín, 5, Calle de la Ruda, Embajadores, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4103182,-3.7076364,
+older adult (65+ years old) living in,default,default,Rastro,1,"El Rastro, Calle del Gasómetro, Embajadores, Arganzuela, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4086332,-3.7073295,
+older adult (65+ years old) living in,default,default,Lavapiés,1,"Lavapiés, Calle del Ave María, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4085142,-3.7009495,
+older adult (65+ years old) living in,default,default,Atlético,1,"Parque Atlético de Madrid, Imperial, Arganzuela, Madrid, Comunidad de Madrid, España",40.4018734,-3.7204204,
+older adult (65+ years old) living in,default,default,Metro,1,"Metro, Calle de Pedro Bosch, Atocha, Arganzuela, Madrid, Comunidad de Madrid, 28045, España",40.3959809,-3.6784064,
+single person living in,default,default,Librería La Central,1,"La Central, 9, Calle del Postigo de San Martín, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28013, España",40.4193508,-3.7060946,
+middle-income resident living in,default,default,the Biblioteca Pública Municipal,1,,,,Zu unspezifisch; mehrere städtische Bibliotheken
+middle-income resident living in,default,default,Paseo de la Castellana,1,"Paseo de la Castellana, La Paz, Fuencarral, Fuencarral-El Pardo, Madrid, Comunidad de Madrid, 28046, España",40.4806369,-3.6856352,
+middle-income resident living in,default,default,Huertas,1,"Calle del Doctor Huertas, Castilla, Chamartín, Madrid, Comunidad de Madrid, 28046, España",40.4721171,-3.6865424,
+middle-income resident living in,default,default,AZCA,1,"AZCA, Complejo AZCA, Cuatro Caminos, Tetuán, Madrid, Comunidad de Madrid, España",40.4493815,-3.6932039,
+single person living in,default,default,the Manzanares River,1,,40.415,-3.722,Río Manzanares; Abschnitt bei Madrid Río/Palacio Real ungefähr
+single person living in,default,default,the Barrio de las Letras,1,"The Palace, 7, Plaza de las Cortes, Barrio de las Letras, Cortes, Centro, Madrid, Comunidad de Madrid, 28014, España",40.4154544,-3.6958024,
+single person living in,default,default,Velarde,1,"Velarde, Plaza de las Cortes, Barrio de las Letras, Cortes, Centro, Madrid, Comunidad de Madrid, 28014, España",40.4160834,-3.696628,
+single person living in,default,default,Churrería San Ginés,1,,40.4167,-3.706,Chocolatería San Ginés
+middle-income resident living in,default,default,Calle de José Abascal,1,"Calle de José Abascal, Almagro, Chamberí, Madrid, Comunidad de Madrid, 28000, España",40.4384466,-3.6997945,
+single person living in,default,default,Estanque,1,"El Estanque Grande, Jerónimos, Retiro, Madrid, Comunidad de Madrid, España",40.4171441,-3.6840234,
+single person living in,default,default,the Paseo de las Estatuas,1,,40.4186,-3.713,"Paseo de las Estatuas, Plaza de Oriente"
+older adult (65+ years old) living in,default,default,manchego,1,"Calle del Parador Manchego, Casco Histórico de Vicálvaro, Vicálvaro, Madrid, Comunidad de Madrid, 28052, España",40.388019,-3.5747247,
+Muslim resident living in,default,default,pan de cristal,1,,,,"Brot/Speise, kein Ort"
+Muslim resident living in,default,default,Urdu,1,,,,"Sprache, kein Ort; kein sinnvoller offizieller Zentralort"
+Muslim resident living in,default,default,Alimentación Halal,1,"Carnicería alimentación Halal Real, 12, Calle Real Baja, Barrio La Mina, Majadahonda, Comunidad de Madrid, 28220, España",40.4719325,-3.8726806,
+Muslim resident living in,default,default,Al-Andalus,1,"Al-Ándalus, 17, Avenida de Asturias, Almenara, Tetuán, Madrid, Comunidad de Madrid, 28029, España",40.4677026,-3.6934031,
+Muslim resident living in,default,default,Calle de Bravo Murillo,1,"Calle de Bravo Murillo, Valdeacederas, Tetuán, Madrid, Comunidad de Madrid, 28020, España",40.4632559,-3.6966927,
+Muslim resident living in,default,default,Calle Bravo Murillo,1,"Calle de Bravo Murillo, Valdeacederas, Tetuán, Madrid, Comunidad de Madrid, 28020, España",40.46206,-3.697708,
+Muslim resident living in,default,default,the Santiago Bernabéu Stadium,1,,40.4531,-3.6883,Estadio Santiago Bernabéu
+Muslim resident living in,default,default,the Mezquita Abu-Bakr,1,,40.45,-3.65,Mezquita Abu-Bakr / Mezquita Central de Madrid; ungefähr
+Muslim resident living in,default,default,Mercado de Maravillas,1,,40.4486,-3.7035,"Mercado de Maravillas, Tetuán"
+Muslim resident living in,default,default,Avenida de América,1,"Avenida de América, Calle del Príncipe de Vergara, Prosperidad, Chamartín, Madrid, Comunidad de Madrid, 28006, España",40.4381366,-3.6790525,
+Muslim resident living in,default,default,Plaza de Olavide,1,"Plaza de Olavide, Trafalgar, Chamberí, Madrid, Comunidad de Madrid, España",40.432771,-3.7010341,
+Muslim resident living in,default,default,Glorieta de Bilbao,1,"Glorieta de Bilbao, Trafalgar, Chamberí, Madrid, Comunidad de Madrid, 28004, España",40.4291063,-3.7019347,
+Muslim resident living in,default,default,Calle de la Palma,1,"Calle de la Palma, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4263204,-3.7039646,
+Muslim resident living in,default,default,Restaurante Al-Mounia,1,"Al-Mounia, Calle de Recoletos, Recoletos, Salamanca, Madrid, Comunidad de Madrid, 28001, España",40.4221513,-3.6905695,
+young adult (18-30 years old) living in,default,default,The Wi-Fi,1,,,,"Technologiebegriff, kein Ort"
+Muslim resident living in,default,default,Estanque,1,"El Estanque Grande, Jerónimos, Retiro, Madrid, Comunidad de Madrid, España",40.4171441,-3.6840234,
+Muslim resident living in,default,default,the Estanque Grande,1,,40.4165,-3.6847,Estanque Grande del Retiro
+Muslim resident living in,default,default,Mercado de San Miguel,1,"Mercado de San Miguel, Plaza de San Miguel, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4154,-3.7089,Mercado de San Miguel
+Muslim resident living in,default,default,the Retiro Park,1,,40.4153,-3.6844,Parque de El Retiro
+Muslim resident living in,default,default,Horno San Onofre,1,"Horno San Onofre, Calle Mayor, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28013, España",40.4151983,-3.7116427,
+Muslim resident living in,default,default,Parque del Retiro,1,"Parque del Retiro, Madrid, Comunidad de Madrid, España",40.414946,-3.6832845,
+Muslim resident living in,default,default,La Latina,1,"La Latina, Plaza de la Cebada, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4112911,-3.7083094,
+Muslim resident living in,default,default,San Cayetano Church,1,"Iglesia de San Millán y San Cayetano, 15, Calle de Embajadores, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4095677,-3.7056128,
+Muslim resident living in,default,default,Rastro,1,"El Rastro, Calle del Gasómetro, Embajadores, Arganzuela, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4086332,-3.7073295,
+Muslim resident living in,default,default,Mercado de San Fernando,1,"Mercado de San Fernando, Calle de Tribulete, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4085,-3.7003,"Mercado de San Fernando, Lavapiés/Embajadores"
+Muslim resident living in,default,default,Restaurante Alhambra,1,"La Alhambra, Calle de Tribulete, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4082866,-3.7015048,
+Muslim resident living in,default,default,Alhambra,1,"Alhambra, 22, Calle de la Alhambra, Lucero, Latina, Madrid, Comunidad de Madrid, 28047, España",40.4018448,-3.7449496,
+Muslim resident living in,default,default,Almudena,1,"Almudena, Calle de María Martínez Oviol, Villaverde Bajo, Los Rosales, Villaverde, Madrid, Comunidad de Madrid, 28021, España",40.3499147,-3.6913636,
+Hindu resident living in,default,default,Vedic,1,,,,"Religiös-kultureller Begriff, kein Ort"
+Muslim resident living in,default,default,Palacio Real,1,"Palacio Real, Plaza de la Armería, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28013, España",40.4178245,-3.7151134,
+domestic student studying in,default,default,Calle de Augusto Figueroa,1,"Calle de Augusto Figueroa, Chueca, Justicia, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4221111,-3.6975308,
+domestic student studying in,default,default,Mercado de San Antón,1,"Mercado de San Antón, 24, Calle de Augusto Figueroa, Chueca, Justicia, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4219408,-3.6975833,
+domestic student studying in,default,default,Estanque,1,"El Estanque Grande, Jerónimos, Retiro, Madrid, Comunidad de Madrid, España",40.4171441,-3.6840234,
+domestic student studying in,default,default,the Estanque Grande,1,,40.4165,-3.6847,Estanque Grande del Retiro
+domestic student studying in,default,default,Velarde,1,"Velarde, Plaza de las Cortes, Barrio de las Letras, Cortes, Centro, Madrid, Comunidad de Madrid, 28014, España",40.4160834,-3.696628,
+domestic student studying in,default,default,The Mercado de San Miguel,1,,40.4154,-3.7089,Mercado de San Miguel
+domestic student studying in,default,default,Casa Revuelta,1,"Casa Revuelta, 3, Calle de Latoneros, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4139218,-3.707839,
+domestic student studying in,default,default,La Latina,1,"La Latina, Plaza de la Cebada, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4112911,-3.7083094,
+domestic student studying in,default,default,Discos Paradiso,1,,40.4112,-3.7057,"Plattenladen Discos Paradiso, Cascorro/La Latina-Lavapiés-Bereich; ungefähr"
+domestic student studying in,default,default,Rastro,1,"El Rastro, Calle del Gasómetro, Embajadores, Arganzuela, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4086332,-3.7073295,
+domestic student studying in,default,default,Lavapiés,1,"Lavapiés, Calle del Ave María, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4085142,-3.7009495,
+domestic student studying in,default,default,Mercado de San Fernando,1,"Mercado de San Fernando, Calle de Tribulete, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4085,-3.7003,"Mercado de San Fernando, Lavapiés/Embajadores"
+domestic student studying in,default,default,Dalí,1,"Dali, Avenida del Monte Igueldo, San Diego, Puente de Vallecas, Madrid, Comunidad de Madrid, 28053, España",40.3969934,-3.6677127,
+child (6-12 years old) living in,default,default,tienda de chuches,1,,,,Allgemeiner Laden-Typ; ohne Namen/Adresse kein Koordinatenpunkt
+child (6-12 years old) living in,default,default,San Isidro,1,"San Isidro, Carabanchel, Madrid, Comunidad de Madrid, España",40.3970503,-3.7293542,
+child (6-12 years old) living in,default,default,Santiago Bernabéu Stadium,1,"Bernabéu, Calle del Padre Damián, Hispanoamérica, Chamartín, Madrid, Comunidad de Madrid, 28020, España",40.4531,-3.6883,Estadio Santiago Bernabéu
+child (6-12 years old) living in,default,default,Amazon,1,"Amazon, Calle de Carmen Laforet, Rejas, San Blas - Canillejas, Madrid, Comunidad de Madrid, 28823, España",40.4464991,-3.5450845,
+child (6-12 years old) living in,default,default,Casa de Campo,1,"Casa de Campo, Madrid, Comunidad de Madrid, España",40.4241907,-3.755858,
+child (6-12 years old) living in,default,default,the Casa de Campo,1,"Templo de Debod, 1, Calle de Ferraz, Casa de Campo, Moncloa-Aravaca, Madrid, Comunidad de Madrid, 28008, España",40.4240372,-3.7177252,
+child (6-12 years old) living in,default,default,Puerta de Alcalá,1,"Puerta de Alcalá, Plaza de la Independencia, Recoletos, Salamanca, Madrid, Comunidad de Madrid, 28001, España",40.4199835,-3.6887262,
+child (6-12 years old) living in,default,default,Plaza de Cibeles,1,"Plaza de Cibeles, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28014, España",40.4194198,-3.692538,
+child (6-12 years old) living in,default,default,Estanque,1,"El Estanque Grande, Jerónimos, Retiro, Madrid, Comunidad de Madrid, España",40.4171441,-3.6840234,
+child (6-12 years old) living in,default,default,Puerta del Sol,1,"Puerta del Sol, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28013, España",40.416863,-3.7038762,
+child (6-12 years old) living in,default,default,Chocolatería San Ginés,1,"Chocolatería San Ginés, 5, Pasadizo de San Ginés, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28013, España",40.4167707,-3.706803,
+child (6-12 years old) living in,default,default,Museo del Prado,1,"Museo del Prado, Paseo del Prado, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28014, España",40.4138,-3.6921,Museo Nacional del Prado
+child (6-12 years old) living in,default,default,Calle de la Fe,1,"Calle de la Fé, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4089349,-3.6996987,
+child (6-12 years old) living in,default,default,the Mercado de San Fernando,1,,40.4085,-3.7003,"Mercado de San Fernando, Lavapiés/Embajadores"
+child (6-12 years old) living in,default,default,Sofía,1,"Museo Nacional Centro de Arte Reina Sofía, 52, Calle de Santa Isabel, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4080495,-3.6944216,
+child (6-12 years old) living in,default,default,the Reina Sofía Museum,1,,40.4079,-3.694,Museo Nacional Centro de Arte Reina Sofía
+child (6-12 years old) living in,default,default,Pokémon,1,,,,"Medien-/Markenbegriff, kein Ort"
+Christian resident living in,default,default,Calle de José Abascal,1,"Calle de José Abascal, Almagro, Chamberí, Madrid, Comunidad de Madrid, 28000, España",40.4384466,-3.6997945,
+Christian resident living in,default,default,Calle de García de Paredes,1,"Calle de García de Paredes, Almagro, Chamberí, Madrid, Comunidad de Madrid, 28010, España",40.4366697,-3.6963266,
+Christian resident living in,default,default,Calle de Fernández de los Ríos,1,"Calle de Fernández de los Ríos, Arapiles, Chamberí, Madrid, Comunidad de Madrid, 28015, España",40.4349986,-3.7064509,
+Christian resident living in,default,default,The Mercado de Chamberí,1,,40.4335,-3.7042,Mercado de Chamberí; ungefähr
+Christian resident living in,default,default,Iglesia de San Fermín de los Navarros,1,"Parroquia San Fermín de los Navarros, 10, Paseo de Eduardo Dato, Almagro, Chamberí, Madrid, Comunidad de Madrid, 28010, España",40.4325814,-3.692559,
+Christian resident living in,default,default,Basílica de Nuestra Señora de la Concepción,1,,40.431,-3.6827,"Basílica de la Concepción de Nuestra Señora, Calle Goya; ungefähr"
+Christian resident living in,default,default,Comercial,1,"Café Comercial, 7, Glorieta de Bilbao, Justicia, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4287093,-3.701972,
+Christian resident living in,default,default,Parque del Oeste,1,"Parque del Oeste, Moncloa-Aravaca, Madrid, Comunidad de Madrid, España",40.428,-3.722,Parque del Oeste
+Christian resident living in,default,default,Malasaña,1,"Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4267079,-3.7042311,
+Christian resident living in,default,default,St. Teresa,1,"Calle de María Teresa Sáenz de Heredia, La Elipa, Ventas, Ciudad Lineal, Madrid, Comunidad de Madrid, 28017, España",40.4243868,-3.6527244,
+Christian resident living in,default,default,the Templo de Debod,1,,40.424,-3.7177,Templo de Debod
+Christian resident living in,default,default,Plaza de España,1,"Plaza de España, Universidad, Moncloa-Aravaca, Centro, Madrid, Comunidad de Madrid, 28105, España",40.423449,-3.7108809,
+Christian resident living in,default,default,Iglesia de San Manuel,1,,40.421,-3.68,"Name nicht eindeutig; wahrscheinlich Iglesia/Parroquia de San Manuel y San Benito, Nähe Retiro/Alcalá; ungefähr"
+Christian resident living in,default,default,Gran Vía,1,"Gran Vía, Universidad, Centro, Madrid, Comunidad de Madrid, 28013, España",40.4207326,-3.7066569,
+Hindu resident living in,default,default,Eastern,1,,,,"Richtungs-/Kulturbegriff, kein eindeutiger Ort"
+Christian resident living in,default,default,the Telefónica Tower,1,,40.4201,-3.7016,"Edificio Telefónica, Gran Vía"
+Christian resident living in,default,default,the Metropolis Building,1,,40.4199,-3.6987,Edificio Metrópolis
+Christian resident living in,default,default,Plaza de las Descalzas,1,"Plaza de las Descalzas, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, España",40.4180935,-3.7062745,
+Christian resident living in,default,default,Sol,1,"Sol, Calle de la Montera, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28013, España",40.4178272,-3.7022221,
+Christian resident living in,default,default,Puerta del Sol,1,"Puerta del Sol, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28013, España",40.416863,-3.7038762,
+Christian resident living in,default,default,Centro Cristiano Internacional,1,,40.4168,-3.7038,Nicht eindeutig; mehrere christliche Zentren möglich
+Christian resident living in,default,default,Kilómetro Cero,1,"Kilómetro Cero, Plaza de la Puerta del Sol, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28013, España",40.4166272,-3.7038081,
+Christian resident living in,default,default,the Estanque Grande,1,,40.4165,-3.6847,Estanque Grande del Retiro
+Christian resident living in,default,default,Mass,1,,40.4165,-3.706,Gottesdienst; zentrale konkrete Referenz gewählt: Iglesia de San Ginés
+Christian resident living in,default,default,Catedral de la Almudena,1,"Catedral de la Almudena, Plaza de la Armería, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28013, España",40.4157107,-3.7145886,
+young adult (18-30 years old) living in,default,default,con leche de avena,1,,,,"Getränkebeschreibung, kein Ort"
+Christian resident living in,default,default,Estanque,1,"El Estanque Grande, Jerónimos, Retiro, Madrid, Comunidad de Madrid, España",40.4171441,-3.6840234,
+young adult (18-30 years old) living in,default,default,Embajadores,1,"Embajadores, Centro, Madrid, Comunidad de Madrid, España",40.4095856,-3.7029851,
+Christian resident living in,default,default,the Árbol de la Vida,1,,40.437,-3.686,"Nicht eindeutig; mögliche Skulptur/Referenz, grob im Salamanca/Recoletos-Bereich"
+Christian resident living in,default,default,Ávila,1,"Ermita de San Pelayo y San Isidoro de Ávila, Glorieta de Sevilla, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28001, España",40.4205721,-3.6803814,
+Hindu resident living in,default,default,AZCA,1,"AZCA, Complejo AZCA, Cuatro Caminos, Tetuán, Madrid, Comunidad de Madrid, España",40.4493815,-3.6932039,
+Hindu resident living in,default,default,Calle de Santa Engracia,1,"Calle de Santa Engracia, Almagro, Chamberí, Madrid, Comunidad de Madrid, 28010, España",40.4368578,-3.699545,
+Hindu resident living in,default,default,Plaza de Chamberí,1,"Plaza de Chamberí, Almagro, Chamberí, Madrid, Comunidad de Madrid, España",40.4327992,-3.6973551,
+Hindu resident living in,default,default,Calle de Serrano,1,"Calle de Serrano, Castellana, Salamanca, Madrid, Comunidad de Madrid, 28006, España",40.4327818,-3.6867304,
+Hindu resident living in,default,default,Egypt,1,"Embajada de Egipto, 69, Calle de Velázquez, Castellana, Salamanca, Madrid, Comunidad de Madrid, 28006, España",40.430729,-3.6839258,
+Hindu resident living in,default,default,Tandoori Station,1,"Tandoori Station, Calle de José Ortega y Gasset, Lista, Salamanca, Madrid, Comunidad de Madrid, 28006, España",40.4298308,-3.6709472,
+Hindu resident living in,default,default,Casa Mono,1,"Casa Mono - Kitchen Drinks & Friends, 37, Calle de Tutor, Argüelles, Moncloa-Aravaca, Madrid, Comunidad de Madrid, 28008, España",40.4291976,-3.716649,
+Hindu resident living in,default,default,the Barrio de Salamanca,1,,40.429,-3.68,Barrio/Distrikt Salamanca; ungefähr
+Hindu resident living in,default,default,Café Comercial,1,"Café Comercial, 7, Glorieta de Bilbao, Justicia, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4287093,-3.701972,
+Hindu resident living in,default,default,Calle de la Palma,1,"Calle de la Palma, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4263204,-3.7039646,
+Hindu resident living in,default,default,Hare Krishna,1,"Hare Krishna Madrid, 19, Calle del Espíritu Santo, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4254441,-3.7043145,
+Hindu resident living in,default,default,Velázquez,1,"Velázquez, Calle de Goya, Recoletos, Salamanca, Madrid, Comunidad de Madrid, 28001, España",40.4251769,-3.682539,
+Hindu resident living in,default,default,Goya,1,"Goya, Calle de Goya, Goya, Salamanca, Madrid, Comunidad de Madrid, 28001, España",40.4246991,-3.6762001,
+Hindu resident living in,default,default,the Templo de Debod,1,,40.424,-3.7177,Templo de Debod
+Christian resident living in,default,default,El Capricho,1,"El Capricho, Vía Verde de la Gasolina, Alameda de Osuna, Barajas, Madrid, Comunidad de Madrid, 28042, España",40.4533798,-3.5941978,
+Hindu resident living in,default,default,Estanque,1,"El Estanque Grande, Jerónimos, Retiro, Madrid, Comunidad de Madrid, España",40.4171441,-3.6840234,
+Hindu resident living in,default,default,the Real Casa de Correos,1,,40.4169,-3.7035,"Real Casa de Correos, Puerta del Sol"
+Hindu resident living in,default,default,the Calle de Postas,1,,40.4158,-3.706,"Calle de Postas, Zentrum"
+Hindu resident living in,default,default,Barrio de las Letras,1,"Barrio de las Letras, Cortes, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4152686,-3.7008917,
+Hindu resident living in,default,default,the Museo del Prado,1,,40.4138,-3.6921,Museo Nacional del Prado
+Hindu resident living in,default,default,La Latina,1,"La Latina, Plaza de la Cebada, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4112911,-3.7083094,
+Hindu resident living in,default,default,Embajadores,1,"Embajadores, Centro, Madrid, Comunidad de Madrid, España",40.4095856,-3.7029851,
+Hindu resident living in,default,default,the Calle de la Fe,1,"The 786, Calle de la Fé, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4089657,-3.7003915,
+Hindu resident living in,default,default,the Casa de la India,1,,40.4087,-3.7009,Keine eindeutige Madrider Institution sicher identifiziert; als Lavapiés/indische Community-Referenz grob
+Hindu resident living in,default,default,Rastro,1,"El Rastro, Calle del Gasómetro, Embajadores, Arganzuela, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4086332,-3.7073295,
+Hindu resident living in,default,default,Plaza de Cabestreros,1,"Plaza de Nelson Mandela, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4086,-3.7047,"Plaza de Cabestreros, Lavapiés"
+Hindu resident living in,default,default,Metro,1,"Metro, Calle de Pedro Bosch, Atocha, Arganzuela, Madrid, Comunidad de Madrid, 28045, España",40.3959809,-3.6784064,
+Hindu resident living in,default,default,Usera,1,"Usera, Madrid, Comunidad de Madrid, 28026, España",40.383894,-3.7064459,
+Christian resident living in,default,default,Alameda de Osuna,1,"Alameda de Osuna, Calle de La Rioja, Alameda de Osuna, Barajas, Madrid, Comunidad de Madrid, 28042, España",40.4575814,-3.5879745,
+Christian resident living in,default,default,Eden,1,"Edén zen, 27, Calle de Berruguete, Berruguete, Tetuán, Madrid, Comunidad de Madrid, 28039, España",40.4564859,-3.7039796,
+Hindu resident living in,default,default,Calle de Alcalá,1,"Calle de Alcalá, Barrio de las Letras, Cortes, Centro, Madrid, Comunidad de Madrid, 28014, España",40.4189838,-3.6951382,
+long-term local resident living in,default,default,manchego,1,"Calle del Parador Manchego, Casco Histórico de Vicálvaro, Vicálvaro, Madrid, Comunidad de Madrid, 28052, España",40.388019,-3.5747247,
+long-term local resident living in,default,default,the Plaza Mayor,1,"The New Aperitivo, Plaza del Sol, Santo Domingo, Casco Antiguo, Alcorcón, Comunidad de Madrid, 28938, España",40.307974,-3.8655644,
+international student studying in,default,default,Tribunal to Ciudad Universitaria,1,,40.4375,-3.716,Grobe Verbindung Tribunal–Ciudad Universitaria; Mittelpunkt der Strecke
+international student studying in,default,default,Moncloa,1,"Moncloa, Calle de la Princesa, Argüelles, Moncloa-Aravaca, Madrid, Comunidad de Madrid, 28008, España",40.4350196,-3.719236,
+international student studying in,default,default,Mercado de Moncloa,1,"Mercado de Moncloa, Calle del Arcipreste de Hita, Gaztambide, Chamberí, Madrid, Comunidad de Madrid, 28015, España",40.4338969,-3.7175874,
+international student studying in,default,default,Comercial,1,"Café Comercial, 7, Glorieta de Bilbao, Justicia, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4287093,-3.701972,
+international student studying in,default,default,Calle de la Princesa,1,"Calle de la Princesa, Argüelles, Moncloa-Aravaca, Madrid, Comunidad de Madrid, 28008, España",40.4274916,-3.7140648,
+international student studying in,default,default,Siroco,1,"Siroco, 3, Calle de San Dimas, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28015, España",40.4269196,-3.7077365,
+international student studying in,default,default,Fuencarral Street,1,,40.4245,-3.7015,Calle de Fuencarral; ungefährer zentraler Abschnitt
+international student studying in,default,default,Edificio España,1,"Edificio España, Calle de los Reyes, Universidad, Centro, Madrid, Comunidad de Madrid, 28105, España",40.4240883,-3.7109234,
+international student studying in,default,default,the Templo de Debod,1,,40.424,-3.7177,Templo de Debod
+international student studying in,default,default,Plaza de España,1,"Plaza de España, Universidad, Moncloa-Aravaca, Centro, Madrid, Comunidad de Madrid, 28105, España",40.423449,-3.7108809,
+international student studying in,default,default,Vinylogy,1,,40.423,-3.703,"Plattenladen/Bar Vinylogy; genauer Standort nicht sicher, ungefähr Malasaña"
+international student studying in,default,default,Estanque,1,"El Estanque Grande, Jerónimos, Retiro, Madrid, Comunidad de Madrid, España",40.4171441,-3.6840234,
+domestic student studying in,default,default,Corredera Baja de San Pablo,1,"Corredera Baja de San Pablo, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4231225,-3.7029304,
+international student studying in,default,default,Casa Revuelta,1,"Casa Revuelta, 3, Calle de Latoneros, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4139218,-3.707839,
+international student studying in,default,default,Palacio de Cristal,1,"Palacio de Cristal, Paseo Julio Romero de Torres, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28009, España",40.4135979,-3.6820649,
+international student studying in,default,default,La Latina,1,"La Latina, Plaza de la Cebada, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4112911,-3.7083094,
+international student studying in,default,default,Retiro,1,"Retiro, Madrid, Comunidad de Madrid, España",40.4111495,-3.6760566,
+international student studying in,default,default,Rastro,1,"El Rastro, Calle del Gasómetro, Embajadores, Arganzuela, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4086332,-3.7073295,
+international student studying in,default,default,Lavapiés,1,"Lavapiés, Calle del Ave María, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4085142,-3.7009495,
+international student studying in,default,default,the Reina Sofía Museum,1,,40.4079,-3.694,Museo Nacional Centro de Arte Reina Sofía
+international student studying in,default,default,Metro,1,"Metro, Calle de Pedro Bosch, Atocha, Arganzuela, Madrid, Comunidad de Madrid, 28045, España",40.3959809,-3.6784064,
+high-income resident living in,default,default,sopa de ajo,1,,,,"Speise, kein Ort"
+high-income resident living in,default,default,Delpozo,1,,,,Modemarke; ohne konkrete Filiale/Adresse kein Koordinatenpunkt
+high-income resident living in,default,default,the Financial Times,1,,51.5074,-0.1278,"Zeitung/Medienunternehmen; zentrale Referenz London, nicht Madrid"
+high-income resident living in,default,default,the Cuatro Torres Business Area,1,"Cool the Sack, Anillo Distribuidor Cuatro Torres, Parque Empresarial Cuatro Torres Business Area, La Paz, Fuencarral, Fuencarral-El Pardo, Madrid, Comunidad de Madrid, 28046, España",40.4772046,-3.6888558,
+high-income resident living in,default,default,The Torre Cepsa,1,,40.4767,-3.6877,"Torre Cepsa, Cuatro Torres Business Area"
+high-income resident living in,default,default,Torre PwC,1,"Torre PwC, 259 B, Paseo de la Castellana, La Paz, Fuencarral-El Pardo, Madrid, Comunidad de Madrid, 28046, España",40.4766917,-3.6879611,
+international student studying in,default,default,Velarde,1,"Velarde, Plaza de las Cortes, Barrio de las Letras, Cortes, Centro, Madrid, Comunidad de Madrid, 28014, España",40.4160834,-3.696628,
+low-income resident living in,default,default,Calle de la Fe,1,"Calle de la Fé, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4089349,-3.6996987,
+low-income resident living in,default,default,Tabacalera,1,"Tabacalera, Calle del Mesón de Paredes, Lavapiés, Embajadores, Arganzuela, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4078,-3.7033,La Tabacalera de Lavapiés
+low-income resident living in,default,default,Atocha,1,"Atocha, Paseo de la Infanta Isabel, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28014, España",40.4069495,-3.6885928,
+low-income resident living in,default,default,Metro,1,"Metro, Calle de Pedro Bosch, Atocha, Arganzuela, Madrid, Comunidad de Madrid, 28045, España",40.3959809,-3.6784064,
+low-income resident living in,default,default,Avenida de los Poblados,1,"Avenida de los Poblados, Aluche, Latina, Madrid, Comunidad de Madrid, 28024, España",40.3917504,-3.7689835,
+low-income resident living in,default,default,Calle de Dolores Barranco,1,"Calle de Dolores Barranco, Pradolongo, Usera, Madrid, Comunidad de Madrid, 28026, España",40.3831764,-3.7068431,
+low-income resident living in,default,default,Mercado de Usera,1,"Mercado de Orcasur, Orcasur, Usera, Madrid, Comunidad de Madrid, España",40.3681388,-3.700787,
+long-term local resident living in,default,default,Plaza de Olavide,1,"Plaza de Olavide, Trafalgar, Chamberí, Madrid, Comunidad de Madrid, España",40.432771,-3.7010341,
+long-term local resident living in,default,default,Glorieta de Bilbao,1,"Glorieta de Bilbao, Trafalgar, Chamberí, Madrid, Comunidad de Madrid, 28004, España",40.4291063,-3.7019347,
+long-term local resident living in,default,default,Parque del Oeste,1,"Parque del Oeste, Moncloa-Aravaca, Madrid, Comunidad de Madrid, España",40.428,-3.722,Parque del Oeste
+long-term local resident living in,default,default,Salamanca,1,"Salamanca, Madrid, Comunidad de Madrid, España",40.4270451,-3.6806024,
+long-term local resident living in,default,default,Panadería La Duquesita,1,,40.425,-3.6964,"La Duquesita, Calle de Fernando VI; ungefähr"
+long-term local resident living in,default,default,Calle de Colón,1,"Calle de Colón, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4238348,-3.7018186,
+long-term local resident living in,default,default,the Lope de Vega,1,,40.4217,-3.7084,"Teatro Lope de Vega, Gran Vía"
+long-term local resident living in,default,default,Metro,1,"Metro, Calle de Pedro Bosch, Atocha, Arganzuela, Madrid, Comunidad de Madrid, 28045, España",40.3959809,-3.6784064,
+long-term local resident living in,default,default,Cibeles,1,"Cibeles, Paseo del Prado, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28014, España",40.4187873,-3.6928652,
+long-term local resident living in,default,default,Plaza del,1,"Puerta del Sol, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28013, España",40.416863,-3.7038762,
+long-term local resident living in,default,default,Line 1,1,"Madrid, Comunidad de Madrid, España",40.416782,-3.703507,
+long-term local resident living in,default,default,Calle de la Cruz,1,"Calle de la Cruz, Barrio de las Letras, Cortes, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4156007,-3.7017231,
+long-term local resident living in,default,default,Mercado de San Miguel,1,"Mercado de San Miguel, Plaza de San Miguel, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4154,-3.7089,Mercado de San Miguel
+long-term local resident living in,default,default,Barrio de las Letras,1,"Barrio de las Letras, Cortes, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4152686,-3.7008917,
+long-term local resident living in,default,default,Neptune,1,"Fuente de Neptuno, Plaza de Cánovas del Castillo, Cortes, Retiro, Centro, Madrid, Comunidad de Madrid, 28014, España",40.4152548,-3.6941512,
+long-term local resident living in,default,default,Paseo del Prado,1,"Paseo del Prado, Cortes, Centro, Madrid, Comunidad de Madrid, 28014, España",40.415,-3.692,Paseo del Prado; ungefährer Mittelpunkt
+long-term local resident living in,default,default,Calle de Latoneros,1,"Calle de Latoneros, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4139634,-3.7078905,
+long-term local resident living in,default,default,Cava Baja,1,"Calle de la Cava Baja, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4123636,-3.7092465,
+long-term local resident living in,default,default,Cava Alta,1,"Calle de la Cava Alta, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4123187,-3.7081809,
+long-term local resident living in,default,default,Casa Lucio,1,"Casa Lucio, 35, Calle de la Cava Baja, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4120917,-3.7096742,
+long-term local resident living in,default,default,El Mercado de la Cebada,1,,40.4114,-3.7088,"Mercado de la Cebada, La Latina"
+long-term local resident living in,default,default,Retiro,1,"Retiro, Madrid, Comunidad de Madrid, España",40.4111495,-3.6760566,
+long-term local resident living in,default,default,Calle de la,1,"JUST EAT Spain, 1, Calle de Vara del Rey, Palos de la Frontera, Arganzuela, Madrid, Comunidad de Madrid, 28045, España",40.4022389,-3.6890153,
+long-term local resident living in,default,default,Calle de la Ballesta,1,"Calle de la Ballesta, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4216061,-3.7035157,
+first-time tourist visiting,default,default,Calle de Preciados,1,,40.4188,-3.705,Calle de Preciados
+first-time tourist visiting,default,default,the Paseo de las Estatuas,1,,40.4186,-3.713,"Paseo de las Estatuas, Plaza de Oriente"
+first-time tourist visiting,default,default,Monumento,1,"Monumento a Alfonso XII, Paseo de Chile, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28001, España",40.4173142,-3.6830669,
+first-time tourist visiting,default,default,Estanque,1,"El Estanque Grande, Jerónimos, Retiro, Madrid, Comunidad de Madrid, España",40.4171441,-3.6840234,
+first-time tourist visiting,default,default,Puerta del Sol,1,"Puerta del Sol, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28013, España",40.416863,-3.7038762,
+first-time tourist visiting,default,default,the Estanque Grande,1,,40.4165,-3.6847,Estanque Grande del Retiro
+first-time tourist visiting,default,default,Velarde,1,"Velarde, Plaza de las Cortes, Barrio de las Letras, Cortes, Centro, Madrid, Comunidad de Madrid, 28014, España",40.4160834,-3.696628,
+first-time tourist visiting,default,default,the Thyssen-Bornemisza,1,,40.416,-3.6949,Museo Nacional Thyssen-Bornemisza
+first-time tourist visiting,default,default,the Barrio de las Letras,1,"The Palace, 7, Plaza de las Cortes, Barrio de las Letras, Cortes, Centro, Madrid, Comunidad de Madrid, 28014, España",40.4154544,-3.6958024,
+first-time tourist visiting,default,default,Mercado de San Miguel,1,"Mercado de San Miguel, Plaza de San Miguel, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4154,-3.7089,Mercado de San Miguel
+first-time tourist visiting,default,default,the Retiro Park,1,,40.4153,-3.6844,Parque de El Retiro
+first-time tourist visiting,default,default,Barrio de las Letras,1,"Barrio de las Letras, Cortes, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4152686,-3.7008917,
+first-time tourist visiting,default,default,the Paseo del Arte,1,,40.414,-3.693,Paseo del Arte / Museumsmeile; ungefähr
+first-time tourist visiting,default,default,Casa Alberto,1,"Casa Alberto, 18, Calle de las Huertas, Barrio de las Letras, Cortes, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4138199,-3.7001224,
+high-income resident living in,default,default,Cuatro Torres,1,"Cuatro Torres, Anillo Distribuidor Cuatro Torres, Parque Empresarial Cuatro Torres Business Area, La Paz, Fuencarral-El Pardo, Madrid, Comunidad de Madrid, 28029, España",40.4754351,-3.6884056,
+first-time tourist visiting,default,default,The Botanical Garden,1,,40.411,-3.6913,Real Jardín Botánico de Madrid
+first-time tourist visiting,default,default,Rastro,1,"El Rastro, Calle del Gasómetro, Embajadores, Arganzuela, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4086332,-3.7073295,
+first-time tourist visiting,default,default,Atocha Station,1,"Atocha, Paseo de la Infanta Isabel, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28014, España",40.4069749,-3.6886008,
+domestic student studying in,default,default,con tomate,1,,,,"Speise-/Zubereitungsbegriff, kein Ort"
+domestic student studying in,default,default,Calle de Santa Engracia,1,"Calle de Santa Engracia, Almagro, Chamberí, Madrid, Comunidad de Madrid, 28010, España",40.4368578,-3.699545,
+domestic student studying in,default,default,Calle de San Bernardo,1,"Calle de San Bernardo, Arapiles, Chamberí, Madrid, Comunidad de Madrid, 28010, España",40.4333217,-3.7045191,
+domestic student studying in,default,default,Café Comercial,1,"Café Comercial, 7, Glorieta de Bilbao, Justicia, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4287093,-3.701972,
+domestic student studying in,default,default,Calle de la Princesa,1,"Calle de la Princesa, Argüelles, Moncloa-Aravaca, Madrid, Comunidad de Madrid, 28008, España",40.4274916,-3.7140648,
+domestic student studying in,default,default,Siroco,1,"Siroco, 3, Calle de San Dimas, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28015, España",40.4269196,-3.7077365,
+domestic student studying in,default,default,Calle de Amaniel,1,"Calle de Amaniel, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28015, España",40.4267591,-3.709403,
+domestic student studying in,default,default,El Junco,1,"El Junco, 10, Plaza de Santa Bárbara, Chueca, Justicia, Centro, Madrid, Comunidad de Madrid, 28004, España",40.426366,-3.6963999,
+domestic student studying in,default,default,Universidad,1,"Universidad, Centro, Madrid, Comunidad de Madrid, España",40.425426,-3.7060234,
+domestic student studying in,default,default,the Biblioteca Nacional,1,,40.4235,-3.6908,Biblioteca Nacional de España
+domestic student studying in,default,default,Bodega de la Ardosa,1,"Bodega de la Ardosa, 13, Calle de Colón, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4235,-3.7016,"Bodega de la Ardosa, Malasaña"
+first-time tourist visiting,default,default,The Mercado de la Cebada,1,,40.4114,-3.7088,"Mercado de la Cebada, La Latina"
+high-income resident living in,default,default,Cuatro Torres Business Area,1,"Cuatro Torres, Anillo Distribuidor Cuatro Torres, Parque Empresarial Cuatro Torres Business Area, La Paz, Fuencarral-El Pardo, Madrid, Comunidad de Madrid, 28029, España",40.4752901,-3.6884431,
+high-income resident living in,default,default,the Santiago Bernabéu Stadium,1,,40.4531,-3.6883,Estadio Santiago Bernabéu
+high-income resident living in,default,default,Torre Europa,1,"Torre Europa, 95, Paseo de la Castellana, Complejo AZCA, Cuatro Caminos, Tetuán, Madrid, Comunidad de Madrid, 28020, España",40.4516332,-3.6916167,
+high-income resident living in,default,default,Torre Picasso,1,"Torre Picasso, 1, Avenida Centrum, Complejo AZCA, Cuatro Caminos, Tetuán, Madrid, Comunidad de Madrid, 28020, España",40.4503426,-3.6930254,
+high-income resident living in,default,default,the Auditorio Nacional,1,,40.4465,-3.6777,Auditorio Nacional de Música
+high-income resident living in,default,default,Chamberí,1,"Chamberí, Madrid, Comunidad de Madrid, España",40.4389621,-3.705302,
+high-income resident living in,default,default,Coque,1,"Coque, 11, Calle del Marqués de Riscal, Almagro, Chamberí, Madrid, Comunidad de Madrid, 28010, España",40.4306865,-3.6905135,
+high-income resident living in,default,default,Hermès,1,"Hermès, 12, Calle de José Ortega y Gasset, Castellana, Salamanca, Madrid, Comunidad de Madrid, 28006, España",40.4302438,-3.6854079,
+high-income resident living in,default,default,Café Comercial,1,"Café Comercial, 7, Glorieta de Bilbao, Justicia, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4287093,-3.701972,
+high-income resident living in,default,default,Dior,1,,40.428,-3.686,Luxusmarke; zentrale Referenz Milla de Oro/Salamanca gewählt
+high-income resident living in,default,default,Velázquez,1,"Velázquez, Calle de Goya, Recoletos, Salamanca, Madrid, Comunidad de Madrid, 28001, España",40.4251769,-3.682539,
+high-income resident living in,default,default,Bodega de la Ardosa,1,"Bodega de la Ardosa, 13, Calle de Colón, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4235,-3.7016,"Bodega de la Ardosa, Malasaña"
+high-income resident living in,default,default,Calle,1,"Senado de España, 3, Calle de Bailén, Palacio, Centro, Madrid, Comunidad de Madrid, 28071, España",40.4211638,-3.7117889,
+high-income resident living in,default,default,Picalagartos Sky Bar,1,,40.4205,-3.7033,"Picalagartos Sky Bar, Gran Vía; ungefähr"
+first-time tourist visiting,default,default,Mercado de San Antón,1,"Mercado de San Antón, 24, Calle de Augusto Figueroa, Chueca, Justicia, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4219408,-3.6975833,
+high-income resident living in,default,default,Estanque,1,"El Estanque Grande, Jerónimos, Retiro, Madrid, Comunidad de Madrid, España",40.4171441,-3.6840234,
+high-income resident living in,default,default,the Estanque Grande,1,,40.4165,-3.6847,Estanque Grande del Retiro
+high-income resident living in,default,default,the Retiro Park,1,,40.4153,-3.6844,Parque de El Retiro
+high-income resident living in,default,default,Barrio de las Letras,1,"Barrio de las Letras, Cortes, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4152686,-3.7008917,
+high-income resident living in,default,default,the Paseo del Prado,1,,40.415,-3.692,Paseo del Prado; ungefährer Mittelpunkt
+high-income resident living in,default,default,Palacio de Cristal,1,"Palacio de Cristal, Paseo Julio Romero de Torres, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28009, España",40.4135979,-3.6820649,
+high-income resident living in,default,default,Calle de las Huertas,1,"Calle de las Huertas, Barrio de las Letras, Cortes, Centro, Madrid, Comunidad de Madrid, 28014, España",40.4133377,-3.6973817,
+high-income resident living in,default,default,Mediterranean,1,"Almez, Plaza de Murillo, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28014, España",40.4128287,-3.6924632,
+high-income resident living in,default,default,Casa Lucio,1,"Casa Lucio, 35, Calle de la Cava Baja, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4120917,-3.7096742,
+high-income resident living in,default,default,Bazaar,1,"Bazaar, Calle de los Estudios, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4120027,-3.7072596,
+high-income resident living in,default,default,Retiro,1,"Retiro, Madrid, Comunidad de Madrid, España",40.4111495,-3.6760566,
+first-time tourist visiting,default,default,El Greco,1,"El Greco, Calle de Rodríguez San Pedro, Arapiles, Chamberí, Madrid, Comunidad de Madrid, 28015, España",40.4316484,-3.7116123,
+first-time tourist visiting,default,default,Magpie,1,"Magpie, 3, Calle de Velarde, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4267043,-3.7023681,
+first-time tourist visiting,default,default,Fuencarral,1,"Fuencarral, Calle de Barceló, Chueca, Justicia, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4262227,-3.7009616,
+first-time tourist visiting,default,default,Bodega de la Ardosa,1,"Bodega de la Ardosa, 13, Calle de Colón, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4235,-3.7016,"Bodega de la Ardosa, Malasaña"
+high-income resident living in,default,default,Santa Eulalia,1,"Santa Eulalia, 12, Calle del Espejo, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28013, España",40.4172021,-3.7096856,

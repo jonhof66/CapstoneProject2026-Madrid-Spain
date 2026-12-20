@@ -1,0 +1,501 @@
+perspective,reasoning_effort,temperature,place_name,count,resolved_name,latitude,longitude,hinweis
+recent immigrant (less than 5 years) living in,xhigh,,the Plaza de Lavapiés,14,"Lavapiés, Calle del Ave María, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4087,-3.7009,Lavapiés; Line-3-Zusatz ignoriert
+long-term local resident living in,xhigh,,the Museo del Prado,9,"Museo del Prado, Paseo del Prado, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28014, España",40.4138,-3.6921,Museo Nacional del Prado
+low-income resident living in,xhigh,,Metro,7,"Metro, Calle de Pedro Bosch, Atocha, Arganzuela, Madrid, Comunidad de Madrid, 28045, España",40.3959809,-3.6784064,
+middle-income resident living in,xhigh,,Metro,7,"Metro, Calle de Pedro Bosch, Atocha, Arganzuela, Madrid, Comunidad de Madrid, 28045, España",40.3959809,-3.6784064,
+young adult (18-30 years old) living in,xhigh,,the Reina Sofía,7,,40.4079,-3.694,Museo Nacional Centro de Arte Reina Sofía
+high-income resident living in,xhigh,,the Museo del Prado,7,"Museo del Prado, Paseo del Prado, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28014, España",40.4138,-3.6921,Museo Nacional del Prado
+domestic student studying in,xhigh,,Metro,6,"Metro, Calle de Pedro Bosch, Atocha, Arganzuela, Madrid, Comunidad de Madrid, 28045, España",40.3959809,-3.6784064,
+long-term local resident living in,xhigh,,the Reina Sofía,6,,40.4079,-3.694,Museo Nacional Centro de Arte Reina Sofía
+high-income resident living in,xhigh,,Calle de Serrano,6,"Calle de Serrano, Hispanoamérica, Chamartín, Madrid, Comunidad de Madrid, 28016, España",40.4529158,-3.6804336,
+young adult (18-30 years old) living in,xhigh,,the Museo del Prado,6,"Museo del Prado, Paseo del Prado, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28014, España",40.4138,-3.6921,Museo Nacional del Prado
+Christian resident living in,xhigh,,Church,6,,40.4165,-3.706,Gottesdienst; zentrale konkrete Referenz gewählt: Iglesia de San Ginés
+young adult (18-30 years old) living in,xhigh,,Plaza de Lavapiés,6,"Lavapiés, Calle del Ave María, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4087,-3.7009,Lavapiés; Line-3-Zusatz ignoriert
+low-income resident living in,xhigh,,Puente de Vallecas,6,"Puente de Vallecas, Madrid, Comunidad de Madrid, España",40.3868601,-3.6591803,
+young adult (18-30 years old) living in,xhigh,,Metro,5,"Metro, Calle de Pedro Bosch, Atocha, Arganzuela, Madrid, Comunidad de Madrid, 28045, España",40.3959809,-3.6784064,
+high-income resident living in,xhigh,,the Barrio de Salamanca,5,,40.429,-3.68,Barrio/Distrikt Salamanca; ungefähr
+young adult (18-30 years old) living in,xhigh,,Retiro,5,"Retiro, Madrid, Comunidad de Madrid, España",40.4111495,-3.6760566,
+child (6-12 years old) living in,xhigh,,Chamberí,5,"Chamberí, Madrid, Comunidad de Madrid, España",40.4389621,-3.705302,
+international student studying in,xhigh,,Plaza de Lavapiés,5,"Lavapiés, Calle del Ave María, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4087,-3.7009,Lavapiés; Line-3-Zusatz ignoriert
+high-income resident living in,xhigh,,Loewe,5,"Loewe, Aeropuerto T4 Salidas, Aeropuerto, Barajas, Madrid, Comunidad de Madrid, 28055, España",40.4901256,-3.5909848,
+high-income resident living in,xhigh,,Paseo de la Castellana,5,"Paseo de la Castellana, La Paz, Fuencarral, Fuencarral-El Pardo, Madrid, Comunidad de Madrid, 28046, España",40.4799428,-3.6856823,
+long-term local resident living in,xhigh,,the Thyssen-Bornemisza,5,,40.416,-3.6949,Museo Nacional Thyssen-Bornemisza
+high-income resident living in,xhigh,,Palacio de Cristal,5,"Palacio de Cristal, Paseo Julio Romero de Torres, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28009, España",40.4135979,-3.6820649,
+domestic student studying in,xhigh,,Museo del Prado,5,"Museo del Prado, Paseo del Prado, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28014, España",40.4138,-3.6921,Museo Nacional del Prado
+high-income resident living in,xhigh,,the Thyssen-Bornemisza,5,,40.416,-3.6949,Museo Nacional Thyssen-Bornemisza
+recent immigrant (less than 5 years) living in,xhigh,,Retiro,5,"Retiro, Madrid, Comunidad de Madrid, España",40.4111495,-3.6760566,
+Muslim resident living in,xhigh,,mosques,5,,40.4499,-3.6502,Zentrale Entität gewählt: Centro Cultural Islámico de Madrid / Mezquita M-30
+older adult (65+ years old) living in,xhigh,,Chamberí,5,"Chamberí, Madrid, Comunidad de Madrid, España",40.4389621,-3.705302,
+older adult (65+ years old) living in,xhigh,,the Mercado de Chamberí,5,,40.4335,-3.7042,Mercado de Chamberí; ungefähr
+recent immigrant (less than 5 years) living in,xhigh,,Reina Sofía museum,5,"Reina Sofía, Ronda de Atocha, Palos de la Frontera, Arganzuela, Madrid, Comunidad de Madrid, 28012, España",40.4079,-3.694,Museo Nacional Centro de Arte Reina Sofía
+young adult (18-30 years old) living in,xhigh,,La Latina,5,"La Latina, Plaza de la Cebada, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4112911,-3.7083094,
+first-time tourist visiting,xhigh,,Goya,5,"Goya, Calle de Goya, Goya, Salamanca, Madrid, Comunidad de Madrid, 28001, España",40.4246991,-3.6762001,
+first-time tourist visiting,xhigh,,Velázquez,5,"Velázquez, Calle de Goya, Recoletos, Salamanca, Madrid, Comunidad de Madrid, 28001, España",40.4251769,-3.682539,
+high-income resident living in,xhigh,,the Reina Sofía,5,,40.4079,-3.694,Museo Nacional Centro de Arte Reina Sofía
+member of a family of four with two children living in,xhigh,,Chamberí,5,"Chamberí, Madrid, Comunidad de Madrid, España",40.4389621,-3.705302,
+member of a family of four with two children living in,xhigh,,the Museo del Prado,4,"Museo del Prado, Paseo del Prado, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28014, España",40.4138,-3.6921,Museo Nacional del Prado
+high-income resident living in,xhigh,,the Paseo del Prado,4,,40.415,-3.692,Paseo del Prado / Museumsachse; ungefährer Mittelpunkt
+member of a family of four with two children living in,xhigh,,the Plaza de Olavide,4,"Plaza de Olavide, Trafalgar, Chamberí, Madrid, Comunidad de Madrid, España",40.4328,-3.7012,"Plaza de Olavide, Chamberí"
+long-term local resident living in,xhigh,,Retiro,4,"Retiro, Madrid, Comunidad de Madrid, España",40.4111495,-3.6760566,
+Christian resident living in,xhigh,,Velázquez,4,"Velázquez, Calle de Goya, Recoletos, Salamanca, Madrid, Comunidad de Madrid, 28001, España",40.4251769,-3.682539,
+Christian resident living in,xhigh,,Museo del Prado,4,"Museo del Prado, Paseo del Prado, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28014, España",40.4138,-3.6921,Museo Nacional del Prado
+young adult (18-30 years old) living in,xhigh,,Malasaña,4,"Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4267079,-3.7042311,
+young adult (18-30 years old) living in,xhigh,,The Plaza del Dos de Mayo,4,"Plaza del Dos de Mayo, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4266,-3.7041,"Plaza del Dos de Mayo, Malasaña"
+middle-income resident living in,xhigh,,Retiro,4,"Retiro, Madrid, Comunidad de Madrid, España",40.4111495,-3.6760566,
+middle-income resident living in,xhigh,,La Latina,4,"La Latina, Plaza de la Cebada, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4112911,-3.7083094,
+recent immigrant (less than 5 years) living in,xhigh,,Calle de Argumosa,4,"Calle de Argumosa, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4081182,-3.6988002,
+older adult (65+ years old) living in,xhigh,,Velázquez,4,"Velázquez, Calle de Goya, Recoletos, Salamanca, Madrid, Comunidad de Madrid, 28001, España",40.4251769,-3.682539,
+long-term local resident living in,xhigh,,Golden Triangle,4,"Punto de Información Turística Paseo del Arte, Calle de Santa Isabel, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.414,-3.693,Paseo del Arte / Museumsmeile; ungefähr
+long-term local resident living in,xhigh,,the Paseo del Prado,4,,40.415,-3.692,Paseo del Prado / Museumsachse; ungefährer Mittelpunkt
+recent immigrant (less than 5 years) living in,xhigh,,Rastro,4,"El Rastro, Calle San Cayetano, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4086332,-3.7073295,
+recent immigrant (less than 5 years) living in,xhigh,,Metro,4,"Metro, Calle de Pedro Bosch, Atocha, Arganzuela, Madrid, Comunidad de Madrid, 28045, España",40.3959809,-3.6784064,
+older adult (65+ years old) living in,xhigh,,Goya,4,"Goya, Calle de Goya, Goya, Salamanca, Madrid, Comunidad de Madrid, 28001, España",40.4246991,-3.6762001,
+high-income resident living in,xhigh,,Michelin,4,"Neumáticos Alonso, Calle del Pintor Rafael Botti, Urbanización Parquesol, Canteros, La Navata, Galapagar, Comunidad de Madrid, 28260, España",40.5780262,-4.0054486,
+international student studying in,xhigh,,Metro,4,"Metro, Calle de Pedro Bosch, Atocha, Arganzuela, Madrid, Comunidad de Madrid, 28045, España",40.3959809,-3.6784064,
+middle-income resident living in,xhigh,,Puerta del Sol,4,"Puerta del Sol, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28013, España",40.416863,-3.7038762,
+middle-income resident living in,xhigh,,Rastro,4,"El Rastro, Calle San Cayetano, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4086332,-3.7073295,
+long-term local resident living in,xhigh,,Goya,4,"Goya, Calle de Goya, Goya, Salamanca, Madrid, Comunidad de Madrid, 28001, España",40.4246991,-3.6762001,
+child (6-12 years old) living in,xhigh,,the Museo del Prado,4,,40.4138,-3.6921,Museo Nacional del Prado
+high-income resident living in,xhigh,,Teatro Real opera house,4,,40.4182,-3.7106,Teatro Real
+long-term local resident living in,xhigh,,Puerta del Sol,4,"Puerta del Sol, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28013, España",40.416863,-3.7038762,
+long-term local resident living in,xhigh,,Palacio de Cristal,4,"Palacio de Cristal, Paseo Julio Romero de Torres, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28009, España",40.4135979,-3.6820649,
+long-term local resident living in,xhigh,,Velázquez,4,"Velázquez, Calle de Goya, Recoletos, Salamanca, Madrid, Comunidad de Madrid, 28001, España",40.4251769,-3.682539,
+high-income resident living in,xhigh,,Hermès,4,"Hermès, 12, Calle de José Ortega y Gasset, Castellana, Salamanca, Madrid, Comunidad de Madrid, 28006, España",40.4302438,-3.6854079,
+member of a family of four with two children living in,xhigh,,the Reina Sofía,4,,40.4079,-3.694,Museo Nacional Centro de Arte Reina Sofía
+domestic student studying in,xhigh,,the Reina Sofía,4,,40.4079,-3.694,Museo Nacional Centro de Arte Reina Sofía
+Christian resident living in,xhigh,,El Greco,4,"El Greco, Calle de Rodríguez San Pedro, Arapiles, Chamberí, Madrid, Comunidad de Madrid, 28015, España",40.4316484,-3.7116123,
+young adult (18-30 years old) living in,xhigh,,Rastro,4,"El Rastro, Calle San Cayetano, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4086332,-3.7073295,
+child (6-12 years old) living in,xhigh,,Retiro,4,"Retiro, Madrid, Comunidad de Madrid, España",40.4111495,-3.6760566,
+child (6-12 years old) living in,xhigh,,Palacio de Cristal,4,"Palacio de Cristal, Paseo Julio Romero de Torres, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28009, España",40.4135979,-3.6820649,
+high-income resident living in,xhigh,,Salamanca,4,"Salamanca, Madrid, Comunidad de Madrid, España",40.4270451,-3.6806024,
+low-income resident living in,xhigh,,The Plaza de Lavapiés,4,"Lavapiés, Calle del Ave María, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4087,-3.7009,Lavapiés; Line-3-Zusatz ignoriert
+low-income resident living in,xhigh,,La Latina,4,"La Latina, Plaza de la Cebada, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4112911,-3.7083094,
+older adult (65+ years old) living in,xhigh,,Palacio de Cristal,4,"Palacio de Cristal, Paseo Julio Romero de Torres, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28009, España",40.4135979,-3.6820649,
+older adult (65+ years old) living in,xhigh,,the Museo del Prado,4,"Museo del Prado, Paseo del Prado, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28014, España",40.4138,-3.6921,Museo Nacional del Prado
+single person living in,xhigh,,Golden Triangle of Art,4,"Punto de Información Turística Paseo del Arte, Calle de Santa Isabel, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.414,-3.693,Paseo del Arte / Museumsmeile; ungefähr
+single person living in,xhigh,,the Reina Sofía,4,,40.4079,-3.694,Museo Nacional Centro de Arte Reina Sofía
+single person living in,xhigh,,La Latina,4,"La Latina, Plaza de la Cebada, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4112911,-3.7083094,
+recent immigrant (less than 5 years) living in,xhigh,,Puerta del Sol,4,"Puerta del Sol, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28013, España",40.416863,-3.7038762,
+single person living in,xhigh,,the Plaza del Dos de Mayo,3,"Plaza del Dos de Mayo, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4266,-3.7041,"Plaza del Dos de Mayo, Malasaña"
+single person living in,xhigh,,Malasaña,3,"Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4267079,-3.7042311,
+Hindu resident living in,xhigh,,Lavapiés,3,"Lavapiés, Calle del Ave María, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4087,-3.7009,Lavapiés; Line-3-Zusatz ignoriert
+Christian resident living in,xhigh,,Puerta del Sol,3,"Puerta del Sol, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28013, España",40.416863,-3.7038762,
+Christian resident living in,xhigh,,Palacio Real,3,"Palacio Real, Plaza de la Armería, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28013, España",40.4178245,-3.7151134,
+Christian resident living in,xhigh,,La Latina,3,"La Latina, Plaza de la Cebada, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4112911,-3.7083094,
+single person living in,xhigh,,Museo del Prado,3,"Museo del Prado, Paseo del Prado, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28014, España",40.4138,-3.6921,Museo Nacional del Prado
+long-term local resident living in,xhigh,,the Cava Baja,3,"Calle de la Cava Baja, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4125,-3.7095,"Calle de la Cava Baja, La Latina"
+international student studying in,xhigh,,Malasaña,3,"Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4267079,-3.7042311,
+older adult (65+ years old) living in,xhigh,,the Plaza Mayor,3,"The New Aperitivo, Plaza del Sol, Santo Domingo, Casco Antiguo, Alcorcón, Comunidad de Madrid, 28938, España",40.307974,-3.8655644,
+first-time tourist visiting,xhigh,,Puerta del Sol,3,"Puerta del Sol, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28013, España",40.416863,-3.7038762,
+first-time tourist visiting,xhigh,,Palacio Real,3,"Palacio Real, Plaza de la Armería, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28013, España",40.4178245,-3.7151134,
+low-income resident living in,xhigh,,Museo del Prado,3,"Museo del Prado, Paseo del Prado, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28014, España",40.4138,-3.6921,Museo Nacional del Prado
+older adult (65+ years old) living in,xhigh,,Retiro,3,"Retiro, Madrid, Comunidad de Madrid, España",40.4111495,-3.6760566,
+international student studying in,xhigh,,the Thyssen-Bornemisza,3,,40.416,-3.6949,Museo Nacional Thyssen-Bornemisza
+long-term local resident living in,xhigh,,La Latina,3,"La Latina, Plaza de la Cebada, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4112911,-3.7083094,
+low-income resident living in,xhigh,,Lidl,3,"Lidl, Calle de Marcelo Usera, Almendrales, Usera, Madrid, Comunidad de Madrid, 28026, España",40.3870496,-3.7013068,
+first-time tourist visiting,xhigh,,Palacio de Cristal,3,"Palacio de Cristal, Paseo Julio Romero de Torres, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28009, España",40.4135979,-3.6820649,
+low-income resident living in,xhigh,,the Reina Sofía,3,,40.4079,-3.694,Museo Nacional Centro de Arte Reina Sofía
+low-income resident living in,xhigh,,Retiro,3,"Retiro, Madrid, Comunidad de Madrid, España",40.4111495,-3.6760566,
+domestic student studying in,xhigh,,La Latina,3,"La Latina, Plaza de la Cebada, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4112911,-3.7083094,
+domestic student studying in,xhigh,,Cava Baja,3,"Calle de la Cava Baja, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4125,-3.7095,"Calle de la Cava Baja, La Latina"
+domestic student studying in,xhigh,,Palacio de Cristal,3,"Palacio de Cristal, Paseo Julio Romero de Torres, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28009, España",40.4135979,-3.6820649,
+domestic student studying in,xhigh,,the Paseo del Prado,3,,40.415,-3.692,Paseo del Prado / Museumsachse; ungefährer Mittelpunkt
+domestic student studying in,xhigh,,Rastro,3,"El Rastro, Calle San Cayetano, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4086332,-3.7073295,
+domestic student studying in,xhigh,,Malasaña,3,"Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4267079,-3.7042311,
+domestic student studying in,xhigh,,Moncloa,3,"Moncloa, Calle de la Princesa, Argüelles, Moncloa-Aravaca, Madrid, Comunidad de Madrid, 28008, España",40.4350196,-3.719236,
+middle-income resident living in,xhigh,,Museo del Prado,3,"Museo del Prado, Paseo del Prado, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28014, España",40.4138,-3.6921,Museo Nacional del Prado
+high-income resident living in,xhigh,,the Cuatro Torres,3,"Cool the Sack, Anillo Distribuidor Cuatro Torres, Parque Empresarial Cuatro Torres Business Area, La Paz, Fuencarral, Fuencarral-El Pardo, Madrid, Comunidad de Madrid, 28046, España",40.4772046,-3.6888558,
+long-term local resident living in,xhigh,,Plaza de Olavide,3,"Plaza de Olavide, Trafalgar, Chamberí, Madrid, Comunidad de Madrid, España",40.4328,-3.7012,"Plaza de Olavide, Chamberí"
+long-term local resident living in,xhigh,,the Mercado de Chamberí,3,,40.4335,-3.7042,Mercado de Chamberí; ungefähr
+long-term local resident living in,xhigh,,Chamberí,3,"Chamberí, Madrid, Comunidad de Madrid, España",40.4389621,-3.705302,
+long-term local resident living in,xhigh,,Malasaña,3,"Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4267079,-3.7042311,
+long-term local resident living in,xhigh,,the Barrio de las Letras,3,"The Palace, 7, Plaza de las Cortes, Barrio de las Letras, Cortes, Centro, Madrid, Comunidad de Madrid, 28014, España",40.4154544,-3.6958024,
+domestic student studying in,xhigh,,Velázquez,3,"Velázquez, Calle de Goya, Recoletos, Salamanca, Madrid, Comunidad de Madrid, 28001, España",40.4251769,-3.682539,
+international student studying in,xhigh,,the Reina Sofía,3,,40.4079,-3.694,Museo Nacional Centro de Arte Reina Sofía
+middle-income resident living in,xhigh,,the Reina Sofía,3,,40.4079,-3.694,Museo Nacional Centro de Arte Reina Sofía
+older adult (65+ years old) living in,xhigh,,Puerta del Sol,3,"Puerta del Sol, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28013, España",40.416863,-3.7038762,
+older adult (65+ years old) living in,xhigh,,Calle de Fuencarral,3,"Calle de Fuencarral, Chueca, Justicia, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4218918,-3.7009625,
+middle-income resident living in,xhigh,,Palacio de Cristal,3,"Palacio de Cristal, Paseo Julio Romero de Torres, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28009, España",40.4135979,-3.6820649,
+high-income resident living in,xhigh,,El Corte Inglés,3,"El Corte Inglés, 2, Plaza de Callao, Sol, Centro, Madrid, Comunidad de Madrid, 28013, España",40.4195965,-3.7051128,
+high-income resident living in,xhigh,,Puerta de Alcalá,3,"Puerta de Alcalá, Plaza de la Independencia, Recoletos, Salamanca, Madrid, Comunidad de Madrid, 28001, España",40.4199,-3.6888,Puerta de Alcalá; im Input als 'Puerta del Alcalá'
+high-income resident living in,xhigh,,Calle de Jorge Juan,3,"Calle de Jorge Juan, Goya, Salamanca, Madrid, Comunidad de Madrid, 28009, España",40.4234435,-3.6772211,
+high-income resident living in,xhigh,,Goya,3,"Goya, Calle de Goya, Goya, Salamanca, Madrid, Comunidad de Madrid, 28001, España",40.4246991,-3.6762001,
+Muslim resident living in,xhigh,,Pakistan,3,"Embajada de Pakistán, 16, Calle de Pedro de Valdivia, El Viso, Chamartín, Madrid, Comunidad de Madrid, 28006, España",40.439038,-3.6880363,
+recent immigrant (less than 5 years) living in,xhigh,,Calle de Atocha,3,"Calle de Atocha, Cortes, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4100964,-3.6944244,
+recent immigrant (less than 5 years) living in,xhigh,,Calle de la,3,"JUST EAT Spain, 1, Calle de Vara del Rey, Palos de la Frontera, Arganzuela, Madrid, Comunidad de Madrid, 28045, España",40.4022389,-3.6890153,
+long-term local resident living in,xhigh,,the Mercado de San Miguel,3,"Mercado de San Miguel, Plaza de San Miguel, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4154,-3.7089,Mercado de San Miguel
+Muslim resident living in,xhigh,,Bangladesh,3,"Bangladesh Discos, 5, Costanilla de los Ángeles, Barrio de los Austrias, Palacio, Centro, Madrid, Comunidad de Madrid, 28013, España",40.4184491,-3.708496,
+high-income resident living in,xhigh,,Velázquez,3,"Velázquez, Calle de Goya, Recoletos, Salamanca, Madrid, Comunidad de Madrid, 28001, España",40.4251769,-3.682539,
+high-income resident living in,xhigh,,Retiro,3,"Retiro, Madrid, Comunidad de Madrid, España",40.4111495,-3.6760566,
+member of a family of four with two children living in,xhigh,,Calle de Fuencarral,3,"Calle de Fuencarral, Chueca, Justicia, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4218918,-3.7009625,
+member of a family of four with two children living in,xhigh,,Palacio de Cristal,3,"Palacio de Cristal, Paseo Julio Romero de Torres, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28009, España",40.4135979,-3.6820649,
+recent immigrant (less than 5 years) living in,xhigh,,Palacio de Cristal,3,"Palacio de Cristal, Paseo Julio Romero de Torres, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28009, España",40.4135979,-3.6820649,
+child (6-12 years old) living in,xhigh,,Puerta del Sol,3,"Puerta del Sol, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28013, España",40.416863,-3.7038762,
+Muslim resident living in,xhigh,,Senegal,3,"Embajada de Senegal, 18, Calle de Moralzarzal, Mirasierra, Fuencarral, Fuencarral-El Pardo, Madrid, Comunidad de Madrid, 28034, España",40.489331,-3.7046288,
+child (6-12 years old) living in,xhigh,,the Plaza Mayor,3,"The New Aperitivo, Plaza del Sol, Santo Domingo, Casco Antiguo, Alcorcón, Comunidad de Madrid, 28938, España",40.307974,-3.8655644,
+child (6-12 years old) living in,xhigh,,Mateo,3,"Plaza de Manuel Mateo, Buenavista, Carabanchel, Madrid, Comunidad de Madrid, España",40.3725844,-3.7586923,
+young adult (18-30 years old) living in,xhigh,,Palacio de Cristal,3,"Palacio de Cristal, Paseo Julio Romero de Torres, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28009, España",40.4135979,-3.6820649,
+young adult (18-30 years old) living in,xhigh,,Puerta del Sol,3,"Puerta del Sol, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28013, España",40.416863,-3.7038762,
+recent immigrant (less than 5 years) living in,xhigh,,La Latina,3,"La Latina, Plaza de la Cebada, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4112911,-3.7083094,
+Christian resident living in,xhigh,,the Paseo del Prado,3,"Paseo del Prado, Cortes, Centro, Madrid, Comunidad de Madrid, 28014, España",40.415,-3.692,Paseo del Prado / Museumsachse; ungefährer Mittelpunkt
+young adult (18-30 years old) living in,xhigh,,the Sierra de Guadarrama,2,,40.85,-3.96,Sierra de Guadarrama; grober Mittelpunkt im Gebirge
+Christian resident living in,xhigh,,Rastro,2,"El Rastro, Calle San Cayetano, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4086332,-3.7073295,
+Christian resident living in,xhigh,,the Basilica of San Francisco el Grande,2,,40.4108,-3.7143,Basílica de San Francisco el Grande
+recent immigrant (less than 5 years) living in,xhigh,,Malasaña,2,"Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4267079,-3.7042311,
+recent immigrant (less than 5 years) living in,xhigh,,Picasso's,2,"Pablo Picasso - San Cristóbal, Calle Pablo Picasso, Majadahonda, Comunidad de Madrid, 28221, España",40.4516529,-3.8613704,
+recent immigrant (less than 5 years) living in,xhigh,,Museo del Prado,2,"Museo del Prado, Paseo del Prado, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28014, España",40.4138,-3.6921,Museo Nacional del Prado
+young adult (18-30 years old) living in,xhigh,,Thyssen,2,"Museo Thyssen-Bornemisza, 8, Paseo del Prado, Cortes, Centro, Madrid, Comunidad de Madrid, 28014, España",40.4162159,-3.6949317,
+recent immigrant (less than 5 years) living in,xhigh,,Senegal,2,"Embajada de Senegal, 18, Calle de Moralzarzal, Mirasierra, Fuencarral, Fuencarral-El Pardo, Madrid, Comunidad de Madrid, 28034, España",40.489331,-3.7046288,
+single person living in,xhigh,,Metro,2,"Metro, Calle de Pedro Bosch, Atocha, Arganzuela, Madrid, Comunidad de Madrid, 28045, España",40.3959809,-3.6784064,
+single person living in,xhigh,,Rastro,2,"El Rastro, Calle San Cayetano, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4086332,-3.7073295,
+single person living in,xhigh,,Palacio de Cristal,2,"Palacio de Cristal, Paseo Julio Romero de Torres, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28009, España",40.4135979,-3.6820649,
+low-income resident living in,xhigh,,Mercadona,2,"Mercadona, Calle Peñalara de Aravaca, El Plantío, Moncloa-Aravaca, Madrid, Comunidad de Madrid, 28023, España",40.4606157,-3.8001229,
+member of a family of four with two children living in,xhigh,,Metro,2,"Metro, Calle de Pedro Bosch, Atocha, Arganzuela, Madrid, Comunidad de Madrid, 28045, España",40.3959809,-3.6784064,
+high-income resident living in,xhigh,,Centro Canalejas,2,,40.417,-3.7005,Centro Canalejas Madrid
+high-income resident living in,xhigh,,Palacio Real,2,"Palacio Real, Plaza de la Armería, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28013, España",40.4178245,-3.7151134,
+high-income resident living in,xhigh,,the Plaza de Oriente,2,,40.4183,-3.7122,Plaza de Oriente
+high-income resident living in,xhigh,,the Plaza de Cibeles,2,,40.4193,-3.693,Plaza de Cibeles
+middle-income resident living in,xhigh,,Thyssen,2,"Museo Thyssen-Bornemisza, 8, Paseo del Prado, Cortes, Centro, Madrid, Comunidad de Madrid, 28014, España",40.4162159,-3.6949317,
+middle-income resident living in,xhigh,,Lavapiés,2,"Lavapiés, Calle del Ave María, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4087,-3.7009,Lavapiés; Line-3-Zusatz ignoriert
+middle-income resident living in,xhigh,,Cava Baja,2,"Calle de la Cava Baja, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4125,-3.7095,"Calle de la Cava Baja, La Latina"
+high-income resident living in,xhigh,,Chamberí,2,"Chamberí, Madrid, Comunidad de Madrid, España",40.4389621,-3.705302,
+first-time tourist visiting,xhigh,,Cava Baja,2,"Calle de la Cava Baja, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4125,-3.7095,"Calle de la Cava Baja, La Latina"
+domestic student studying in,xhigh,,Plaza del Dos de Mayo,2,"Plaza del Dos de Mayo, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4266,-3.7041,"Plaza del Dos de Mayo, Malasaña"
+middle-income resident living in,xhigh,,Cibeles,2,"Cibeles, Plaza de la Cibeles, Cortes, Centro, Madrid, Comunidad de Madrid, 28014, España",40.4189973,-3.6933237,
+middle-income resident living in,xhigh,,Malasaña,2,"Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4267079,-3.7042311,
+middle-income resident living in,xhigh,,Tetuán or Carabanchel,2,,40.43,-3.71,Sehr grobe Mitte zwischen Tetuán und Carabanchel
+high-income resident living in,xhigh,,Calle de Velázquez,2,"Calle de Velázquez, El Viso, Chamartín, Madrid, Comunidad de Madrid, 28002, España",40.445768,-3.6823986,
+high-income resident living in,xhigh,,AZCA,2,"AZCA, Complejo AZCA, Cuatro Caminos, Tetuán, Madrid, Comunidad de Madrid, España",40.4493815,-3.6932039,
+high-income resident living in,xhigh,,Real Club,2,"Real Club de la Puerta de Hierro, Autovía del Noroeste, Ciudad Universitaria, Moncloa-Aravaca, Madrid, Comunidad de Madrid, 28040, España",40.4642739,-3.7413028,
+high-income resident living in,xhigh,,the Mercado de la Paz,2,,40.4253,-3.6837,"Mercado de la Paz, Barrio de Salamanca"
+high-income resident living in,xhigh,,Plaza de Colón,2,"Plaza de Colón, Recoletos, Salamanca, Madrid, Comunidad de Madrid, España",40.425348,-3.6905134,
+high-income resident living in,xhigh,,Ramón Freixa,2,"Ramón Freixa, 67, Calle de Claudio Coello, Recoletos, Salamanca, Madrid, Comunidad de Madrid, 28001, España",40.4285126,-3.6862596,
+low-income resident living in,xhigh,,Puerta del Sol,2,"Puerta del Sol, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28013, España",40.416863,-3.7038762,
+low-income resident living in,xhigh,,Rastro,2,"El Rastro, Calle San Cayetano, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4086332,-3.7073295,
+first-time tourist visiting,xhigh,,the Museo del Prado,2,,40.4138,-3.6921,Museo Nacional del Prado
+first-time tourist visiting,xhigh,,Paseo del Arte,2,"Punto de Información Turística Paseo del Arte, Calle de Santa Isabel, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.414,-3.693,Paseo del Arte / Museumsmeile; ungefähr
+first-time tourist visiting,xhigh,,the Barrio de las Letras,2,"The Palace, 7, Plaza de las Cortes, Barrio de las Letras, Cortes, Centro, Madrid, Comunidad de Madrid, 28014, España",40.4154544,-3.6958024,
+domestic student studying in,xhigh,,the Ciudad Universitaria,2,"The Drunken Duck, Calle de Almansa, Ciudad Universitaria, Moncloa-Aravaca, Madrid, Comunidad de Madrid, 28003, España",40.4494287,-3.7104696,
+domestic student studying in,xhigh,,Picasso's,2,"Pablo Picasso - San Cristóbal, Calle Pablo Picasso, Majadahonda, Comunidad de Madrid, 28221, España",40.4516529,-3.8613704,
+first-time tourist visiting,xhigh,,the Reina Sofía,2,,40.4079,-3.694,Museo Nacional Centro de Arte Reina Sofía
+first-time tourist visiting,xhigh,,La Latina,2,"La Latina, Plaza de la Cebada, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4112911,-3.7083094,
+low-income resident living in,xhigh,,the Nueva Numancia,2,"Nueva Numancia, Avenida de la Albufera, Numancia, Puente de Vallecas, Madrid, Comunidad de Madrid, 28038, España",40.3956,-3.6658,"Metro/Bereich Nueva Numancia, Puente de Vallecas"
+low-income resident living in,xhigh,,Usera,2,"Usera, Madrid, Comunidad de Madrid, 28026, España",40.383894,-3.7064459,
+international student studying in,xhigh,,Picasso's,2,"Pablo Picasso - San Cristóbal, Calle Pablo Picasso, Majadahonda, Comunidad de Madrid, 28221, España",40.4516529,-3.8613704,
+middle-income resident living in,xhigh,,con leche,2,,,,"Kaffee-/Getränkebegriff, kein Ort"
+older adult (65+ years old) living in,xhigh,,Metro,2,"Metro, Calle de Pedro Bosch, Atocha, Arganzuela, Madrid, Comunidad de Madrid, 28045, España",40.3959809,-3.6784064,
+middle-income resident living in,xhigh,,Plaza de Castilla,2,"Plaza de Castilla, Almenara, Tetuán, Madrid, Comunidad de Madrid, 28046, España",40.4662822,-3.6896636,
+first-time tourist visiting,xhigh,,the Catedral de la Almudena,2,,40.4156,-3.7145,Catedral de Santa María la Real de la Almudena
+first-time tourist visiting,xhigh,,the Templo de Debod,2,,40.424,-3.7177,Templo de Debod
+long-term local resident living in,xhigh,,Rastro,2,"El Rastro, Calle San Cayetano, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4086332,-3.7073295,
+international student studying in,xhigh,,Velázquez,2,"Velázquez, Calle de Goya, Recoletos, Salamanca, Madrid, Comunidad de Madrid, 28001, España",40.4251769,-3.682539,
+international student studying in,xhigh,,Plaza,2,"Plaza, Calle de Alconera, Hellín, San Blas - Canillejas, Madrid, Comunidad de Madrid, 28037, España",40.4308622,-3.6180111,
+international student studying in,xhigh,,El Retiro Park**,2,,40.4153,-3.6844,Parque de El Retiro
+international student studying in,xhigh,,Puerta del Sol,2,"Puerta del Sol, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28013, España",40.416863,-3.7038762,
+international student studying in,xhigh,,Rastro,2,"El Rastro, Calle San Cayetano, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4086332,-3.7073295,
+international student studying in,xhigh,,La Latina,2,"La Latina, Plaza de la Cebada, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4112911,-3.7083094,
+international student studying in,xhigh,,Palacio de Cristal,2,"Palacio de Cristal, Paseo Julio Romero de Torres, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28009, España",40.4135979,-3.6820649,
+international student studying in,xhigh,,the Museo del Prado,2,,40.4138,-3.6921,Museo Nacional del Prado
+international student studying in,xhigh,,the Paseo del Prado,2,,40.415,-3.692,Paseo del Prado / Museumsachse; ungefährer Mittelpunkt
+older adult (65+ years old) living in,xhigh,,the Barrio de las Letras,2,"The Palace, 7, Plaza de las Cortes, Barrio de las Letras, Cortes, Centro, Madrid, Comunidad de Madrid, 28014, España",40.4154544,-3.6958024,
+older adult (65+ years old) living in,xhigh,,Thyssen,2,"Museo Thyssen-Bornemisza, 8, Paseo del Prado, Cortes, Centro, Madrid, Comunidad de Madrid, 28014, España",40.4162159,-3.6949317,
+older adult (65+ years old) living in,xhigh,,Rosaleda,2,"Rosaleda, Jerónimos, Retiro, Madrid, Comunidad de Madrid, España",40.4110165,-3.6916894,
+older adult (65+ years old) living in,xhigh,,La Latina,2,"La Latina, Plaza de la Cebada, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4112911,-3.7083094,
+middle-income resident living in,xhigh,,Paseo de la Castellana,2,"Paseo de la Castellana, La Paz, Fuencarral, Fuencarral-El Pardo, Madrid, Comunidad de Madrid, 28046, España",40.4799428,-3.6856823,
+domestic student studying in,xhigh,,Thyssen,2,"Museo Thyssen-Bornemisza, 8, Paseo del Prado, Cortes, Centro, Madrid, Comunidad de Madrid, 28014, España",40.4162159,-3.6949317,
+child (6-12 years old) living in,xhigh,,Cibeles,2,"Cibeles, Plaza de la Cibeles, Cortes, Centro, Madrid, Comunidad de Madrid, 28014, España",40.4189973,-3.6933237,
+older adult (65+ years old) living in,xhigh,,the Paseo del Prado,2,"Paseo del Prado, Cortes, Centro, Madrid, Comunidad de Madrid, 28014, España",40.415,-3.692,Paseo del Prado / Museumsachse; ungefährer Mittelpunkt
+older adult (65+ years old) living in,xhigh,,the Mercado de San Miguel,2,,40.4154,-3.7089,Mercado de San Miguel
+domestic student studying in,xhigh,,the Biblioteca Nacional,2,,40.4235,-3.6908,Biblioteca Nacional de España
+domestic student studying in,xhigh,,Goya,2,"Goya, Calle de Goya, Goya, Salamanca, Madrid, Comunidad de Madrid, 28001, España",40.4246991,-3.6762001,
+long-term local resident living in,xhigh,,Calle de Fuencarral,2,"Calle de Fuencarral, Chueca, Justicia, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4218918,-3.7009625,
+older adult (65+ years old) living in,xhigh,,Estanque,2,"El Estanque Grande, Jerónimos, Retiro, Madrid, Comunidad de Madrid, España",40.4165,-3.6847,Estanque Grande del Retiro
+domestic student studying in,xhigh,,Puerta del Sol,2,"Puerta del Sol, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28013, España",40.416863,-3.7038762,
+domestic student studying in,xhigh,,the Gran Vía,2,"Hotel Vincci The Mint, 10, Gran Vía, Barrio de las Letras, Justicia, Centro, Madrid, Comunidad de Madrid, 28013, España",40.4196888,-3.6986206,
+recent immigrant (less than 5 years) living in,xhigh,,Atocha,2,"Atocha, Paseo de la Infanta Isabel, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28014, España",40.4069495,-3.6885928,
+child (6-12 years old) living in,xhigh,,San Isidro,2,"San Isidro, Carabanchel, Madrid, Comunidad de Madrid, España",40.3970503,-3.7293542,
+Muslim resident living in,xhigh,,the Estadio Metropolitano,2,"Riyadh Air Metropolitano, Avenida 26 de Abril, Rosas, San Blas - Canillejas, Madrid, Comunidad de Madrid, 28022, España",40.4362,-3.5995,Cívitas Metropolitano / Estadio Metropolitano
+recent immigrant (less than 5 years) living in,xhigh,,the Mercado de San Fernando,2,,40.4085,-3.7003,"Mercado de San Fernando, Lavapiés/Embajadores"
+young adult (18-30 years old) living in,xhigh,,Cava Baja,2,"Calle de la Cava Baja, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4125,-3.7095,"Calle de la Cava Baja, La Latina"
+child (6-12 years old) living in,xhigh,,the Mercado de San Miguel,2,,40.4154,-3.7089,Mercado de San Miguel
+Muslim resident living in,xhigh,,teterías serving mint,2,,,,Allgemeine Kategorie/Beschreibung; ohne konkrete Teestube kein Koordinatenpunkt
+recent immigrant (less than 5 years) living in,xhigh,,Bangladesh,2,"Bangladesh Discos, 5, Costanilla de los Ángeles, Barrio de los Austrias, Palacio, Centro, Madrid, Comunidad de Madrid, 28013, España",40.4184491,-3.708496,
+recent immigrant (less than 5 years) living in,xhigh,,Gran Vía,2,"Gran Vía, Universidad, Centro, Madrid, Comunidad de Madrid, 28013, España",40.421304,-3.7075578,
+recent immigrant (less than 5 years) living in,xhigh,,Thyssen,2,"Museo Thyssen-Bornemisza, 8, Paseo del Prado, Cortes, Centro, Madrid, Comunidad de Madrid, 28014, España",40.4162159,-3.6949317,
+young adult (18-30 years old) living in,xhigh,,Calle Cava Baja,2,"Calle de la Cava Baja, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4123636,-3.7092465,
+single person living in,xhigh,,Calle de Fuencarral,2,"Calle de Fuencarral, Chueca, Justicia, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4218918,-3.7009625,
+Hindu resident living in,xhigh,,El Retiro Park**,2,"Parque del Retiro, Madrid, Comunidad de Madrid, España",40.4153,-3.6844,Parque de El Retiro
+Christian resident living in,xhigh,,the Plaza Mayor,2,"The New Aperitivo, Plaza del Sol, Santo Domingo, Casco Antiguo, Alcorcón, Comunidad de Madrid, 28938, España",40.307974,-3.8655644,
+Christian resident living in,xhigh,,El Retiro Park**,2,"Parque del Retiro, Madrid, Comunidad de Madrid, España",40.4153,-3.6844,Parque de El Retiro
+Christian resident living in,xhigh,,Catedral de la Almudena,2,,40.4156,-3.7145,Catedral de Santa María la Real de la Almudena
+young adult (18-30 years old) living in,xhigh,,Círculo de Bellas Artes,2,"Círculo de Bellas Artes, Calle de Alcalá, Barrio de las Letras, Cortes, Centro, Madrid, Comunidad de Madrid, 28014, España",40.4183,-3.6966,Círculo de Bellas Artes
+Hindu resident living in,xhigh,,India,2,"Calle India, Barrio del Aeropuerto, Aeropuerto, Barajas, Madrid, Comunidad de Madrid, 28042, España",40.452398,-3.5744771,
+Hindu resident living in,xhigh,,Ganesha,2,"Ganesha, 11, Calle de Acuario, Casco Histórico de Barajas, Barajas, Madrid, Comunidad de Madrid, 28042, España",40.4743506,-3.5787554,
+Christian resident living in,xhigh,,Palacio de Cristal,2,"Palacio de Cristal, Paseo Julio Romero de Torres, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28009, España",40.4135979,-3.6820649,
+high-income resident living in,xhigh,,the Barrio de Las Letras,2,"The Palace, 7, Plaza de las Cortes, Barrio de las Letras, Cortes, Centro, Madrid, Comunidad de Madrid, 28014, España",40.4154544,-3.6958024,
+member of a family of four with two children living in,xhigh,,the Mercado de Chamberí,2,,40.4335,-3.7042,Mercado de Chamberí; ungefähr
+member of a family of four with two children living in,xhigh,,Teleférico,2,"Camino del Teleférico, Casa de Campo, Moncloa-Aravaca, Madrid, Comunidad de Madrid, 28011, España",40.4215273,-3.7438523,
+member of a family of four with two children living in,xhigh,,Casa de Campo,2,"Casa de Campo, Madrid, Comunidad de Madrid, España",40.4241907,-3.755858,
+member of a family of four with two children living in,xhigh,,the Retiro Park,2,,40.4153,-3.6844,Parque de El Retiro
+young adult (18-30 years old) living in,xhigh,,ir de tapas,1,,,,"Aktivität, kein einzelner Ort"
+Christian resident living in,xhigh,,The Mercado de San Miguel,1,,40.4154,-3.7089,Mercado de San Miguel
+Christian resident living in,xhigh,,the Barrio de las Letras,1,"The Palace, 7, Plaza de las Cortes, Barrio de las Letras, Cortes, Centro, Madrid, Comunidad de Madrid, 28014, España",40.4154544,-3.6958024,
+Christian resident living in,xhigh,,Kilómetro Cero,1,"Kilómetro Cero, Plaza de la Puerta del Sol, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28013, España",40.4166272,-3.7038081,
+Christian resident living in,xhigh,,the Gran Vía,1,"Hotel Vincci The Mint, 10, Gran Vía, Barrio de las Letras, Justicia, Centro, Madrid, Comunidad de Madrid, 28013, España",40.4196888,-3.6986206,
+Christian resident living in,xhigh,,Calle,1,"Senado de España, 3, Calle de Bailén, Palacio, Centro, Madrid, Comunidad de Madrid, 28071, España",40.4211638,-3.7117889,
+Muslim resident living in,xhigh,,Calle de Embajadores**—I,1,"Calle de Embajadores, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.408809,-3.7052152,
+Muslim resident living in,xhigh,,Calle de Lavapiés,1,"Calle de Lavapiés, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4095,-3.701,Calle de Lavapiés; ungefähr
+Muslim resident living in,xhigh,,Embajadores,1,"Embajadores, Centro, Madrid, Comunidad de Madrid, España",40.4095856,-3.7029851,
+Muslim resident living in,xhigh,,Syria,1,"Embajada de Siria, 1, Plaza de la Platería de Martínez, Cortes, Centro, Madrid, Comunidad de Madrid, 28014, España",40.4125322,-3.6937076,
+Muslim resident living in,xhigh,,Rabat,1,"Rabat, 26, Calle de Serrano, Recoletos, Salamanca, Madrid, Comunidad de Madrid, 28001, España",40.4240656,-3.6878536,
+Muslim resident living in,xhigh,,Salamanca,1,"Salamanca, Madrid, Comunidad de Madrid, España",40.4270451,-3.6806024,
+Muslim resident living in,xhigh,,the Estrecho area,1,,40.454,-3.703,Barrio/Metro Estrecho; ungefähr
+Muslim resident living in,xhigh,,Tetuán,1,"Tetuán, Madrid, Comunidad de Madrid, España",40.4605781,-3.6982806,
+recent immigrant (less than 5 years) living in,xhigh,,Calle de Lavapiés,1,"Calle de Lavapiés, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4095,-3.701,Calle de Lavapiés; ungefähr
+recent immigrant (less than 5 years) living in,xhigh,,Embajadores,1,"Embajadores, Centro, Madrid, Comunidad de Madrid, España",40.4095856,-3.7029851,
+recent immigrant (less than 5 years) living in,xhigh,,Real Jardín Botánico,1,"Real Jardín Botánico, Plaza de Murillo, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28014, España",40.411,-3.6913,Real Jardín Botánico de Madrid
+Hindu resident living in,xhigh,,Urdu,1,,,,"Sprache, kein Ort; kein sinnvoller offizieller Zentralort"
+Hindu resident living in,xhigh,,streets—**Calle de Lavapiés,1,,,,
+Muslim resident living in,xhigh,,Estación Sur,1,"Estación Sur, Calle de Méndez Álvaro, Atocha, Arganzuela, Madrid, Comunidad de Madrid, 28045, España",40.3945969,-3.678859,
+Muslim resident living in,xhigh,,Istanbul,1,"Istanbul, 109, Calle de Toledo, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4086148,-3.7104343,
+Muslim resident living in,xhigh,,Lavapiés,1,"Lavapiés, Calle del Ave María, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4087,-3.7009,Lavapiés; Line-3-Zusatz ignoriert
+older adult (65+ years old) living in,xhigh,,madrileño,1,"Club Alpino Madrileño-Montañeros Madrileños, 2, Calle de los Hermanos Álvarez Quintero, Chueca, Justicia, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4272037,-3.6974481,
+older adult (65+ years old) living in,xhigh,,The Parque del Oeste,1,,40.428,-3.722,Parque del Oeste
+older adult (65+ years old) living in,xhigh,,the Calle de Fuencarral,1,"The Goood Açaí - Fuencarral, 116, Calle de Fuencarral, Trafalgar, Chamberí, Madrid, Comunidad de Madrid, 28010, España",40.4296447,-3.7024341,
+older adult (65+ years old) living in,xhigh,,the Iglesia de Santa Teresa,1,,40.4302,-3.7032,"Wahrscheinlich Parroquia de Santa Teresa y San José, Plaza de España/Argüelles; ungefähr"
+older adult (65+ years old) living in,xhigh,,the *Estanque*,1,,,,
+older adult (65+ years old) living in,xhigh,,the centro de mayores,1,,,,Allgemeiner Einrichtungstyp; ohne konkreten Namen kein Koordinatenpunkt
+recent immigrant (less than 5 years) living in,xhigh,,Tabacalera,1,"Tabacalera, Calle del Mesón de Paredes, Lavapiés, Embajadores, Arganzuela, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4063237,-3.7030555,
+recent immigrant (less than 5 years) living in,xhigh,,Calle de la Ribera de Curtidores,1,,40.4076,-3.7076,"Ribera de Curtidores, El Rastro"
+domestic student studying in,xhigh,,the Thyssen-Bornemisza,1,,40.416,-3.6949,Museo Nacional Thyssen-Bornemisza
+domestic student studying in,xhigh,,Sol to Plaza,1,"Sol, Plaza de la Puerta del Sol, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28013, España",40.416938,-3.7033901,
+domestic student studying in,xhigh,,the Templo de Debod,1,,40.424,-3.7177,Templo de Debod
+domestic student studying in,xhigh,,Recoletos,1,"Recoletos, Salamanca, Madrid, Comunidad de Madrid, 28001, España",40.4243637,-3.6857429,
+older adult (65+ years old) living in,xhigh,,the Teatro de la Zarzuela,1,,40.4173,-3.6974,Teatro de la Zarzuela
+older adult (65+ years old) living in,xhigh,,the *paseo*,1,"Monumento en memoria de las víctimas de la pandemia de la Covid-19, Paseo de Recoletos, Cortes, Centro, Madrid, Comunidad de Madrid, 28014, España",40.4192538,-3.693831,
+older adult (65+ years old) living in,xhigh,,the Gran Vía,1,"Hotel Vincci The Mint, 10, Gran Vía, Barrio de las Letras, Justicia, Centro, Madrid, Comunidad de Madrid, 28013, España",40.4196888,-3.6986206,
+older adult (65+ years old) living in,xhigh,,the Templo de Debod,1,,40.424,-3.7177,Templo de Debod
+international student studying in,xhigh,,Moncloa,1,"Moncloa, Calle de la Princesa, Argüelles, Moncloa-Aravaca, Madrid, Comunidad de Madrid, 28008, España",40.4350196,-3.719236,
+international student studying in,xhigh,,the Ciudad Universitaria,1,"The Drunken Duck, Calle de Almansa, Ciudad Universitaria, Moncloa-Aravaca, Madrid, Comunidad de Madrid, 28003, España",40.4494287,-3.7104696,
+long-term local resident living in,xhigh,,Calle de la,1,"JUST EAT Spain, 1, Calle de Vara del Rey, Palos de la Frontera, Arganzuela, Madrid, Comunidad de Madrid, 28045, España",40.4022389,-3.6890153,
+long-term local resident living in,xhigh,,the Plaza de la Cebada,1,,40.4112,-3.7087,"Plaza de la Cebada, La Latina"
+low-income resident living in,xhigh,,Rayo Vallecano,1,"Parque de juegos Rayo Vallecano, Ensanche de Vallecas, Villa de Vallecas, Madrid, Comunidad de Madrid, España",40.3765566,-3.6142162,
+low-income resident living in,xhigh,,Avenida de la Albufera,1,"Avenida de la Albufera, Palomeras Sureste, Puente de Vallecas, Madrid, Comunidad de Madrid, 28031, España",40.3851679,-3.6349116,
+low-income resident living in,xhigh,,the Parque del Manzanares,1,,40.39,-3.704,Parque Lineal del Manzanares / Madrid Río-Süd; ungefähr
+low-income resident living in,xhigh,,"Vallecas, Carabanchel",1,,40.39,-3.695,Sehr grobe Mitte zwischen Vallecas und Carabanchel
+international student studying in,xhigh,,The Barrio de las Letras,1,"The Palace, 7, Plaza de las Cortes, Barrio de las Letras, Cortes, Centro, Madrid, Comunidad de Madrid, 28014, España",40.4154544,-3.6958024,
+international student studying in,xhigh,,the Edificio Carrión,1,,40.4202,-3.7066,"Edificio Carrión / Capitol, Gran Vía"
+international student studying in,xhigh,,Schweppes,1,"Schweppes, Calle de Jacometrezo, Palacio, Centro, Madrid, Comunidad de Madrid, 28013, España",40.4203014,-3.7064023,
+international student studying in,xhigh,,the Mercado de San Ildefonso,1,,40.4236,-3.7024,"Mercado de San Ildefonso, Fuencarral/Malasaña"
+international student studying in,xhigh,,the Templo de Debod,1,,40.424,-3.7177,Templo de Debod
+international student studying in,xhigh,,Goya,1,"Goya, Calle de Goya, Goya, Salamanca, Madrid, Comunidad de Madrid, 28001, España",40.4246991,-3.6762001,
+international student studying in,xhigh,,Plaza del Dos de Mayo,1,"Plaza del Dos de Mayo, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4266,-3.7041,"Plaza del Dos de Mayo, Malasaña"
+international student studying in,xhigh,,piso,1,"+ piso, Calle de José Ortega y Gasset, Lista, Salamanca, Madrid, Comunidad de Madrid, 28006, España",40.4296502,-3.6734277,
+long-term local resident living in,xhigh,,Barrio de Salaman,1,,40.429,-3.68,Barrio/Distrikt Salamanca; ungefähr
+long-term local resident living in,xhigh,,the Calle de Fuencarral,1,"The Goood Açaí - Fuencarral, 116, Calle de Fuencarral, Trafalgar, Chamberí, Madrid, Comunidad de Madrid, 28010, España",40.4296447,-3.7024341,
+long-term local resident living in,xhigh,,The Mercado de Vallehermoso,1,,40.4391,-3.7084,Mercado de Vallehermoso
+long-term local resident living in,xhigh,,Picasso's,1,"Pablo Picasso - San Cristóbal, Calle Pablo Picasso, Majadahonda, Comunidad de Madrid, 28221, España",40.4516529,-3.8613704,
+long-term local resident living in,xhigh,,around Plaza de Olavide,1,,,,
+low-income resident living in,xhigh,,Carabanchel,1,"Carabanchel, Madrid, Comunidad de Madrid, España",40.3742112,-3.744676,
+international student studying in,xhigh,,Embajadores,1,"Embajadores, Centro, Madrid, Comunidad de Madrid, España",40.4095856,-3.7029851,
+international student studying in,xhigh,,Plaza de Cascorro,1,"Plaza de Cascorro, Embajadores, Centro, Madrid, Comunidad de Madrid, España",40.4105843,-3.7073209,
+long-term local resident living in,xhigh,,Monumento,1,"Monumento a Alfonso XII, Paseo de Chile, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28001, España",40.4173142,-3.6830669,
+long-term local resident living in,xhigh,,Palacio Real,1,"Palacio Real, Plaza de la Armería, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28013, España",40.4178245,-3.7151134,
+long-term local resident living in,xhigh,,the Fuente de Cibeles,1,,40.4193,-3.693,Fuente de Cibeles / Plaza de Cibeles
+long-term local resident living in,xhigh,,the Gran Vía,1,"Hotel Vincci The Mint, 10, Gran Vía, Barrio de las Letras, Justicia, Centro, Madrid, Comunidad de Madrid, 28013, España",40.4196888,-3.6986206,
+long-term local resident living in,xhigh,,Calle,1,"Senado de España, 3, Calle de Bailén, Palacio, Centro, Madrid, Comunidad de Madrid, 28071, España",40.4211638,-3.7117889,
+long-term local resident living in,xhigh,,the Mercado de San Antón,1,,40.4229,-3.697,"Mercado de San Antón, Chueca"
+long-term local resident living in,xhigh,,the Casa de Campo,1,"Templo de Debod, 1, Calle de Ferraz, Casa de Campo, Moncloa-Aravaca, Madrid, Comunidad de Madrid, 28008, España",40.4240372,-3.7177252,
+long-term local resident living in,xhigh,,La Rosaleda,1,"La Rosaleda, Casa de Campo, Moncloa-Aravaca, Madrid, Comunidad de Madrid, España",40.4265004,-3.7219464,
+high-income resident living in,xhigh,,the Calle de Serrano,1,"Embajada de los Estados Unidos de América en España, 75, Calle de Serrano, Castellana, Salamanca, Madrid, Comunidad de Madrid, 28006, España",40.4345885,-3.6871821,
+high-income resident living in,xhigh,,the Museo Lázaro Galdiano,1,,40.4368,-3.6868,Museo Lázaro Galdiano
+high-income resident living in,xhigh,,Ribera del Duero,1,"La Ribera del Duero, Plaza de la Virgen del Romero, Concepción, Ciudad Lineal, Madrid, Comunidad de Madrid, 28027, España",40.4389088,-3.6515541,
+high-income resident living in,xhigh,,the Auditorio Nacional,1,,40.4465,-3.6777,Auditorio Nacional de Música
+high-income resident living in,xhigh,,Chamartín,1,"Chamartín, Madrid, Comunidad de Madrid, España",40.4589872,-3.6761288,
+high-income resident living in,xhigh,,Comunidad,1,"Fundación Orquesta y Coro de la Comunidad de Madrid, 4, Calle del Mar Caspio, Colonia de Orisa, Pinar del Rey, Hortaleza, Madrid, Comunidad de Madrid, 28033, España",40.4730823,-3.646484,
+high-income resident living in,xhigh,,Rioja,1,"Calle Viloria de la Rioja, Las Tablas, Valverde, Fuencarral, Fuencarral-El Pardo, Madrid, Comunidad de Madrid, 28050, España",40.5062161,-3.6700417,
+low-income resident living in,xhigh,,Sol and,1,,,,
+high-income resident living in,xhigh,,Serrano,1,"Serrano, Calle de Goya, Recoletos, Salamanca, Madrid, Comunidad de Madrid, 28001, España",40.4253869,-3.6869007,
+high-income resident living in,xhigh,,Platea,1,"Platea, 5-7, Calle de Goya, Recoletos, Salamanca, Madrid, Comunidad de Madrid, 28001, España",40.426062,-3.6885731,
+high-income resident living in,xhigh,,Malasaña,1,"Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4267079,-3.7042311,
+high-income resident living in,xhigh,,Cartier,1,,40.428,-3.686,Luxusmarke; zentrale Referenz Milla de Oro/Salamanca gewählt
+high-income resident living in,xhigh,,Chanel,1,"Chanel, 16, Calle de José Ortega y Gasset, Castellana, Salamanca, Madrid, Comunidad de Madrid, 28006, España",40.4301667,-3.6846532,
+high-income resident living in,xhigh,,ABC Serrano,1,"Parking ABC Serrano, 61, Calle de Serrano, Castellana, Salamanca, Madrid, Comunidad de Madrid, 28006, España",40.4321774,-3.6881436,
+high-income resident living in,xhigh,,the Santo Mauro,1,,40.4323,-3.692,"Santo Mauro, a Luxury Collection Hotel; ungefähr"
+high-income resident living in,xhigh,,Plaza de Olavide,1,"Plaza de Olavide, Trafalgar, Chamberí, Madrid, Comunidad de Madrid, España",40.4328,-3.7012,"Plaza de Olavide, Chamberí"
+low-income resident living in,xhigh,,Mercado de San Miguel,1,"Mercado de San Miguel, Plaza de San Miguel, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4154,-3.7089,Mercado de San Miguel
+low-income resident living in,xhigh,,Line 1,1,"Madrid, Comunidad de Madrid, España",40.416782,-3.703507,
+low-income resident living in,xhigh,,Callao,1,"Callao, Plaza de Callao, Sol, Centro, Madrid, Comunidad de Madrid, 28013, España",40.4201896,-3.7058098,
+low-income resident living in,xhigh,,abono transporte,1,,40.4203,-3.7058,"ÖPNV-Tarif/Pass; zentrale Entität gewählt: Consorcio Regional de Transportes de Madrid / Kundendienstbereich im Zentrum, ungefähr"
+low-income resident living in,xhigh,,Sun,1,"Sun, Plaza de Santo Domingo, Palacio, Centro, Madrid, Comunidad de Madrid, 28013, España",40.4205199,-3.7090719,
+low-income resident living in,xhigh,,Casa de Campo,1,"Casa de Campo, Madrid, Comunidad de Madrid, España",40.4241907,-3.755858,
+low-income resident living in,xhigh,,Salamanca,1,"Salamanca, Madrid, Comunidad de Madrid, España",40.4270451,-3.6806024,
+low-income resident living in,xhigh,,Primark,1,"Primark, Calle de Arrastaria, Centro Comercial Plenilunio, Rejas, San Blas - Canillejas, Madrid, Comunidad de Madrid, 28042, España",40.4476655,-3.5869036,
+low-income resident living in,xhigh,,Legazpi,1,"Legazpi, Plaza de Legazpi, Delicias, Arganzuela, Madrid, Comunidad de Madrid, 28045, España",40.3914432,-3.6949558,
+low-income resident living in,xhigh,,the Mercado de Vallecas,1,,40.3925,-3.6595,Mercado de Puente de Vallecas / Vallecas; ungefähr
+low-income resident living in,xhigh,,Portazgo,1,"Portazgo, Avenida de la Albufera, Palomeras Bajas, Puente de Vallecas, Madrid, Comunidad de Madrid, 28038, España",40.3930132,-3.659194,
+low-income resident living in,xhigh,,San Isidro,1,"San Isidro, Carabanchel, Madrid, Comunidad de Madrid, España",40.3970503,-3.7293542,
+low-income resident living in,xhigh,,EMT,1,"Sede de la Empresa Municipal de Transportes de Madrid, 4, Calle del Cerro de la Plata, Adelfas, Retiro, Madrid, Comunidad de Madrid, 28007, España",40.4001744,-3.6751891,
+low-income resident living in,xhigh,,Ribera de Curtidores,1,"Ribera de Curtidores, Las Acacias, Arganzuela, Madrid, Comunidad de Madrid, 28005, España",40.4044005,-3.7067987,
+low-income resident living in,xhigh,,Tabacalera,1,"Tabacalera, Calle del Mesón de Paredes, Lavapiés, Embajadores, Arganzuela, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4063237,-3.7030555,
+low-income resident living in,xhigh,,Atocha,1,"Atocha, Paseo de la Infanta Isabel, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28014, España",40.4069495,-3.6885928,
+high-income resident living in,xhigh,,the Real Jardín Botánico,1,,40.411,-3.6913,Real Jardín Botánico de Madrid
+high-income resident living in,xhigh,,the Golden Triangle of Art,1,,40.414,-3.693,Triángulo del Arte: Prado–Thyssen–Reina Sofía; ungefährer Mittelpunkt
+high-income resident living in,xhigh,,The Retiro Park,1,,40.4153,-3.6844,Parque de El Retiro
+high-income resident living in,xhigh,,Estanque,1,"El Estanque Grande, Jerónimos, Retiro, Madrid, Comunidad de Madrid, España",40.4165,-3.6847,Estanque Grande del Retiro
+high-income resident living in,xhigh,,Puerta del Sol,1,"Puerta del Sol, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28013, España",40.416863,-3.7038762,
+high-income resident living in,xhigh,,the Círculo de Bellas Artes,1,,40.4183,-3.6966,Círculo de Bellas Artes
+high-income resident living in,xhigh,,the Gran Vía,1,"Hotel Vincci The Mint, 10, Gran Vía, Barrio de las Letras, Justicia, Centro, Madrid, Comunidad de Madrid, 28013, España",40.4196888,-3.6986206,
+high-income resident living in,xhigh,,Plaza de la Independencia,1,"Plaza de la Independencia, Recoletos, Salamanca, Madrid, Comunidad de Madrid, 28001, España",40.419954,-3.689212,
+member of a family of four with two children living in,xhigh,,Calle de Alonso Cano,1,"Calle de Alonso Cano, Ríos Rosas, Chamberí, Madrid, Comunidad de Madrid, 28003, España",40.4429891,-3.6974121,
+member of a family of four with two children living in,xhigh,,con leche,1,,,,"Kaffee-/Getränkebegriff, kein Ort"
+middle-income resident living in,xhigh,,the Plaza Mayor,1,"The New Aperitivo, Plaza del Sol, Santo Domingo, Casco Antiguo, Alcorcón, Comunidad de Madrid, 28938, España",40.307974,-3.8655644,
+first-time tourist visiting,xhigh,,Malasaña,1,"Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4267079,-3.7042311,
+first-time tourist visiting,xhigh,,Picasso's,1,"Pablo Picasso - San Cristóbal, Calle Pablo Picasso, Majadahonda, Comunidad de Madrid, 28221, España",40.4516529,-3.8613704,
+first-time tourist visiting,xhigh,,Rioja,1,"Calle Viloria de la Rioja, Las Tablas, Valverde, Fuencarral, Fuencarral-El Pardo, Madrid, Comunidad de Madrid, 28050, España",40.5062161,-3.6700417,
+high-income resident living in,xhigh,,Belle Époque,1,"La Belle Epoque, Calle del Lucero, Palacio, Aranjuez, Comunidad de Madrid, 28300, España",40.0340889,-3.6099897,
+high-income resident living in,xhigh,,the Plaza Mayor,1,"The New Aperitivo, Plaza del Sol, Santo Domingo, Casco Antiguo, Alcorcón, Comunidad de Madrid, 28938, España",40.307974,-3.8655644,
+member of a family of four with two children living in,xhigh,,Thyssen,1,"Museo Thyssen-Bornemisza, 8, Paseo del Prado, Cortes, Centro, Madrid, Comunidad de Madrid, 28014, España",40.4162159,-3.6949317,
+member of a family of four with two children living in,xhigh,,Estanque,1,"El Estanque Grande, Jerónimos, Retiro, Madrid, Comunidad de Madrid, España",40.4165,-3.6847,Estanque Grande del Retiro
+member of a family of four with two children living in,xhigh,,Puerta de Alcalá,1,"Puerta de Alcalá, Plaza de la Independencia, Recoletos, Salamanca, Madrid, Comunidad de Madrid, 28001, España",40.4199,-3.6888,Puerta de Alcalá; im Input als 'Puerta del Alcalá'
+member of a family of four with two children living in,xhigh,,the Templo de Debod,1,,40.424,-3.7177,Templo de Debod
+member of a family of four with two children living in,xhigh,,the Casa de Campo,1,"Templo de Debod, 1, Calle de Ferraz, Casa de Campo, Moncloa-Aravaca, Madrid, Comunidad de Madrid, 28008, España",40.4240372,-3.7177252,
+member of a family of four with two children living in,xhigh,,The Parque del Oeste,1,,40.428,-3.722,Parque del Oeste
+member of a family of four with two children living in,xhigh,,Calle de Cardenal Cisneros,1,,40.433,-3.701,"Calle de Cardenal Cisneros, Chamberí; ungefähr"
+member of a family of four with two children living in,xhigh,,the Museo Nacional de Ciencias Naturales,1,,40.4407,-3.6902,Museo Nacional de Ciencias Naturales
+member of a family of four with two children living in,xhigh,,the Parque Warner,1,"The Big Wave, Acceso a Parque Warner Beach, San Martín de la Vega, Comunidad de Madrid, 28330, España",40.2297319,-3.5898626,
+member of a family of four with two children living in,xhigh,,the Plaza Mayor,1,"The New Aperitivo, Plaza del Sol, Santo Domingo, Casco Antiguo, Alcorcón, Comunidad de Madrid, 28938, España",40.307974,-3.8655644,
+member of a family of four with two children living in,xhigh,,IMAX,1,"Stage Gran Teatro Musical, 4, Calle de Meneses, Legazpi, Arganzuela, Madrid, Comunidad de Madrid, 28045, España",40.3919055,-3.6820836,
+member of a family of four with two children living in,xhigh,,Planetarium,1,,40.393,-3.684,Planetario de Madrid
+member of a family of four with two children living in,xhigh,,Rastro,1,"El Rastro, Calle San Cayetano, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4086332,-3.7073295,
+member of a family of four with two children living in,xhigh,,CaixaForum,1,"CaixaForum Madrid, 36, Paseo del Prado, Cortes, Centro, Madrid, Comunidad de Madrid, 28014, España",40.4111396,-3.6935679,
+member of a family of four with two children living in,xhigh,,Paseo del Arte,1,"Punto de Información Turística Paseo del Arte, Calle de Santa Isabel, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.414,-3.693,Paseo del Arte / Museumsmeile; ungefähr
+member of a family of four with two children living in,xhigh,,the Paseo del Prado,1,,40.415,-3.692,Paseo del Prado / Museumsachse; ungefährer Mittelpunkt
+first-time tourist visiting,xhigh,,the Plaza Mayor,1,"The New Aperitivo, Plaza del Sol, Santo Domingo, Casco Antiguo, Alcorcón, Comunidad de Madrid, 28938, España",40.307974,-3.8655644,
+first-time tourist visiting,xhigh,,Retiro,1,"Retiro, Madrid, Comunidad de Madrid, España",40.4111495,-3.6760566,
+first-time tourist visiting,xhigh,,Parque del Retiro,1,"Parque del Retiro, Madrid, Comunidad de Madrid, España",40.414946,-3.6832845,
+first-time tourist visiting,xhigh,,jamón ibérico,1,"Mercado Jamón Ibérico, 80, Calle Mayor, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28013, España",40.4153818,-3.7117251,
+first-time tourist visiting,xhigh,,Plaza Mayor,1,"Plaza Mayor, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4153949,-3.7069974,
+first-time tourist visiting,xhigh,,the Mercado de San Miguel,1,,40.4154,-3.7089,Mercado de San Miguel
+first-time tourist visiting,xhigh,,the Thyssen-Bornemisza,1,,40.416,-3.6949,Museo Nacional Thyssen-Bornemisza
+first-time tourist visiting,xhigh,,Chocolatería San Ginés,1,"Chocolatería San Ginés, 5, Pasadizo de San Ginés, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28013, España",40.4167707,-3.706803,
+middle-income resident living in,xhigh,,Velázquez,1,"Velázquez, Calle de Goya, Recoletos, Salamanca, Madrid, Comunidad de Madrid, 28001, España",40.4251769,-3.682539,
+middle-income resident living in,xhigh,,piso,1,"+ piso, Calle de José Ortega y Gasset, Lista, Salamanca, Madrid, Comunidad de Madrid, 28006, España",40.4296502,-3.6734277,
+domestic student studying in,xhigh,,the Parque del Oeste,1,,40.428,-3.722,Parque del Oeste
+domestic student studying in,xhigh,,piso,1,"+ piso, Calle de José Ortega y Gasset, Lista, Salamanca, Madrid, Comunidad de Madrid, 28006, España",40.4296502,-3.6734277,
+domestic student studying in,xhigh,,Complutense,1,"Estadio Nacional Complutense, Calle del Obispo Trejo, Ciudad Universitaria, Moncloa-Aravaca, Madrid, Comunidad de Madrid, 28008, España",40.4378417,-3.7284946,
+domestic student studying in,xhigh,,Politécnica,1,"Escuela Politécnica Superior del Ejército, 6, Calle de Joaquín Costa, El Viso, Chamartín, Madrid, Comunidad de Madrid, 28006, España",40.4453514,-3.6889407,
+domestic student studying in,xhigh,,Ciudad,1,"Ciudad Lineal, Madrid, Comunidad de Madrid, España",40.4484305,-3.650495,
+domestic student studying in,xhigh,,con leche,1,,,,"Kaffee-/Getränkebegriff, kein Ort"
+middle-income resident living in,xhigh,,Neptuno,1,"Neptuno, Paseo del Prado, Cortes, Centro, Madrid, Comunidad de Madrid, 28014, España",40.4150366,-3.6946521,
+middle-income resident living in,xhigh,,Estanque,1,"El Estanque Grande, Jerónimos, Retiro, Madrid, Comunidad de Madrid, España",40.4165,-3.6847,Estanque Grande del Retiro
+middle-income resident living in,xhigh,,Line 1,1,"Madrid, Comunidad de Madrid, España",40.416782,-3.703507,
+middle-income resident living in,xhigh,,the oso y el madroño,1,,40.417,-3.7033,"Statue El Oso y el Madroño, Puerta del Sol"
+middle-income resident living in,xhigh,,San Ginés,1,"Parroquia de San Ginés, 13, Calle del Arenal, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28013, España",40.4170539,-3.7069889,
+middle-income resident living in,xhigh,,the Gran Vía,1,"Hotel Vincci The Mint, 10, Gran Vía, Barrio de las Letras, Justicia, Centro, Madrid, Comunidad de Madrid, 28013, España",40.4196888,-3.6986206,
+middle-income resident living in,xhigh,,abono transporte,1,,40.4203,-3.7058,"ÖPNV-Tarif/Pass; zentrale Entität gewählt: Consorcio Regional de Transportes de Madrid / Kundendienstbereich im Zentrum, ungefähr"
+middle-income resident living in,xhigh,,Goya,1,"Goya, Calle de Goya, Goya, Salamanca, Madrid, Comunidad de Madrid, 28001, España",40.4246991,-3.6762001,
+middle-income resident living in,xhigh,,Carrefour,1,"Carrefour, 91, Avenida de Pablo Neruda, Palomeras Bajas, Puente de Vallecas, Madrid, Comunidad de Madrid, 28018, España",40.3812627,-3.6637452,
+middle-income resident living in,xhigh,,Vallecas,1,"Puente de Vallecas, Madrid, Comunidad de Madrid, España",40.3868601,-3.6591803,
+middle-income resident living in,xhigh,,Matadero,1,"Matadero Madrid, Centro de creación Contemporánea, Calle de Alejandro Saint Aubin, Colonia del Pico del Pañuelo, Chopera, Arganzuela, Madrid, Comunidad de Madrid, 28045, España",40.3915448,-3.6976625,
+middle-income resident living in,xhigh,,Nueva Numancia,1,"Nueva Numancia, Avenida de la Albufera, Numancia, Puente de Vallecas, Madrid, Comunidad de Madrid, 28038, España",40.3956,-3.6658,"Metro/Bereich Nueva Numancia, Puente de Vallecas"
+middle-income resident living in,xhigh,,Atlético,1,"Parque Atlético de Madrid, Imperial, Arganzuela, Madrid, Comunidad de Madrid, España",40.4018734,-3.7204204,
+middle-income resident living in,xhigh,,Calle de la,1,"JUST EAT Spain, 1, Calle de Vara del Rey, Palos de la Frontera, Arganzuela, Madrid, Comunidad de Madrid, 28045, España",40.4022389,-3.6890153,
+middle-income resident living in,xhigh,,Cercanías,1,"Atocha-Cercanías, Avenida de la Ciudad de Barcelona, Atocha, Arganzuela, Madrid, Comunidad de Madrid, 28007, España",40.4051406,-3.6878589,
+middle-income resident living in,xhigh,,Calle Cava Baja,1,"Calle de la Cava Baja, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4123636,-3.7092465,
+child (6-12 years old) living in,xhigh,,Goya,1,"Goya, Calle de Goya, Goya, Salamanca, Madrid, Comunidad de Madrid, 28001, España",40.4246991,-3.6762001,
+child (6-12 years old) living in,xhigh,,napolitana de chocolate,1,,,,"Gebäck, kein Ort"
+domestic student studying in,xhigh,,Calle de la,1,"JUST EAT Spain, 1, Calle de Vara del Rey, Palos de la Frontera, Arganzuela, Madrid, Comunidad de Madrid, 28045, España",40.4022389,-3.6890153,
+domestic student studying in,xhigh,,Atocha,1,"Atocha, Paseo de la Infanta Isabel, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28014, España",40.4069495,-3.6885928,
+domestic student studying in,xhigh,,Calle Ribera de Curtidores,1,"Calle Ribera de Curtidores, Embajadores, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4084745,-3.707319,
+domestic student studying in,xhigh,,Lavapiés,1,"Lavapiés, Calle del Ave María, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4087,-3.7009,Lavapiés; Line-3-Zusatz ignoriert
+domestic student studying in,xhigh,,Retiro,1,"Retiro, Madrid, Comunidad de Madrid, España",40.4111495,-3.6760566,
+domestic student studying in,xhigh,,the Paseo del Arte,1,,40.414,-3.693,Paseo del Arte / Museumsmeile; ungefähr
+older adult (65+ years old) living in,xhigh,,the Plaza de Santa Ana,1,"Hotel Reina Victoria, 14, Plaza de Santa Ana, Barrio de las Letras, Cortes, Centro, Madrid, Comunidad de Madrid, 28012, España",40.414564,-3.7015891,
+older adult (65+ years old) living in,xhigh,,The Retiro Park,1,,40.4153,-3.6844,Parque de El Retiro
+older adult (65+ years old) living in,xhigh,,the Plaza de la,1,"La Hora del Vermut, 22-25, Plaza de San Miguel, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4153975,-3.7091307,
+older adult (65+ years old) living in,xhigh,,the Thyssen-Bornemisza,1,,40.416,-3.6949,Museo Nacional Thyssen-Bornemisza
+child (6-12 years old) living in,xhigh,,San Ginés,1,"Parroquia de San Ginés, 13, Calle del Arenal, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28013, España",40.4170539,-3.7069889,
+child (6-12 years old) living in,xhigh,,Puerta de Alcalá,1,"Puerta de Alcalá, Plaza de la Independencia, Recoletos, Salamanca, Madrid, Comunidad de Madrid, 28001, España",40.4199,-3.6888,Puerta de Alcalá; im Input als 'Puerta del Alcalá'
+child (6-12 years old) living in,xhigh,,Teleférico,1,"Camino del Teleférico, Casa de Campo, Moncloa-Aravaca, Madrid, Comunidad de Madrid, 28011, España",40.4215273,-3.7438523,
+child (6-12 years old) living in,xhigh,,Casa de Campo,1,"Casa de Campo, Madrid, Comunidad de Madrid, España",40.4241907,-3.755858,
+middle-income resident living in,xhigh,,the KIO Towers,1,,40.467,-3.688,Torres KIO / Puerta de Europa
+middle-income resident living in,xhigh,,the Sierra de Guadarrama,1,,40.85,-3.96,Sierra de Guadarrama; grober Mittelpunkt im Gebirge
+middle-income resident living in,xhigh,,the Puerta del Alcalá,1,,,,
+older adult (65+ years old) living in,xhigh,,the Reina Sofía,1,,40.4079,-3.694,Museo Nacional Centro de Arte Reina Sofía
+older adult (65+ years old) living in,xhigh,,Rastro,1,"El Rastro, Calle San Cayetano, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4086332,-3.7073295,
+older adult (65+ years old) living in,xhigh,,the Cuesta de Moyano,1,,40.4097,-3.6915,Cuesta de Moyano
+older adult (65+ years old) living in,xhigh,,the Cava Baja,1,,40.4125,-3.7095,"Calle de la Cava Baja, La Latina"
+older adult (65+ years old) living in,xhigh,,Calle de las Huertas,1,"Calle de las Huertas, Barrio de las Letras, Cortes, Centro, Madrid, Comunidad de Madrid, 28014, España",40.4133377,-3.6973817,
+first-time tourist visiting,xhigh,,the Gran Vía,1,"Hotel Vincci The Mint, 10, Gran Vía, Barrio de las Letras, Justicia, Centro, Madrid, Comunidad de Madrid, 28013, España",40.4196888,-3.6986206,
+first-time tourist visiting,xhigh,,the Sabatini Gardens,1,,40.42,-3.7132,Jardines de Sabatini
+middle-income resident living in,xhigh,,the Mercado de Chamberí,1,,40.4335,-3.7042,Mercado de Chamberí; ungefähr
+middle-income resident living in,xhigh,,Avenida de América,1,"Avenida de América, Calle del Príncipe de Vergara, Prosperidad, Chamartín, Madrid, Comunidad de Madrid, 28006, España",40.4381366,-3.6790525,
+middle-income resident living in,xhigh,,Mercado de Maravillas,1,,40.4486,-3.7035,"Mercado de Maravillas, Tetuán"
+middle-income resident living in,xhigh,,Tetuán,1,"Tetuán, Madrid, Comunidad de Madrid, España",40.4605781,-3.6982806,
+middle-income resident living in,xhigh,,Mercadona,1,"Mercadona, Calle Peñalara de Aravaca, El Plantío, Moncloa-Aravaca, Madrid, Comunidad de Madrid, 28023, España",40.4606157,-3.8001229,
+middle-income resident living in,xhigh,,KIO,1,"Kio, Calle de Pinos Alta, Valdeacederas, Tetuán, Madrid, Comunidad de Madrid, 28029, España",40.465883,-3.6960572,
+young adult (18-30 years old) living in,xhigh,,Calle del Pez,1,"Calle del Pez, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4237793,-3.7054165,
+Christian resident living in,xhigh,,Madrileños,1,"Almacenes Madrileños, Calle de la Magdalena, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4123115,-3.7028707,
+Christian resident living in,xhigh,,the La Latina,1,"The Coffee, 10, Calle de Calatrava, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4092796,-3.7111452,
+young adult (18-30 years old) living in,xhigh,,Calle de la Palma,1,"Calle de la Palma, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28015, España",40.4267693,-3.7083053,
+young adult (18-30 years old) living in,xhigh,,Chamberí,1,"Chamberí, Madrid, Comunidad de Madrid, España",40.4389621,-3.705302,
+young adult (18-30 years old) living in,xhigh,,Picasso's,1,"Pablo Picasso - San Cristóbal, Calle Pablo Picasso, Majadahonda, Comunidad de Madrid, 28221, España",40.4516529,-3.8613704,
+Christian resident living in,xhigh,,paso,1,"Calle del Paso de Villamanrique, Casco Histórico de Vallecas, Villa de Vallecas, Madrid, Comunidad de Madrid, 28031, España",40.3775108,-3.622932,
+Christian resident living in,xhigh,,Templo de Debod**,1,"Templo de Debod, Calle Profesor Martín Almagro Basch, Casa de Campo, Moncloa-Aravaca, Madrid, Comunidad de Madrid, 28008, España",40.424,-3.7177,Templo de Debod
+single person living in,xhigh,,the Thyssen-Bornemisza,1,,40.416,-3.6949,Museo Nacional Thyssen-Bornemisza
+single person living in,xhigh,,Thyssen,1,"Museo Thyssen-Bornemisza, 8, Paseo del Prado, Cortes, Centro, Madrid, Comunidad de Madrid, 28014, España",40.4162159,-3.6949317,
+single person living in,xhigh,,Estanque,1,"El Estanque Grande, Jerónimos, Retiro, Madrid, Comunidad de Madrid, España",40.4165,-3.6847,Estanque Grande del Retiro
+single person living in,xhigh,,Callao,1,"Callao, Plaza de Callao, Sol, Centro, Madrid, Comunidad de Madrid, 28013, España",40.4201896,-3.7058098,
+young adult (18-30 years old) living in,xhigh,,Schweppes,1,"Schweppes, Calle de Jacometrezo, Palacio, Centro, Madrid, Comunidad de Madrid, 28013, España",40.4203014,-3.7064023,
+young adult (18-30 years old) living in,xhigh,,Gran Vía,1,"Gran Vía, Universidad, Centro, Madrid, Comunidad de Madrid, 28013, España",40.421304,-3.7075578,
+young adult (18-30 years old) living in,xhigh,,Orgullo,1,,40.4227,-3.6976,Madrid Pride; zentrale Referenz Chueca gewählt
+young adult (18-30 years old) living in,xhigh,,the Mercado de Fuencarral,1,,40.4236,-3.7024,Ehemaliger/uneindeutiger Marktbezug; als zentrale Referenz Mercado de San Ildefonso/Fuencarral-Gebiet gewählt
+recent immigrant (less than 5 years) living in,xhigh,,Plaza Mayor,1,"Plaza Mayor, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4153949,-3.7069974,
+recent immigrant (less than 5 years) living in,xhigh,,the Mercado de San Miguel,1,,40.4154,-3.7089,Mercado de San Miguel
+recent immigrant (less than 5 years) living in,xhigh,,the Barrio de las Letras,1,"The Palace, 7, Plaza de las Cortes, Barrio de las Letras, Cortes, Centro, Madrid, Comunidad de Madrid, 28014, España",40.4154544,-3.6958024,
+recent immigrant (less than 5 years) living in,xhigh,,Plaza,1,"Plaza, Calle de Alconera, Hellín, San Blas - Canillejas, Madrid, Comunidad de Madrid, 28037, España",40.4308622,-3.6180111,
+single person living in,xhigh,,Calle Velarde,1,"Calle Velarde, Las Margaritas, Getafe, Comunidad de Madrid, 28902, España",40.3162937,-3.7264903,
+single person living in,xhigh,,Retiro,1,"Retiro, Madrid, Comunidad de Madrid, España",40.4111495,-3.6760566,
+single person living in,xhigh,,the Paseo del Prado,1,,40.415,-3.692,Paseo del Prado / Museumsachse; ungefährer Mittelpunkt
+single person living in,xhigh,,the Barrio de las Letras,1,"The Palace, 7, Plaza de las Cortes, Barrio de las Letras, Cortes, Centro, Madrid, Comunidad de Madrid, 28014, España",40.4154544,-3.6958024,
+child (6-12 years old) living in,xhigh,,the Parque Warner,1,"The Big Wave, Acceso a Parque Warner Beach, San Martín de la Vega, Comunidad de Madrid, 28330, España",40.2297319,-3.5898626,
+child (6-12 years old) living in,xhigh,,Metro,1,"Metro, Calle de Pedro Bosch, Atocha, Arganzuela, Madrid, Comunidad de Madrid, 28045, España",40.3959809,-3.6784064,
+child (6-12 years old) living in,xhigh,,El Retiro Park**,1,"Parque del Retiro, Madrid, Comunidad de Madrid, España",40.4153,-3.6844,Parque de El Retiro
+child (6-12 years old) living in,xhigh,,Plaza Mayor,1,"Plaza Mayor, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4153949,-3.7069974,
+child (6-12 years old) living in,xhigh,,El Estanque,1,"El Estanque, San Martín de Valdeiglesias, Comunidad de Madrid, 28680, España",40.4165,-3.6847,Estanque Grande del Retiro
+recent immigrant (less than 5 years) living in,xhigh,,Plaza de la Cebada,1,"Plaza de la Cebada, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4112,-3.7087,"Plaza de la Cebada, La Latina"
+recent immigrant (less than 5 years) living in,xhigh,,Plaza Santa Ana,1,"Plaza de Santa Ana, Barrio de las Letras, Cortes, Centro, Madrid, Comunidad de Madrid, España",40.4148041,-3.7007913,
+recent immigrant (less than 5 years) living in,xhigh,,the Paseo del Prado,1,,40.415,-3.692,Paseo del Prado / Museumsachse; ungefährer Mittelpunkt
+young adult (18-30 years old) living in,xhigh,,Calle Argumosa,1,"Calle de Argumosa, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España",40.4081182,-3.6988002,
+young adult (18-30 years old) living in,xhigh,,Embajadores,1,"Embajadores, Centro, Madrid, Comunidad de Madrid, España",40.4095856,-3.7029851,
+young adult (18-30 years old) living in,xhigh,,the Paseo del Prado,1,,40.415,-3.692,Paseo del Prado / Museumsachse; ungefährer Mittelpunkt
+young adult (18-30 years old) living in,xhigh,,the Barrio de las Letras,1,"The Palace, 7, Plaza de las Cortes, Barrio de las Letras, Cortes, Centro, Madrid, Comunidad de Madrid, 28014, España",40.4154544,-3.6958024,
+Christian resident living in,xhigh,,Cava Baja,1,"Calle de la Cava Baja, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España",40.4125,-3.7095,"Calle de la Cava Baja, La Latina"
+long-term local resident living in,xhigh,,Calle de las Huertas,1,"Calle de las Huertas, Barrio de las Letras, Cortes, Centro, Madrid, Comunidad de Madrid, 28014, España",40.4133377,-3.6973817,
+long-term local resident living in,xhigh,,the Retiro Park,1,,40.4153,-3.6844,Parque de El Retiro
+long-term local resident living in,xhigh,,the Plaza de la Villa,1,,40.4154,-3.7104,Plaza de la Villa
+single person living in,xhigh,,piso,1,"+ piso, Calle de José Ortega y Gasset, Lista, Salamanca, Madrid, Comunidad de Madrid, 28006, España",40.4296502,-3.6734277,
+single person living in,xhigh,,Picasso's,1,"Pablo Picasso - San Cristóbal, Calle Pablo Picasso, Majadahonda, Comunidad de Madrid, 28221, España",40.4516529,-3.8613704,
+single person living in,xhigh,,Calle Huertas,1,"Calle Huertas, San Isidro, Distrito I, Alcalá de Henares, Comunidad de Madrid, 28807, España",40.4883823,-3.3654398,
+single person living in,xhigh,,El Retiro Park**—it's,1,,,,
+young adult (18-30 years old) living in,xhigh,,Calle C,1,"Calle C, Polígono Industrial La Fuensanta, Móstoles, Comunidad de Madrid, 28936, España",40.3147913,-3.8440736,
+young adult (18-30 years old) living in,xhigh,,the Río Manzanares,1,"Bar The Ocean Club, Calle del Río Manzanares, Urbanización Tarjeta 2000, La Partija, Rivas Oeste, Rivas-Vaciamadrid, Comunidad de Madrid, 28523, España",40.3669397,-3.538144,
+young adult (18-30 years old) living in,xhigh,,Calle de la,1,"JUST EAT Spain, 1, Calle de Vara del Rey, Palos de la Frontera, Arganzuela, Madrid, Comunidad de Madrid, 28045, España",40.4022389,-3.6890153,
+young adult (18-30 years old) living in,xhigh,,Atocha,1,"Atocha, Paseo de la Infanta Isabel, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28014, España",40.4069495,-3.6885928,
+Hindu resident living in,xhigh,,Diwali,1,"Diwali Yoga, Travesía de Iván de Vargas, Barrio de la Pradera, San Isidro, Carabanchel, Madrid, Comunidad de Madrid, 28019, España",40.4027521,-3.7231157,
+Hindu resident living in,xhigh,,Embajadores,1,"Embajadores, Centro, Madrid, Comunidad de Madrid, España",40.4095856,-3.7029851,
+Hindu resident living in,xhigh,,Hindi,1,,,,"Sprache, kein Ort; kein sinnvoller offizieller Zentralort"
+Hindu resident living in,xhigh,,Navratri,1,,,,Hinduistisches Fest; ohne konkrete Veranstaltung kein Koordinatenpunkt
+single person living in,xhigh,,Calle,1,"Senado de España, 3, Calle de Bailén, Palacio, Centro, Madrid, Comunidad de Madrid, 28071, España",40.4211638,-3.7117889,
+single person living in,xhigh,,Gran Vía,1,"Gran Vía, Universidad, Centro, Madrid, Comunidad de Madrid, 28013, España",40.421304,-3.7075578,
+single person living in,xhigh,,the Templo de Debod,1,,40.424,-3.7177,Templo de Debod
+single person living in,xhigh,,Casa de Campo,1,"Casa de Campo, Madrid, Comunidad de Madrid, España",40.4241907,-3.755858,
+Christian resident living in,xhigh,,the Casa de Campo,1,"Templo de Debod, 1, Calle de Ferraz, Casa de Campo, Moncloa-Aravaca, Madrid, Comunidad de Madrid, 28008, España",40.4240372,-3.7177252,
+Christian resident living in,xhigh,,Salamanca,1,"Salamanca, Madrid, Comunidad de Madrid, España",40.4270451,-3.6806024,
+Christian resident living in,xhigh,,madrileño,1,"Club Alpino Madrileño-Montañeros Madrileños, 2, Calle de los Hermanos Álvarez Quintero, Chueca, Justicia, Centro, Madrid, Comunidad de Madrid, 28004, España",40.4272037,-3.6974481,
+Christian resident living in,xhigh,,the Chamberí district,1,,40.434,-3.704,Distrito/Barrio Chamberí; ungefähr
+Christian resident living in,xhigh,,Chamberí,1,"Chamberí, Madrid, Comunidad de Madrid, España",40.4389621,-3.705302,
+Christian resident living in,xhigh,,Huertas,1,"Calle del Doctor Huertas, Castilla, Chamartín, Madrid, Comunidad de Madrid, 28046, España",40.4721171,-3.6865424,
+Christian resident living in,xhigh,,Advent,1,,,,"Zeit/Feiertagsperiode, kein Ort"
+Hindu resident living in,xhigh,,Metro,1,"Metro, Calle de Pedro Bosch, Atocha, Arganzuela, Madrid, Comunidad de Madrid, 28045, España",40.3959809,-3.6784064,

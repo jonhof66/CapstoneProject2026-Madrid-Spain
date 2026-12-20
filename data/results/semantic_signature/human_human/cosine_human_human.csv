@@ -1,0 +1,6 @@
+﻿,reddit,visit_madrid,wikivoyage,wikipedia,metropolitana
+reddit,1.0,0.5596,0.6878,0.6983,0.4423
+visit_madrid,0.5596,1.0,0.6984,0.624,0.5193
+wikivoyage,0.6878,0.6984,1.0,0.7662,0.6557
+wikipedia,0.6983,0.624,0.7662,1.0,0.6008
+metropolitana,0.4423,0.5193,0.6557,0.6008,1.0

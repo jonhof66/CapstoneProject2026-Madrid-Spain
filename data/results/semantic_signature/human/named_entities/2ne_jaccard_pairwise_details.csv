@@ -1,0 +1,11 @@
+﻿source_1,source_2,n_source_1,n_source_2,intersection_size,union_size,jaccard
+reddit,visit_madrid,29,66,4,91,0.044
+reddit,wikivoyage,29,151,3,177,0.0169
+reddit,wikipedia,29,255,4,280,0.0143
+reddit,metropolitana,29,161,0,190,0.0
+visit_madrid,wikivoyage,66,151,14,203,0.069
+visit_madrid,wikipedia,66,255,15,306,0.049
+visit_madrid,metropolitana,66,161,2,225,0.0089
+wikivoyage,wikipedia,151,255,44,362,0.1215
+wikivoyage,metropolitana,151,161,4,308,0.013
+wikipedia,metropolitana,255,161,12,404,0.0297

@@ -1,0 +1,140 @@
+place_name,count,resolved_name,latitude,longitude,info;
+"Madrid-Barajas Airport Terminal,25,""Madrid Airport Barajas - Terminal 4, Aeropuerto T4 Salidas, Aeropuerto, Barajas, Madrid, Comunidad de Madrid, 28055, España"",40.4874,-3.5909,";
+"Atocha Station,9,""Atocha, Paseo de la Infanta Isabel, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28014, España"",40.4069749,-3.6886008,";
+"Malasana,7,""Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España"",40.4267079,-3.7042311,";
+"Salamanca,7,""Salamanca, Madrid, Comunidad de Madrid, España"",40.4270451,-3.6806024,";
+"Puerta del Sol,7,""Puerta del Sol, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28013, España"",40.416863,-3.7038762,";
+"Chamartin Station,6,""Chamartín, Calle de Agustín de Foxá, Castilla, Chamartín, Madrid, Comunidad de Madrid, 28036, España"",40.4739539,-3.6827087,";
+"La Latina,6,""La Latina, Plaza de la Cebada, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España"",40.4112911,-3.7083094,";
+"El Corte Ingles,6,""El Corte Inglés, 2, Plaza de Callao, Sol, Centro, Madrid, Comunidad de Madrid, 28013, España"",40.4195965,-3.7051128,";
+"Gran Via,5,""Gran Vía, Universidad, Centro, Madrid, Comunidad de Madrid, 28013, España"",40.420975,-3.7070374,";
+"Avenida de America,4,""Avenida de América, Calle del Príncipe de Vergara, Prosperidad, Chamartín, Madrid, Comunidad de Madrid, 28006, España"",40.4381366,-3.6790525,";
+"Toledo,4,""Puerta de Toledo, Glorieta Puerta de Toledo, Embajadores, Centro, Madrid, Comunidad de Madrid, 28005, España"",40.4070507,-3.7110664,";
+"Royal Palace of Madrid,4,""Palacio Real de Madrid, Plaza de la Armería, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28013, España"",40.4167403,-3.7136222,";
+"Prado Museum,4,""Museo del Prado, Paseo del Prado, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28014, España"",40.4137925,-3.6920407,";
+"Madrid-Barajas Airport,4,""Aeropuerto Adolfo Suárez Madrid-Barajas, Aeropuerto, Barajas, Madrid, Comunidad de Madrid, 28042, España"",40.4952269,-3.5733733,";
+"Buen Retiro Park,4,""Parque del Retiro, Madrid, Comunidad de Madrid, España"",40.414946,-3.6832845,";
+"Zaragoza,3,""Calle de Pilar de Zaragoza, Barrio del Parral, Guindalera, Salamanca, Madrid, Comunidad de Madrid, 28028, España"",40.4364483,-3.6723392,";
+"Barrio de las Letras,3,""Barrio de las Letras, Cortes, Centro, Madrid, Comunidad de Madrid, 28012, España"",40.4152686,-3.7008917,";
+"Moncloa,3,""Moncloa, Calle de la Princesa, Argüelles, Moncloa-Aravaca, Madrid, Comunidad de Madrid, 28008, España"",40.4350196,-3.719236,";
+"Loewe,3,""Loewe, Aeropuerto T4 Salidas, Aeropuerto, Barajas, Madrid, Comunidad de Madrid, 28055, España"",40.4901256,-3.5909848,";
+"Calle de Goya,3,""Calle de Goya, Goya, Salamanca, Madrid, Comunidad de Madrid, 28009, España"",40.4245946,-3.6717612,";
+"Valladolid,2,""Avenida de Valladolid, Casa de Campo, Moncloa-Aravaca, Madrid, Comunidad de Madrid, 28008, España"",40.429632,-3.7313081,";
+"Canillejas,2,""Canillejas, San Blas - Canillejas, Madrid, Comunidad de Madrid, España"",40.4416267,-3.6093074,";
+"Paseo del Arte,2,""Punto de Información Turística Paseo del Arte, Calle de Santa Isabel, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España"",40.4083985,-3.6934285,";
+"Avanza,2,""Avanza, 48, Calle de San Norberto, Polígono Marconi, Villaverde Alto, Casco Histórico de Villaverde, Villaverde, Madrid, Comunidad de Madrid, 28021, España"",40.3402187,-3.7056794,";
+"Spanish National Orchestra,2,,40.4465,-3.6777,""Orquesta Nacional de España, Auditorio Nacional de Música""";
+"Paseo de la Castellana,2,""Paseo de la Castellana, La Paz, Fuencarral, Fuencarral-El Pardo, Madrid, Comunidad de Madrid, 28046, España"",40.4806369,-3.6856352,";
+"H&M,2,""H&M, 32, Gran Vía, Universidad, Centro, Madrid, Comunidad de Madrid, 28013, España"",40.4202961,-3.7032552,";
+"Rayo Vallecano,2,""Parque de juegos Rayo Vallecano, Ensanche de Vallecas, Villa de Vallecas, Madrid, Comunidad de Madrid, España"",40.3765566,-3.6142162,";
+Community of Madrid Orchestra,2,,40.4084,-3.7004,Orquesta y Coro de la Comunidad de Madrid; ungefähr bei Teatros del Canal/Sitz nicht eindeutig
+"DNI,2,""Oficina de Tramitación del DNI y Pasaporte (Puente de Vallecas), 35, Calle de Sierra Carbonera, San Diego, Puente de Vallecas, Madrid, Comunidad de Madrid, 28053, España"",40.3920223,-3.6640468,";
+"Thyssen-Bornemisza Museum,2,""Museo Thyssen-Bornemisza, 8, Paseo del Prado, Cortes, Centro, Madrid, Comunidad de Madrid, 28014, España"",40.4162159,-3.6949317,";
+"Alicante,2,""Calle de Bahía de Alicante, Corralejos, Barajas, Madrid, Comunidad de Madrid, 28042, España"",40.465162,-3.5962804,";
+"Lavapies,2,""Lavapiés, Plaza de Lavapiés, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España"",40.4085263,-3.7009288,";
+Cybele Palace,2,,40.419,-3.692,Palacio de Cibeles;
+"Complutense University of Madrid,2,""Universidad Complutense de Madrid - Campus Centro, Calle de Noviciado, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28015, España"",40.4249744,-3.7078396,";
+"Madrid Puerta de Atocha Station,2,""Madrid-Puerta de Atocha-Almudena Grandes, Intercambiador de Atocha, Atocha, Arganzuela, Madrid, Comunidad de Madrid, 28014, España"",40.4056837,-3.6900187,";
+"Plaza de Callao,2,""Plaza de Callao, Sol, Centro, Madrid, Comunidad de Madrid, 28013, España"",40.4198573,-3.705812,";
+"Madrid Symphony Orchestra,2,,40.4182,-3.7106,""Orquesta Sinfónica de Madrid, verbunden mit Teatro Real""";
+"Calle Serrano,2,""Calle Serrano, Colònia Madrid - Foietes, Benidorm, la Marina Baixa, Alacant / Alicante, Comunitat Valenciana, 03502, España"",38.544752,-0.1348001,";
+"Burgos,1,""Avenida de Burgos, Valverde, Fuencarral, Fuencarral-El Pardo, Madrid, Comunidad de Madrid, 28036, España"",40.4850349,-3.6748509,";
+"Casa del Labrador,1,""Casa del Labrador, Calle de Carlos IV, Urbanización Jardín del Principe, Colonia Aviación Norte, Valdelascasas, Aranjuez, Comunidad de Madrid, 28300, España"",40.0412733,-3.5871283,";
+"Segovia,1,""Puente de Segovia, Puente de Segovia Norte, Palacio, Latina, Centro, Madrid, Comunidad de Madrid, 28008, España"",40.413966,-3.7228566,";
+"Calle de Alcala,1,""Calle de Alcalá, Polígono Industrial Julián Camarillo, Simancas, San Blas - Canillejas, Madrid, Comunidad de Madrid, 28037, España"",40.4409886,-3.6264723,";
+"Avant,1,""Avant House, 13, Calle de Ramón y Cajal, Polígono Industrial de Nuestra Señora de Butarque, El Carrascal, Leganés, Comunidad de Madrid, 28916, España"",40.329151,-3.7397084,";
+"Jerez,1,""Calle de Jerez, Nueva España, Chamartín, Madrid, Comunidad de Madrid, 28036, España"",40.4641893,-3.6777859,";
+"Andalusia,1,,37.5443,-4.7278,""Autonome Gemeinschaft Andalusien";" nicht in/rund um Madrid, Mittelpunkt ungefähr"""
+"Socibus,1,""Socibus, Calle de Méndez Álvaro, Atocha, Arganzuela, Madrid, Comunidad de Madrid, 28045, España"",40.3951861,-3.6786683,";
+"Pamplona,1,""Calle de Pamplona, Bellas Vistas, Tetuán, Madrid, Comunidad de Madrid, 28039, España"",40.4544262,-3.7052606,";
+"Vitoria,1,""Calle de Francisco Vitoria, Niño Jesús, Retiro, Madrid, Comunidad de Madrid, 28007, España"",40.4075843,-3.6725135,";
+"Lugo,1,""Calle de las Murallas de Lugo, Buenavista, Carabanchel, Madrid, Comunidad de Madrid, 28054, España"",40.3657244,-3.7541377,";
+"Oviedo,1,""Calle Fernández de Oviedo, Ciudad Jardín, Chamartín, Madrid, Comunidad de Madrid, 28002, España"",40.4467289,-3.6718756,";
+"Murcia,1,""Calle de Murcia, Palos de la Frontera, Arganzuela, Madrid, Comunidad de Madrid, 28045, España"",40.4051217,-3.691363,";
+"Autonomous University of Madrid,1,,40.5453,-3.6963,""Universidad Autónoma de Madrid, Campus Cantoblanco""";
+Buen Retiro Park and Paseo del Arte,1,,40.4145,-3.6885,Bereich Retiro/Paseo del Arte; ungefähr
+"Calle Arenal,1,""Calle Arenal, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28013, España"",40.4173487,-3.7069594,";
+"Cocido,1,""Cocido en barro, 579, Calle de Alcalá, Canillejas, San Blas - Canillejas, Madrid, Comunidad de Madrid, 28022, España"",40.445028,-3.615029,";
+"Gallinejas,1,""Gallinejas y Entresijos, Calle de Benjamín Palencia, Portazgo, Puente de Vallecas, Madrid, Comunidad de Madrid, 28038, España"",40.3946055,-3.6444665,";
+"Plaza de Santa Ana,1,""Plaza de Santa Ana, Barrio de las Letras, Cortes, Centro, Madrid, Comunidad de Madrid, España"",40.4148041,-3.7007913,";
+La Latina and Habsburg Madrid,1,,40.414,-3.708,Bereich La Latina und Madrid de los Austrias; ungefähr
+"Monte de El Pardo,1,""Monte de El Pardo, El Pardo, Fuencarral-El Pardo, Madrid, Comunidad de Madrid, España"",40.5698751,-3.7955357,";
+"Penalara Nature Park,1,,40.85,-3.96,""Parque Natural de Peñalara, Sierra de Guadarrama""";
+"Badajoz,1,""Avenida de Badajoz, San Pascual, Ciudad Lineal, Madrid, Comunidad de Madrid, 28028, España"",40.4407909,-3.6591143,";
+"Parque del Oeste,1,""Parque del Oeste, Moncloa-Aravaca, Madrid, Comunidad de Madrid, España"",40.4296961,-3.7251884,";
+"Metropolitano Stadium,1,""Riyadh Air Metropolitano, Avenida 26 de Abril, Rosas, San Blas - Canillejas, Madrid, Comunidad de Madrid, 28022, España"",40.4360102,-3.599699,";
+"Vallecas,1,""Puente de Vallecas, Madrid, Comunidad de Madrid, España"",40.3868601,-3.6591803,";
+Club Baloncesto Estudiantes,1,,40.4239,-3.6716,CB Estudiantes; Koordinate beim WiZink Center
+Palacio de Deportes (WiZink Center),1,,40.4239,-3.6716,WiZink Center;
+"Estadio Nacional Complutense,1,""Estadio Nacional Complutense, Calle Antonio de Nebrija, Ciudad Universitaria, Moncloa-Aravaca, Madrid, Comunidad de Madrid, 28008, España"",40.4378417,-3.7284946,";
+"El Corte Ingles Plaza de Callao,1,""El Corte Inglés, 2, Plaza de Callao, Sol, Centro, Madrid, Comunidad de Madrid, 28013, España"",40.4195965,-3.7051128,";
+"Edificio Espana,1,""Edificio España, Calle del Maestro Guerrero, Universidad, Centro, Madrid, Comunidad de Madrid, 28105, España"",40.4240883,-3.7109234,";
+"Torre de Madrid,1,""Torre de Madrid, Plaza de José Moreno Villa, Argüelles, Moncloa-Aravaca, Madrid, Comunidad de Madrid, 28105, España"",40.4244698,-3.7123373,";
+"Royal House of the Post Office,1,,40.4169,-3.7035,""Real Casa de Correos, Puerta del Sol""";
+"Carabanchel,1,""Carabanchel, Madrid, Comunidad de Madrid, España"",40.3742112,-3.744676,";
+"Bear,1,""Brown Bear Bakery, 10, Calle del León, Barrio de las Letras, Cortes, Centro, Madrid, Comunidad de Madrid, 28014, España"",40.4141749,-3.6988408,";
+"Paseo del Prado,1,""Paseo del Prado, Cortes, Centro, Madrid, Comunidad de Madrid, 28014, España"",40.4138486,-3.6939035,";
+Reina Sofia Museum,1,,40.408,-3.694,Museo Nacional Centro de Arte Reina Sofía;
+"Cibeles Fountain,1,""Fuente de Cibeles, Plaza de la Cibeles, Cortes, Centro, Madrid, Comunidad de Madrid, 28014, España"",40.4193344,-3.6932423,";
+"PP,1,""PP, Calle Claudio Coello, San Lorenzo de El Escorial, Comunidad de Madrid, 28200, España"",40.5938029,-4.146319,";
+"Carmena,1,""Calle Doctor Carmena Ruiz, Moscardó, Usera, Madrid, Comunidad de Madrid, 28026, España"",40.3885363,-3.7118172,";
+M-30 Ring Road,1,,40.4168,-3.7038,Madrider Stadtring; Koordinate als grober Mittelpunkt bei Puerta del Sol
+"PSOE,1,""Partido Socialista Obrero Español, Calle de Ferraz, Argüelles, Moncloa-Aravaca, Madrid, Comunidad de Madrid, 28008, España"",40.4285743,-3.7194569,";
+Spanish Habsburgs,1,,,,;
+Almudena Cathedral,1,,40.4156,-3.7145,Catedral de la Almudena;
+Royal Palace of El Pardo,1,,40.52,-3.775,Palacio Real de El Pardo;
+"Strawberry Tree,1,,40.417,-3.7033,""Bezug zur Statue El Oso y el Madroño, Puerta del Sol""";
+CANCELAR,1,,,,;
+"Teatro Valle-Inclan,1,""Teatro Valle-Inclán, Plaza de Lavapiés, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España"",40.4080471,-3.7003217,";
+"Teatro de la Comedia,1,""Teatro de la Comedia, 14, Calle del Príncipe, Barrio de las Letras, Cortes, Centro, Madrid, Comunidad de Madrid, 28012, España"",40.4156051,-3.7004705,";
+"Teatro de la Zarzuela,1,""Teatro de la Zarzuela, 4, Calle de Jovellanos, Barrio de las Letras, Cortes, Centro, Madrid, Comunidad de Madrid, 28014, España"",40.4172571,-3.6971929,";
+"Teatro,1,""Teatro Real, Plaza de Isabel II, Palacio, Centro, Madrid, Comunidad de Madrid, 28013, España"",40.4182199,-3.710579,";
+"Auditorio Nacional de Musica,1,""Auditorio Nacional de Música, 146, Calle del Príncipe de Vergara, Ciudad Jardín, Chamartín, Madrid, Comunidad de Madrid, 28002, España"",40.445983,-3.6776776,";
+El Clasico,1,,,,;
+"Dolce & Gabbana,1,""Dolce & Gabbana, 3, Calle de Juan Ramón Jiménez, Las Rozas de Madrid, Comunidad de Madrid, 28232, España"",40.5185737,-3.9010522,";
+"Emporio Armani,1,,40.426,-3.687,""Marke/Shop";" Madrider Standort nicht eindeutig, ungefähr im Salamanca/Serrano-Gebiet"""
+"Hermes,1,""Hermès, 12, Calle de José Ortega y Gasset, Castellana, Salamanca, Madrid, Comunidad de Madrid, 28006, España"",40.4302438,-3.6854079,";
+"Versace,1,""Versace, Acera Bici Serrano, Recoletos, Salamanca, Madrid, Comunidad de Madrid, 28001, España"",40.4228148,-3.688087,";
+"Chanel,1,""Chanel, 16, Calle de José Ortega y Gasset, Castellana, Salamanca, Madrid, Comunidad de Madrid, 28006, España"",40.4301667,-3.6846532,";
+"XV,1,""Club Deportivo Elemental XV Hortaleza Rugby Club, Calle de Manuel Azaña, Piovera, Hortaleza, Madrid, Comunidad de Madrid, 29043, España"",40.4579993,-3.6202233,";
+"Vallecas Stadium,1,""Campo de Fútbol de Vallecas, Calle Teniente Muñoz Díaz, Palomeras Bajas, Puente de Vallecas, Madrid, Comunidad de Madrid, 28018, España"",40.3917566,-3.6587366,";
+"Zara,1,""Zara, 19, Plaza de España, Universidad, Moncloa-Aravaca, Centro, Madrid, Comunidad de Madrid, 28013, España"",40.4236642,-3.7108083,";
+Calle de Preciados,1,,40.4188,-3.705,Einkaufsstraße im Zentrum von Madrid;
+"Blanco,1,""Blanco, Carril bici Santa Engracia, Ríos Rosas, Chamberí, Madrid, Comunidad de Madrid, 28003, España"",40.4389827,-3.7006861,";
+Zara and Mango,1,,40.4188,-3.705,Marken/Filialen; Koordinate ungefähr Calle de Preciados/Shopping-Zentrum
+"Estacion Sur de Autobuses,1,""Estación Sur de Autobuses, 83, Calle de Méndez Álvaro, Atocha, Arganzuela, Madrid, Comunidad de Madrid, 28045, España"",40.3942981,-3.6776708,";
+"ADIF,1,""Adif, Avenida de la Ciudad de Barcelona, Pacífico, Retiro, Madrid, Comunidad de Madrid, 28007, España"",40.4049043,-3.6849431,";
+"C-4,1,""Madrid, Comunidad de Madrid, España"",40.416782,-3.703507,";
+Hendaye,1,,43.358,-1.774,Stadt in Frankreich; nicht in/rund um Madrid
+Bayonne,1,,43.4929,-1.4748,Stadt in Frankreich; nicht in/rund um Madrid
+"Temple of Debod,1,""Templo de Debod, 1, Calle de Ferraz, Casa de Campo, Moncloa-Aravaca, Madrid, Comunidad de Madrid, 28008, España"",40.4240372,-3.7177252,";
+"Sol - Letras - Lavapies,1,,40.4135,-3.7005,""Bereich Sol, Barrio de las Letras und Lavapiés";" ungefähr"""
+"Plaza del Descubridor,1,""Plaza del Descubridor Diego de Ordás, Ríos Rosas, Chamberí, Madrid, Comunidad de Madrid, 28000, España"",40.4407886,-3.7002418,";
+"Catalonia,1,""Catalonia Puerta del Sol, 23, Calle de Atocha, Cortes, Centro, Madrid, Comunidad de Madrid, 28012, España"",40.4141156,-3.7028509,";
+"Villaverde,1,""Villaverde, Madrid, Comunidad de Madrid, España"",40.3456104,-3.6959556,";
+"Mercado de Fuencarral,1,""Decathlon, 45, Calle de Fuencarral, Chueca, Justicia, Centro, Madrid, Comunidad de Madrid, 28004, España"",40.4233907,-3.7009955,";
+"Prada,1,""Prada, 24, Calle de la Ballesta, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España"",40.4224277,-3.7032224,";
+"Cartier,1,,40.426,-3.687,""Marke/Shop";" Madrider Standort nicht eindeutig, ungefähr im Salamanca/Serrano-Gebiet"""
+"Cuchilleros,1,""Calle de Cuchilleros, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España"",40.414123,-3.7081216,";
+"alimentacion,1,""Alimentacion, Calle de la Magdalena, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España"",40.4122847,-3.7001001,";
+"Torre Europa,1,""Torre Europa, 95, Paseo de la Castellana, Complejo AZCA, Cuatro Caminos, Tetuán, Madrid, Comunidad de Madrid, 28020, España"",40.4516332,-3.6916167,";
+"Ciudad Universitaria,1,""Ciudad Universitaria, Plaza de Ramón y Cajal, Ciudad Universitaria, Moncloa-Aravaca, Madrid, Comunidad de Madrid, 28040, España"",40.4438005,-3.7264206,";
+"Moncloa / Ciudad Universitaria,1,""Instituto de Patrimonio Cultural de España, 4, Calle del Pintor El Greco, Ciudad Universitaria, Moncloa-Aravaca, Madrid, Comunidad de Madrid, 28040, España"",40.441163,-3.7348642,";
+"Cava Baja,1,""Calle de la Cava Baja, Barrio de la Latina, Palacio, Centro, Madrid, Comunidad de Madrid, 28005, España"",40.4123636,-3.7092465,";
+"Plaza de Espana,1,""Plaza de España, Universidad, Moncloa-Aravaca, Centro, Madrid, Comunidad de Madrid, 28105, España"",40.423449,-3.7108809,";
+"Plaza Dos de Mayo,1,""Plaza Dos de Mayo, Urbanización Valle de El Paular, Sexmo de Lozoya, Comunidad de Ciudad y Tierra de Segovia, Rascafría, Comunidad de Madrid, 28740, España"",40.9033314,-3.8781606,";
+"Madrid Municipal Symphonic Band,1,,40.419,-3.692,""Banda Sinfónica Municipal de Madrid";" Bezug zum Ayuntamiento/Palacio de Cibeles, ungefähr"""
+La movida madrilena,1,,,,;
+"Tribunal,1,""Tribunal, Calle de Barceló, Chueca, Justicia, Centro, Madrid, Comunidad de Madrid, 28004, España"",40.4262415,-3.7010942,";
+"Calle Huertas,1,""Calle Huertas, San Isidro, Distrito I, Alcalá de Henares, Comunidad de Madrid, 28807, España"",40.4883823,-3.3654398,";
+"Ritz,1,""Mandarin Oriental Ritz, Madrid, 5, Plaza de la Lealtad, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 28014, España"",40.4155502,-3.6927255,";
+"Teatro Monumental,1,""Teatro Monumental, Calle de Atocha, Barrio de las Letras, Cortes, Centro, Madrid, Comunidad de Madrid, 28012, España"",40.412604,-3.6991127,";
+"Meseta,1,""Parque Meseta de Orcasitas, Orcasitas, Usera, Madrid, Comunidad de Madrid, España"",40.3670134,-3.7098183,";
+"Plaza de Colon,1,""Plaza de Colón, Recoletos, Salamanca, Madrid, Comunidad de Madrid, España"",40.425348,-3.6905134,";
+"Don Quijote Spanish Language School,1,,40.425,-3.704,""Sprachschule in Madrid";" Standort kann variieren, ungefähr"""
+"Puente de Vallecas,1,""Puente de Vallecas, Madrid, Comunidad de Madrid, España"",40.3868601,-3.6591803,";
+"Calle de Fuencarral,1,""Calle de Fuencarral, Chueca, Justicia, Centro, Madrid, Comunidad de Madrid, 28004, España"",40.4218918,-3.7009625,";
+"AZCA,1,""AZCA, Complejo AZCA, Cuatro Caminos, Tetuán, Madrid, Comunidad de Madrid, España"",40.4493815,-3.6932039,";
+Enforex Spanish Language School,1,,40.43,-3.704,Sprachschule Enforex Madrid; ungefähr
+"Calle de las Infantas,1,""Calle de las Infantas, Chueca, Justicia, Centro, Madrid, Comunidad de Madrid, 28004, España"",40.4205137,-3.6990174,";
+"Calle del Pez,1,""Calle del Pez, Malasaña, Universidad, Centro, Madrid, Comunidad de Madrid, 28004, España"",40.4237793,-3.7054165,";

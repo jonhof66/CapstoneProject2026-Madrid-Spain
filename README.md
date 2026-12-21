@@ -40,12 +40,12 @@ data/
 
 | File | Source | Approx. words |
 |---|---|---|
-| `madrid_wikipedia.txt` | Wikipedia article on Madrid | 14,000 |
-| `madrid_wikivoyage.txt` | Wikivoyage travel guide for Madrid | 10,400 |
-| `visit_madrid.txt` | Official city tourism content (Visit Madrid) | 2,400 |
-| `visit_metropolitana_madrid.txt` | Tourism content for the wider Madrid region (Visit Madrid -original) | 8,300 |
-| `en_visit_metropolitana_madrid.txt` | English version of the regional text | 8,000 |
-| `reddit1.txt`, `reddit2.txt` | Reddit threads ("What's it like to live in Madrid?", r/howislivingthere); "How's life in Madrid?", r/howislivingthere) | 2,200 / 1,700 |
+| `madrid_wikipedia.txt` | Wikipedia article on Madrid https://en.wikipedia.org/wiki/Madrid | 14,000  
+| `madrid_wikivoyage.txt` | Wikivoyage travel guide for Madrid https://en.wikivoyage.org/wiki/Madrid | 10,400  
+| `visit_madrid.txt` | Official city tourism content (Visit Madrid) https://www.visitmadrid.es/en | 2,400 
+| `visit_metropolitana_madrid.txt` | Tourism content for the wider Madrid region (Visit Madrid -original) https://www.visitmadrid.es/donde-ir-comunidad-madrid/area-metropolitana-madrid | 8,300 
+| `en_visit_metropolitana_madrid.txt` | English version of the regional text, translated with DeepL | 8,000 |
+| `reddit1.txt`, `reddit2.txt` | Reddit threads ("What's it like to live in Madrid?", r/howislivingthere) https://www.reddit.com/r/howislivingthere/comments/1qb1hlt/whats_it_like_to_live_in_madrid/?solution=afe7820665a5e15dafe7820665a5e15d&js_challenge=1&jsc_token=2824be10929bdc604753c70a67a1c331db22d13d2f6c8e4150d4fc51b055b815&jsc_orig_r=; "How's life in Madrid?", r/howislivingthere) https://www.reddit.com/r/howislivingthere/comments/1kn2ekv/hows_life_in_madrid_spain/| 2,200 / 1,700 |
 | `redditboth.txt` | Both Reddit threads combined, used in the analysis | 3,500 |
 
 These five sources (Wikipedia, Wikivoyage, Visit Madrid, Metropolitana, Reddit) cover encyclopaedic, travel-guide, official marketing, regional, and resident-experience perspectives.
@@ -190,6 +190,8 @@ Key observations:
 | `coss_perspective_cosine_similarity/*.png` | One 16 × 16 heatmap per configuration: how similar the perspectives are to each other |
 | `cross_configuration_cosine_similarity/*.png` | One heatmap per perspective: how similar the 17 configurations are to each other |
 
+The Text Embeddings for the Cosine Similarity were done with the given text3 code.
+
 The Jaccard values here measure **consistency**: how far repeated runs with the same prompt name the same entities. Mean values from `merged_means.csv` are:
 
 | Model | Place Jaccard | Named-entity Jaccard |
@@ -234,7 +236,7 @@ KDE maps of geocoded place mentions over the City of Madrid boundary. Yellow poi
 
 | Folder | Maps |
 |---|---|
-| `human/` | One map per human source (`wikipedia`, `wikivoyage`, `visitmadrid`, `xmetrop`, `xredditboth`, plus `x…` variants for Visit Madrid and Wikivoyage) |
+| `human/` | One map per human source (`wikipedia`, `wikivoyage`, `visitmadrid`, `xmetrop`, `xredditboth`, plus `x…` variants for Visit Madrid and Wikivoyage) The X Versions represent alternative colorscale versions for easier readable results |
 | `llm/gpt/` | 64 maps: temperature 0, 0.5, 1, 1.5 × 16 perspectives |
 | `llm/claude/` | 64 maps: reasoning low, medium, high, xhigh × 16 perspectives |
 | `llm/gemini/` | 48 maps: reasoning minimal, low, medium × 16 perspectives |

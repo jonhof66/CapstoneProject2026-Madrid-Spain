@@ -1,4 +1,4 @@
-# Data and Results: How LLMs Describe Madrid
+# Data and Results: Madrid
 
 This folder contains all inputs, intermediate tables, and results for the Capstone Project 2026 (Madrid, Spain). The project examines how large language models (LLMs) describe Madrid when they are asked to write from different personal perspectives, and how those descriptions compare with human-written texts about the city.
 
